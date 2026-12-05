@@ -1,0 +1,43 @@
+% --- Idioma y codificación ---
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+% --- Geometría de página ---
+\usepackage[a4paper, left=25mm, right=25mm, top=25mm, bottom=25mm]{geometry}
+
+% --- Fuentes y Matemática ---
+\usepackage{amsmath, amssymb, bm, upgreek}
+\usepackage{mathptmx} % Fuente Times New Roman
+
+% --- Gráficos y Tablas ---
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{multirow}
+\captionsetup{font=small}
+
+% --- Formato y Herramientas ---
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{siunitx}
+\usepackage{authblk} % Afiliaciones de autores
+
+% --- Bibliografía ---
+\usepackage[backend=biber, sorting=none]{biblatex}
+\addbibresource{bibliografia.bib}
+
+% --- Hyperlinks ---
+\usepackage{url}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=violet,
+}
+
+% Personalización de etiquetas
+\addto\captionsspanish{\renewcommand{\tablename}{Tabla}}
