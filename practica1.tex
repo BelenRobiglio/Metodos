@@ -1,0 +1,42 @@
+\section{Espacios euclídeos, repaso de lineal}
+Un espacio lineal \textbf{E(\mathbb{R o C})} se dice euclideo si está dotado de un producto escalar, el cual satisface que \(\forall x, y, z \in E \wedge \forall \alpha, \beta \in \mathbb{R o C} \)
+\begin{itemize}
+    \item \(\langle x, y \rangle = \overline{\langle y, x \rangle}\)
+    \item \(\langle x, y + z \rangle = \langle x, y \rangle + \langle x, z \rangle\)
+    \item \(\langle x, \alpha y + \beta z \rangle = \alpha\langle x, y \rangle + \beta\langle x, z \rangle\)
+    \item \(x = 0 \Leftrightarrow \langle x, x\rangle = 0\)
+\end{itemize}
+
+A partir del axioma de postividad, podemos definir la norma de un vector \(x \in E\) como \(\|x\| = \sqrt{\langle x, x\rangle} \geq 0\) y \(\|x\| = 0 \Leftrightarrow x = 0\).
+Si \(\lambda \in \mathbb{R o C}\), entonces \(\|\lambda x\| = |\lambda| \|x\|\), lo que permite normalizar un vector \(x\) como \(\hat{x} = \frac{x}{\|x\|}\).
+
+\subsubsection{Espacios importantes}
+\begin{itemize}
+    \item \(x, y \in \mathbb{C}^n, (x, y) = \sum_{i=1}^n {x_i}^* y_i\)
+    \item C([a, b]), el espacio de funciones continuas en el intervalo \([a, b]\) con el producto escalar \(\langle f, g\rangle = \int_a^b {f(t)}^*g(t) dt\)
+\end{itemize}
+
+Un subconjunto \(F \subset E\) se dice \textbf{acotado} si la longitud de todos los vectores \(x \in F\) está acotada por una misma constante \(K\), es decir, \(\|x\| \leq K\). La esfera de radio 1 en \(E\) es un subconjunto acotado.
+
+... Vamos con lo que importa.
+
+\subsection{Operadores lineales sobre E}
+Un operador A: \(A: E \to E\) es lineal si \(\forall x, y \in E \wedge \forall \alpha, \beta \in \mathbb{R o C}\), 
+\begin{equation}
+    A(\alpha x + \beta y) = \alpha Ax + \beta Ay
+\end{equation}
+
+
+\text{Ejemplos}:
+\begin{itemize}
+    \item Dado \( E_n \subset E\) y una base ortonormal \(\{e_i\}_{i=1}^n\), el operador de proyección dado por \( P_n x = \sum_{i=1}^n \langle x, e_i\rangle e_i\). Este es idempotente, \( P(Px)=Px \forall x \in E \), y el proyector sobre el complemento ortogonal \(E_n^\perp\) es \(\bar{P} = I - P\).
+    \item El operador integral de Fredholm, \(A:C_2(a, b) \to C_2(a, b)\), \(Ax(t) = \int_a^b K(t, s)x(s) ds, \forall x(t) \in C_2(a, b)\), donde \(K(t, s)\) es el núcleo del operador.
+    \item El operador de derivación, \(Dx(t) = x'(t), con x'(t) \in C_2(a, b)\) con derivada primera continua.
+\end{itemize}
+
+Lema 1.3. Dado un subespacio de dimensión finita de un espacio euclídeo, todo
+vector puede ser representado como la suma de dos vectores ortogonales entre sí,
+\begin{equation}
+    x = Px + \bar{P}x, \text{ con } Px \in E_n \text{ y } \bar{P}x \in E_n^\perp
+\end{equation}
+
