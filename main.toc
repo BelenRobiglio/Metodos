@@ -1,4 +1,5 @@
 \babel@toc {spanish}{}\relax 
-\contentsline {section}{\numberline {1}Espacios euclídeos, repaso de lineal}{2}{section.1}%
-\contentsline {subsubsection}{\numberline {1.0.1}Espacios importantes}{2}{subsubsection.1.0.1}%
-\contentsline {subsection}{\numberline {1.1}Operadores lineales sobre E}{2}{subsection.1.1}%
+\contentsline {section}{\numberline {1}Espacios euclídeos}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Repaso de lineal}{2}{subsection.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.1}Espacios importantes}{2}{subsubsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.2}Operadores lineales sobre E}{2}{subsection.1.2}%

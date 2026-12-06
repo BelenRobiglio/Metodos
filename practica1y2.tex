@@ -1,4 +1,7 @@
-\section{Espacios euclídeos, repaso de lineal}
+\section{Espacios euclídeos}
+
+\subsection{Repaso de lineal}
+
 Un espacio lineal \(\mathbf{E}\) sobre \(\mathbb{R}\) o \(\mathbb{C}\) se dice euclídeo si está dotado de un producto escalar tal que, \(\forall x, y, z \in E\) y \(\forall \alpha, \beta \in \mathbb{R}\) o \(\mathbb{C}\):
 \begin{itemize}
     \item \(\langle x, y \rangle = \overline{\langle y, x \rangle}\)
@@ -18,7 +21,7 @@ Si \(\lambda \in \mathbb{R o C}\), entonces \(\|\lambda x\| = |\lambda| \|x\|\),
 
 Un subconjunto \(F \subset E\) se dice \textbf{acotado} si la longitud de todos los vectores \(x \in F\) está acotada por una misma constante \(K\), es decir, \(\|x\| \leq K\). La esfera de radio 1 en \(E\) es un subconjunto acotado.
 
-... Vamos con lo que importa.
+... Vamos a lo que importa.
 
 \subsection{Operadores lineales sobre E}
 Un operador A: \(A: E \to E\) es lineal si \(\forall x, y \in E \wedge \forall \alpha, \beta \in \mathbb{R o C}\), 
@@ -39,4 +42,12 @@ vector puede ser representado como la suma de dos vectores ortogonales entre sí
 \begin{equation}
     x = Px + \bar{P}x, \text{ con } Px \in E_n \text{ y } \bar{P}x \in E_n^\perp
 \end{equation}
+
+Un operador definido sobre un \(E_n\) de dimensión finita queda determinado por los valores que toma sobre una base ortonormal. Haciendo uso del isomorfismo entre \(E\) y \(\mathbb{R}^n\) o \(\mathbb{C}^n\), podemos representar a \(A\) como una matriz, cuyos elementos son \(a_{ij} = \langle Ae_j, e_i\rangle\). Análogamente, una matriz define un operador lineal. De esta manera, es posible definir operaciones entre operadores como sucede con las matrices. 
+
+Es posible definir un operador inverso a izquierda y/o a derecha. En el caso de espacios de dimensión finita, es equivalente a invertir la matriz, pero en dimensión infinita, inversa izquierda no implica inversa a derecha ni biceversa:
+
+
+
+
 
