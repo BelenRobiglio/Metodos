@@ -3,3 +3,12 @@
 \contentsline {subsection}{\numberline {1.1}Repaso de lineal}{2}{subsection.1.1}%
 \contentsline {subsubsection}{\numberline {1.1.1}Espacios importantes}{2}{subsubsection.1.1.1}%
 \contentsline {subsection}{\numberline {1.2}Operadores lineales sobre E}{2}{subsection.1.2}%
+\contentsline {section}{\numberline {2}Espacios de Hilbert}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Definiciones y sus cuestiones asociadas}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}La integral de Lebesque}{4}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}El espacio $L_2$}{5}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Complementos ortogonales}{6}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Cositas de la práctica}{7}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Formas y operadores sobre espacios de Hilbert}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Operador integral de Fredholm}{8}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Operadores completamente continuos}{9}{subsection.3.2}%

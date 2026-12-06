@@ -1,0 +1,91 @@
+\section{Formas y operadores sobre espacios de Hilbert}
+
+\(\textbf{Teorema}\) 3.1 \((\textbf{Teorema de representación de Risz})\): Toda funcional lineal acotada f(x) en un espacio de euclídeo completo E puede ser representada como el producto escalar por un vector fijo del espacio, \(f(x) \equiv \langle z,x \rangle z \in E\). Este vector z es único. 
+
+\subsection{Operador integral de Fredholm}
+Todo operador lineal acotado es continuo. Un ejemplo
+importante de operador acotado en $L_2(a,b)$ es el operador integral de
+Fredholm de núcleo de cuadrado sumable, definido por
+
+\begin{equation}
+    Ax(t) := \int_a^b K(t,s)\,x(s)\,ds,
+    \tag{3.2.1}
+\end{equation}
+
+donde el \textbf{núcleo} del operador integral, $K(t,s)$, es una función de dos
+variables de (módulo) cuadrado sumable en la región $a \leq t,s \leq b$,
+
+\begin{equation}
+    K^2 = \int_a^b \int_a^b |K(t,s)|^2\,dt\,ds < \infty.
+    \tag{3.2.2}
+\end{equation}
+
+Esto equivale a decir que
+
+\begin{equation}
+    K(t,s) \in L_2((a,b)\times(a,b)),
+    \tag{3.2.3}
+\end{equation}
+
+y que su norma en ese espacio es
+
+\begin{equation}
+    \|K(t,s)\| = K.
+    \tag{3.2.4}
+\end{equation}
+
+En esas condiciones, el Teorema de Fubini garantiza que la integral
+
+\begin{equation}
+    k(t)^2 = \int_a^b |K(t,s)|^2\,ds
+    \tag{3.2.5}
+\end{equation}
+
+existe para casi todos los valores de $t \in [a,b]$, y define una función
+sumable cuya integral es
+
+\begin{equation}
+    \int_a^b k(t)^2\,dt = K^2.
+    \tag{3.2.6}
+\end{equation}
+
+Entonces, para casi todos los valores de $t$, $K(t,s)$ puede ser considerada
+como una función de cuadrado sumable de la variable $s \in [a,b]$, de norma
+$k(t)=+\sqrt{k(t)^2}$, y la acción del operador $A$ sobre cualquier función
+$x(s) \in L_2(a,b)$ puede ser representada como
+
+\begin{equation}
+    y(t) = Ax(t) = (K(t,s)^*,x(s)),
+    \quad \text{a.e.}
+    \tag{3.2.7}
+\end{equation}
+
+De la desigualdad de Cauchy - Schwarz resulta que
+\begin{equation}
+|y(t)|^2 = \left| \big(K(t,s)^*, x(s)\big) \right|^2 \leq k(t)^2 \, \| x \|^2 \, , \tag{3.2.8}
+\end{equation}
+y de la ec. (3.2.6) concluimos que $y(t) = A \, x(t) \in \mathbf{L}_2(a,b)$. En efecto,
+\begin{equation}
+\| A \, x \|^2 = \| y \|^2 = \int_a^b |y(t)|^2 \, dt \leq K^2 \, \| x \|^2 \, . \tag{3.2.9}
+\end{equation}
+
+Por lo tanto, un operador integral de Fredholm de núcleo de cuadrado integrable como el de la ec. (3.2.1), es un operador acotado, definido sobre todo $\mathbf{L}_2(a,b)$, cuya norma no supera a la norma de su núcleo como función de cuadrado sumable de sus dos variables,
+\begin{equation}
+\| A \| \leq K = \| K(t,s) \| \, . \tag{3.2.10}
+\end{equation}
+
+\subsection{Operadores completamente continuos}
+
+\(\rightarrow\) Un conjunto de elementos \(F\) de un espacio euclídeo \(E\) se dice \textbf{compacto} si todo subconjunto infinito \(F'\subset F\) contiene al menos una secuencia de Cauchy construida con elementos distintos (también se suele decir localmente compacto, reservando el término compacto para aquellos conjuntos cuyos subconjuntos infinitos contienen al menos una secuencia convergente).
+ 
+    \(\rightarrow\) Todo conjunto finito es acotado 
+    \(\rightarrow\) Todo conjunto infinito de elementos de un espacio de dimensión finita es compacto sii es acotado. Por lo que es obvio que todo compacto en un euclídeo es acotado.  
+
+\(\rightarrow\) Si bien \(\underline{compacidad}\) y \(\underline{acotamiento}\) son características equivalentes en dimensión finita, en dimensión infinita existen conjuntos acotados que no son compactos. 
+\(\rightarrow\) Un operador lineal \(A\) definido sobre un espacio euclídeo, se dice \textbf{completamente continuo} (o compacto) si aplica la esfera de radio 1 del espacio en un conjunto compacto. \\
+
+\textbf{Lema 3.2}: Sea \([A_1...A_K...]\) una secuencia de operadores lineales definidos sobre un espacio \(E\) y suponiendo que esa secuencia converge al operador \(A\) (en el sentido de la distancia de Banach de los op.Lineales acotados sobre \(E\)) entonces \(\lim_{k\to\infty} |A_k - A| = 0\). En estas condiciones si \(\forall k\) el operador \(A_k\) es compacto, entonces \(A\) es también compacto. \\
+
+\textbf{Teorema 3.2}: Todo operador integral de Fredholm de núcleo de cuadrado sumable es compacto. \\
+
+tendría que explicar de nuevo que implica que el núcleo sea de cuadrado sumable y/o que sea degenerado....mañana sigo uwu.
