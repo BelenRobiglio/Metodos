@@ -84,8 +84,170 @@ Por lo tanto, un operador integral de Fredholm de núcleo de cuadrado integrable
 \(\rightarrow\) Si bien \(\underline{compacidad}\) y \(\underline{acotamiento}\) son características equivalentes en dimensión finita, en dimensión infinita existen conjuntos acotados que no son compactos. 
 \(\rightarrow\) Un operador lineal \(A\) definido sobre un espacio euclídeo, se dice \textbf{completamente continuo} (o compacto) si aplica la esfera de radio 1 del espacio en un conjunto compacto. \\
 
-\textbf{Lema 3.2}: Sea \([A_1...A_K...]\) una secuencia de operadores lineales definidos sobre un espacio \(E\) y suponiendo que esa secuencia converge al operador \(A\) (en el sentido de la distancia de Banach de los op.Lineales acotados sobre \(E\)) entonces \(\lim_{k\to\infty} |A_k - A| = 0\). En estas condiciones si \(\forall k\) el operador \(A_k\) es compacto, entonces \(A\) es también compacto. \\
+\textbf{Lema} 3.2: Sea \([A_1...A_K...]\) una secuencia de operadores lineales definidos sobre un espacio \(E\) y suponiendo que esa secuencia converge al operador \(A\) (en el sentido de la distancia de Banach de los op.Lineales acotados sobre \(E\)) entonces \(\lim_{k\to\infty} |A_k - A| = 0\). En estas condiciones si \(\forall k\) el operador \(A_k\) es compacto, entonces \(A\) es también compacto. \\
 
-\textbf{Teorema 3.2}: Todo operador integral de Fredholm de núcleo de cuadrado sumable es compacto. \\
+\textbf{Teorema 3.2}: Todo operador integral de Fredholm de núcleo de cuadrado sumable es compacto. Este resultado vale, en particular ciando el núcleo K(t,s) es continuo en una región compacta \(a\leq t,\space s\leq b\) \\
 
-tendría que explicar de nuevo que implica que el núcleo sea de cuadrado sumable y/o que sea degenerado....mañana sigo uwu.
+\begin{itemize}
+    \item Núcleo de cuadrado sumable \(\rightarrow\) pertenece a \(L^2(\Omega \times \Omega)\) \(\|K\|_{L^2(\Omega \times \Omega)}^2 = \int_{\Omega} \int_{\Omega} |K(x, y)|^2 \, dx \, dy < \infty\)
+    \item Núcleo degenerado \(\rightarrow\) \(K(x,y)=\sum_{k=1}^{N} a_k(x) b_k(y)\), puede escribirse como una combinación lineal finita de productos de funciones separables.
+\end{itemize}
+
+\textbf{Lema} 3.3: Todo operador lineal completamente continuo es acotado, y, por lo tanto continuo\\
+\textbf{Lema} 3.4: Todo operador lineal \textbf{simétrico} y compacto \(A\), definido sobre un euclídeo completo \(E\) tiene un vector máximo. 
+Supongamos que \(A \neq \mathbf{O}\) (en cuyo caso este enunciado vale trivialmente).
+
+Como \(\|A\| = \sup \|Ax\|\) para \(x\) tomando valores en la esfera de radio \(1\) de \(\mathbf{E}\), entonces es posible seleccionar una secuencia de vectores unitarios \(\mathbf{F} = \{x_k, k \in \mathbb{N}\}\) tales que las normas de los vectores \(y_k = Ax_k\) satisfagan que
+\begin{equation}
+\lim_{k \to \infty} \|y_k\| = \|A\| > 0 . \tag{3.4.2}
+\end{equation}
+
+Como \(A\) es completamente continuo, \(A(\mathbf{F})\) es un conjunto compacto. Entonces, siempre podemos suponer que la secuencia \(\{y_k, k \in \mathbb{N}\}\) es fundamental (basta con descartar aquellos vectores de la secuencia \(\mathbf{F}\) cuyas imágenes no correspondan a elementos de la secuencia de Cauchy que debe contener \(A(\mathbf{F})\)).
+
+Ahora bien, si el espacio \(\mathbf{E}\) es completo, existe un vector \(y \in \mathbf{E}\) que es el límite de esa secuencia de Cauchy,
+\begin{equation}
+y = \lim_{k \to \infty} y_k = \lim_{k \to \infty} Ax_k . \tag{3.4.3}
+\end{equation}
+
+Además, por la continuidad de la norma tenemos
+\begin{equation}
+\|y\| = \lim_{k \to \infty} \|y_k\| = \|A\| . \tag{3.4.4}
+\end{equation}
+
+Mostraremos ahora que si \(A\) es simétrico, entonces el vector unitario \(z = y/\|A\|\) es un vector máximo de \(A\).
+
+En efecto, tenemos
+\begin{align}
+\|y_k\|^2 &= \|Ax_k\|^2 = (x_k, A^\dagger y_k) = \nonumber \\
+&= (x_k, Ay_k) \le \|x_k\|\,\|Ay_k\| \le \|A\|\,\|y_k\| , \tag{3.4.5}
+\end{align}
+de modo que, en el límite \(k \to \infty\), resulta
+\begin{equation}
+\|A\|^2 \le \lim_{k \to \infty} \|Ay_k\| = \|Ay\| \le \|A\|^2 . \tag{3.4.6}
+\end{equation}
+
+Por lo tanto, \(\|Az\| = \|A\|\), con \(\|z\| = 1\). 
+
+\textbf{Lema} 3.5: Todo operador completamente continuo \(A\), definido sobre un espacio euclídeo completo, tiene un autovector de autovalor \(\lambda = |A\|\) o  \(\lambda = -|A\|\)
+
+\textbf{Lema} 3.6: Sea \(A\) un operador simétrico y completamente continuo en un euclídeo completo. Entonces \(A\) tiene un conjunto fínito de autovectores ortonormales entre sí correspondientes a autovalores que, en valor absoluto, superan a un número \(\delta > 0\).
+
+\(\rightarrow\) El Lema 3.6 implica que si un operador simétrico completamente continuo tiene un número infinito de autovalores no nulos, ellos forman una secuencia que converge al origen. Además, la degeneración de cualquier autovalor no nulo es finita (es decir, los subespacios característicos correspondientes a autovalores \(\lambda \neq 0\) son de dimensión finita).
+
+A partir de estos resultados podemos concluir que si un operador simétrico completamente continuo \(A\) tiene un conjunto infinito de autovalores no nulos, éstos pueden ser dispuestos en orden decreciente de sus valores absolutos, de modo que formen una secuencia convergente a \(0\). Los correspondientes autovectores son, por construcción, ortogonales entre sí, aún cuando correspondan al mismo autovalor.
+
+En esas condiciones, obtenemos un conjunto numerable de autovectores ortonormales, \(\{e_1, e_2, \dots, e_k, \dots\}\), cuyos autovalores, que satisfacen
+\begin{equation}
+\| A \| = |\lambda_1| \ge |\lambda_2| \ge \dots \ge |\lambda_k| \ge \dots , \tag{3.4.9}
+\end{equation}
+forman una secuencia que converge al origen, \(\lambda_k \to 0\).
+
+\textbf{Lema} 3.7: Si un vector no nulo \(z \in \mathbf{E}\) es ortogonal a todos los autovectores \(e_k\) correspondientes a autovalores no nulos de un operador simétrico completamente continuo \(A\), definido sobre un espacio euclídeo completo \(\mathbf{E}\), entonces \(z\) es un autovector de \(A\) correspondiente al autovalor \(0\).
+
+\textbf{Teorema} 3.3: Sea \(A\) un operador simétrico y compacto definido en un euclídeo completo, entonces todo vector \(x\in E\) puede ser representado como la suma de dos vectores ortogonales entre si \(x = u + v\), donde \(u\) es el límite de una suma que se extiende sobre el conjunto de autovectores ortonormales de \(A\) correspondientes a autovalores no nulos\\
+\(u = \sum_{\{e_k | k\neq 0\}} a_k e_k \space \text{con } a_k = (e_k, x)\) y \(v\) es un autovector de \(A\) correspondiente al autovalor nulo, \(A v = 0 = 0 v.\)\\
+
+\textbf{Teorema} 3.4: Todo operador simétrico y completamente continuo definido sobre un espacio de Hilbert tiene un sistema ortonormal completo de vectores. 
+
+\(\rightarrow\) Sea \(A\) un operador integral de Fredholm con núcleo hermítico \(K(t,s)\) y de cuadrado sumable. Como \(A\) es autoadjunto y compacto, existe una base ortonormal completa de autovectores \(\{e_k\}\) con autovalores \(\{\lambda_k\}\), tales que \(Ae_k=\lambda_k e_k.\)
+
+Aplicando la desigualdad de Bessel a los coeficientes de Fourier de \(K(t,s)\), se demuestra que \(\sum_{k=1}^{\infty}\lambda_k^2<\infty.\)
+
+Es decir, los autovalores forman una sucesión cuadrado-sumable. Esta propiedad es característica de los operadores integrales con núcleo de cuadrado sumable (operadores de Hilbert-Schmidt).
+
+Por otra parte, cualquier función \(x\in L^2(a,b)\) puede desarrollarse como \(x=\sum_{k=1}^{\infty} a_k e_k, \qquad a_k=(e_k,x).\)
+
+Al aplicar el operador \(A\), se obtiene \(Ax=\sum_{k=1}^{\infty}\lambda_k a_k e_k.\)
+
+Por lo tanto, \(A\) actúa multiplicando cada componente espectral por su autovalor correspondiente. En consecuencia, toda función de \(\operatorname{Rank}(A)\) puede representarse como límite en media de una serie de autovectores asociados a autovalores no nulos.
+
+En resumen, un operador integral hermítico compacto puede diagonalizarse respecto de sus autovectores, sus autovalores satisfacen \(\sum_{k=1}^{\infty}\lambda_k^2<\infty\)
+
+y la imagen del operador está generada por los autovectores correspondientes a autovalores distintos de cero.\\
+
+\textbf{Teorema} 3.5: Si el núcleo \(K(t,s)\), hermítico y de cuadrado sumable, satisface la \textbf{condición de Hilbert - Schmidt}
+\begin{equation}
+k(t)^2 = \int_a^b |K(t,s)|^2 \, ds \le M^2 
+\end{equation}
+donde \(M\) es una constante independiente de \(t\), entonces toda función \(y(t)\) en el rango del operador integral \(A\) que define ese núcleo tiene un desarrollo en serie de autofunciones de \(A\) que no sólo converge en media a \(y(t)\), sino también absoluta y uniformemente.
+
+\subsection{Ecuaciones integrales inhomogénes}
+
+Partimos de la ecuación:
+\(\varphi(t) = f(t) + \int_a^b K(t,s)\varphi(s)\,ds\)
+donde \(f(t)\) y \(K\) son funciones conocidas y la función incognita \(\varphi(t)\) aparece bajo el signo integral. Si \(f(t) \in \mathbf{L}_2(a,b)\) y \(K(t,s) = K(s,t)^* \in \mathbf{L}_2((a,b) \times (a,b))\), la anterior ecuación integral puede ser interpretada como
+\begin{equation}
+\varphi(t) = f(t) + A\varphi(t)
+\end{equation}
+donde \(A\) es el operador integral de Fredholm cuyo núcleo (hermítico y de cuadrado sumable) es \(K(t,s)\).
+Como el operador \(A\) así definido es simétrico y compacto, tiene un sistema ortonormal completo de autovectores, \(A e_k(t) = \lambda_k e_k(t) , k \in \mathbb{N}\). Esto garantiza un sistema ortonormal completo de autofunciones \(\{e_k\}\) con autovalores reales \(\lambda_k \to 0\) (si son infinitos).
+\begin{itemize}
+    \item Proyectando sobre \(e_k\) y usando simetría \((e_k, A\varphi) = (Ae_k, \varphi) = \lambda_k (e_k, \varphi)\), se obtiene:
+    \[
+    (1 - \lambda_k)(e_k, \varphi) = (e_k, f)
+    \]
+    \item Para \(\lambda_k \neq 1\), esto fija unívocamente el coeficiente de Fourier \(a_k = (e_k, \varphi) = \frac{(e_k, f)}{1 - \lambda_k}\), y la desigualdad de Bessel asegura que la serie \(\phi(t)\) converge en \(\mathbf{L}_2(a,b)\).
+\end{itemize}
+
+Si \(\lambda = 1\), todo el comportamiento de existencia y unicidad se decide según si \(1\) es autovalor de \(A\) o no:
+\begin{itemize}
+    \item \textbf{Si \(\lambda = 1\) NO es autovalor:} hay \textbf{solución única}, dada por:
+    \[
+    \varphi(t) = f(t) + \sum_{\{e_k \mid \lambda_k \neq 0, 1\}} \frac{\lambda_k}{1 - \lambda_k}(e_k, f)\,e_k(t)
+    \]
+    (basta conocer las autofunciones de autovalores no nulos).
+    \item \textbf{Si \(\lambda = 1\) SÍ es autovalor:} su subespacio propio \(\mathbf{E}_{(1)}\) tiene \textbf{dimensión finita} \(n\) (con base ortonormal \(\{\mathcal{E}_1, \dots, \mathcal{E}_n\}\)):
+    \begin{itemize}
+        \item \textbf{Si \(f\) NO es ortogonal a \(\mathbf{E}_{(1)}\):} \textbf{no existe solución}.
+        \item \textbf{Si \(f \perp \mathbf{E}_{(1)}\):} \textbf{existen infinitas soluciones} (no es única, dado que los n coeficientes de furier \((e_k, \varphi)\) quedan indeterminados), la solución general en este caso se escribe como la suma de \(\phi(t)\) y la solución general de la eq homogénea\\ 
+        \(\varphi(t) = \phi(t) + \phi_1(t) = f(t) + \sum_{\{e_k | \lambda_k \neq 0,1\}} \frac{\lambda_k(e_k, f)}{(1- \lambda_k)}\, e_k(t) + \phi_1(t)\) \\
+        sumando una combinación arbitraria \(\phi_1(t) = \sum_{j=1}^n c_j \mathcal{E}_j(t)\) de autofunciones con autovalor \(1\).
+    \end{itemize}
+    \item \textbf{Regularidad de la diferencia \(\varphi - f\):} como \(\varphi - f = A\varphi \in \operatorname{Ran}(A)\), si \(K\) cumple la condición de Hilbert-Schmidt, la serie converge \textbf{absoluta y uniformemente} (y si \(K\) es continuo, \(\varphi - f\) es continua).
+\end{itemize}
+
+Para armar la solución necesitás autovalores \(\lambda \neq 0\) y autofunciones para un operador de Fredholm cuando el núcleo es degenerado (no necesariamente simétrico):
+\[
+K(t,s) = \sum_{k=1}^n \varphi_k(t)\psi_k(s)^* , \varphi_k(t)\psi_k(s)\in L^2(a,b) 
+\]
+donde los conjuntos \(\{\varphi_k , k = 1, \dots, n\}\) y \(\{\psi_k , k = 1, \dots, n\}\) son linealmente independientes.
+
+Está claro que todo vector no nulo ortogonal a los \(\{\psi_k , k = 1, \dots, n\}\) es un autovector del operador integral \(A\) correspondiente al autovalor \(0\). Como \(A\) aplica todo \(\mathbf{L}_2(a,b)\) en el subespacio de dimensión finita generado por las funciones \(\{\varphi_k , k = 1, \dots, n\}\), todo autovector correspondiente a un autovalor no nulo deber estar contenido en ese subespacio. Entonces:
+
+\begin{itemize}
+    \item Cualquier autovector con \(\lambda \neq 0\) es combinación lineal \(e(t) = \sum_{k=1}^n c_k \varphi_k(t)\).
+    \item Sustituir en \(Ae = \lambda e\) (usando independencia lineal de \(\{\varphi_k\}\)) reduce el problema a un \textbf{sistema algebraico lineal homogéneo de \(n \times n\)}:
+    \[
+    (\mathbf{M} - \lambda \mathbf{1})\bar{c} = \bar{0}, \qquad \mathbf{M}_{kl} = (\psi_k, \varphi_l)
+    \]
+    Los autovalores \(\lambda \neq 0\) son las raíces de \(\det(\mathbf{M} - \lambda \mathbf{1}) = 0\) (polinomio de grado a lo sumo \(n\)).
+    \item \textbf{Y si \(K\) no es degenerado:} se aproxima en \(\mathbf{L}_2((a,b)\times(a,b))\) por sumas parciales degeneradas \(K_n(t,s)\) (por ejemplo, de su desarrollo en serie ortonormal) y se aplica el mismo método matricial.
+\end{itemize}
+
+En resumen: \textbf{primero} chequeás si \(\lambda = 1\) es autovalor y la ortogonalidad de \(f\) para saber si hay solución única, infinitas o ninguna; \textbf{segundo}, para hallar autovalores/autofunciones, llevás el núcleo degenerado (o su aproximación degenerada) a un problema matricial finito.
+
+\footnote{Acá sigue lo del método de Rayleigh y Ritz de buscar autovectores y autovalores por medio de calculo variacional, no lo usamos jámas y si lo tengo que usar me levanto y me voy, esta materia no vale tanto.}
+
+Consideremos ahora un operador lineal \textit{no acotado} \(L\), definido sobre un subespacio \(\mathcal{D}(L)\) de un espacio euclídeo \(\mathbf{E}\). Un operador lineal \textit{acotado} \(A\), definido sobre todo \(E\), se dice \textbf{inverso} de \(L\) si se satisfacen las siguientes condiciones:
+\begin{enumerate}
+    \item[a)] \(\forall x \in \mathbf{E}\) se cumple que \(A x \in \mathcal{D}(L)\) y \(L A x = x\),
+    \item[b)] \(\forall y \in \mathcal{D}(L)\) es \(A L y = y\),
+\end{enumerate}
+Es decir, \(A\) es el inverso de \(L\) si es su inverso tanto a izquierda como a derecha.\\
+
+\textbf{Lema} 3.8: Supongamos que un operador lineal simétrico y completamente continuo \(A\), definido sobre un espacio euclídeo \(\mathbf{E}\), es el inverso de un operador lineal no acotado \(L\), definido sobre un subespacio \(\mathcal{D}(L) \subset \mathbf{E}\). Entonces
+\begin{itemize}
+    \item los autovalores de \(A\) son todos no nulos
+    \item los autovalores de \(L\) son todos no nulos
+    \item todo autovector de \(A\) correspondiente al autovalor \(\lambda\) es también un autovector de \(L\) correspondiente al autovalor \(\mu = 1/\lambda\).
+\end{itemize}
+
+Supongamos que \(A x = \mathbf{0}\), entonces \(x = (LA) x = L(Ax) = L\mathbf{0} = \mathbf{0}\). Pero \(x = \mathbf{0}\) no es un autovector de \(A\).
+
+Similarmente se prueba que si \(L y = \mathbf{0} \Rightarrow y = \mathbf{0}\).
+
+Supongamos ahora que \(A x = \lambda x\), con \(\lambda \neq 0\). Entonces, \(x = (LA) x = L(Ax) = L(\lambda x) = \lambda L x \Rightarrow L x = \mu x\), con \(\mu = 1/\lambda\). \hfill \(\square\) \\
+
+\textbf{Teorema} 3.6 :Sea \(L\) un operador lineal no acotado, definido sobre un subespacio \(\mathcal{D}(L)\) de un espacio de Hilbert \(\mathbf{E}\). Si \(L\) tiene por inversa a un operador lineal simétrico y completamente continuo \(A\), entonces \(L\) también tiene un sistema ortonormal y completo de autovectores correspondientes a autovalores no nulos. En particular, \(L\) está densamente definido.
+
+\subsection{Operador de Sturm-Liouville (Here we go again :( ) }

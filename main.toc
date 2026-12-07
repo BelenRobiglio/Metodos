@@ -10,5 +10,7 @@
 \contentsline {subsection}{\numberline {2.4}Complementos ortogonales}{6}{subsection.2.4}%
 \contentsline {subsection}{\numberline {2.5}Cositas de la práctica}{7}{subsection.2.5}%
 \contentsline {section}{\numberline {3}Formas y operadores sobre espacios de Hilbert}{7}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Operador integral de Fredholm}{8}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.1}Operador integral de Fredholm}{7}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Operadores completamente continuos}{9}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Ecuaciones integrales inhomogénes}{11}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Operador de Sturm-Liouville (Here we go again :( ) }{13}{subsection.3.4}%
