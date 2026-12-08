@@ -1,6 +1,6 @@
 \section{Formas y operadores sobre espacios de Hilbert}
 
-\(\textbf{Teorema}\) 3.1 \((\textbf{Teorema de representación de Risz})\): Toda funcional lineal acotada f(x) en un espacio de euclídeo completo E puede ser representada como el producto escalar por un vector fijo del espacio, \(f(x) \equiv \langle z,x \rangle z \in E\). Este vector z es único. 
+\(\textbf{Teorema}\) 3.1 \((\textbf{Teorema de representación de Riesz})\): Toda funcional lineal acotada f(x) en un espacio de euclídeo completo E puede ser representada como el producto escalar por un vector fijo del espacio, \(f(x) \equiv \langle z,x \rangle z \in E\). Este vector z es único. 
 
 \subsection{Operador integral de Fredholm}
 Todo operador lineal acotado es continuo. Un ejemplo
@@ -89,11 +89,17 @@ Por lo tanto, un operador integral de Fredholm de núcleo de cuadrado integrable
 \textbf{Teorema 3.2}: Todo operador integral de Fredholm de núcleo de cuadrado sumable es compacto. Este resultado vale, en particular ciando el núcleo K(t,s) es continuo en una región compacta \(a\leq t,\space s\leq b\) \\
 
 \begin{itemize}
-    \item Núcleo de cuadrado sumable \(\rightarrow\) pertenece a \(L^2(\Omega \times \Omega)\) \(\|K\|_{L^2(\Omega \times \Omega)}^2 = \int_{\Omega} \int_{\Omega} |K(x, y)|^2 \, dx \, dy < \infty\)
+    \item Núcleo de cuadrado sumable \(\rightarrow\) pertenece a \(L^2(\Omega \times \Omega)\)
+    \[
+    \begin{aligned}
+    \|K\|_{L^2(\Omega \times \Omega)}^2 &= \int_{\Omega} \int_{\Omega} |K(x, y)|^2 \, dx \, dy \\
+    &< \infty
+    \end{aligned}
+    \]
     \item Núcleo degenerado \(\rightarrow\) \(K(x,y)=\sum_{k=1}^{N} a_k(x) b_k(y)\), puede escribirse como una combinación lineal finita de productos de funciones separables.
 \end{itemize}
-
 \textbf{Lema} 3.3: Todo operador lineal completamente continuo es acotado, y, por lo tanto continuo\\
+
 \textbf{Lema} 3.4: Todo operador lineal \textbf{simétrico} y compacto \(A\), definido sobre un euclídeo completo \(E\) tiene un vector máximo. 
 Supongamos que \(A \neq \mathbf{O}\) (en cuyo caso este enunciado vale trivialmente).
 
@@ -126,44 +132,36 @@ de modo que, en el límite \(k \to \infty\), resulta
 \|A\|^2 \le \lim_{k \to \infty} \|Ay_k\| = \|Ay\| \le \|A\|^2 . \tag{3.4.6}
 \end{equation}
 
-Por lo tanto, \(\|Az\| = \|A\|\), con \(\|z\| = 1\). 
+Por lo tanto, \(\|Az\| = \|A\|\), con \(\|z\| = 1\). \\
 
-\textbf{Lema} 3.5: Todo operador completamente continuo \(A\), definido sobre un espacio euclídeo completo, tiene un autovector de autovalor \(\lambda = |A\|\) o  \(\lambda = -|A\|\)
+\textbf{Lema} 3.5: Todo operador completamente continuo \(A\), definido sobre un espacio euclídeo completo, tiene un autovector de autovalor \(\lambda = |A\|\) o  \(\lambda = -|A\|\)\\
 
-\textbf{Lema} 3.6: Sea \(A\) un operador simétrico y completamente continuo en un euclídeo completo. Entonces \(A\) tiene un conjunto fínito de autovectores ortonormales entre sí correspondientes a autovalores que, en valor absoluto, superan a un número \(\delta > 0\).
+\textbf{Lema} 3.6: Sea \(A\) un operador simétrico y completamente continuo en un euclídeo completo. Entonces \(A\) tiene un conjunto fínito de autovectores ortonormales entre sí correspondientes a autovalores que, en valor absoluto, superan a un número \(\delta > 0\).\\
 
 \(\rightarrow\) El Lema 3.6 implica que si un operador simétrico completamente continuo tiene un número infinito de autovalores no nulos, ellos forman una secuencia que converge al origen. Además, la degeneración de cualquier autovalor no nulo es finita (es decir, los subespacios característicos correspondientes a autovalores \(\lambda \neq 0\) son de dimensión finita).
 
-A partir de estos resultados podemos concluir que si un operador simétrico completamente continuo \(A\) tiene un conjunto infinito de autovalores no nulos, éstos pueden ser dispuestos en orden decreciente de sus valores absolutos, de modo que formen una secuencia convergente a \(0\). Los correspondientes autovectores son, por construcción, ortogonales entre sí, aún cuando correspondan al mismo autovalor.
-
-En esas condiciones, obtenemos un conjunto numerable de autovectores ortonormales, \(\{e_1, e_2, \dots, e_k, \dots\}\), cuyos autovalores, que satisfacen
+A partir de estos resultados podemos concluir que si un operador simétrico completamente continuo \(A\) tiene un conjunto infinito de autovalores no nulos, éstos pueden ser dispuestos en orden decreciente de sus valores absolutos, de modo que formen una secuencia convergente a \(0\). Los correspondientes autovectores son, por construcción, ortogonales entre sí, aún cuando correspondan al mismo autovalor. En esas condiciones, obtenemos un conjunto numerable de autovectores ortonormales, \(\{e_1, e_2, \dots, e_k, \dots\}\), cuyos autovalores, que satisfacen
 \begin{equation}
 \| A \| = |\lambda_1| \ge |\lambda_2| \ge \dots \ge |\lambda_k| \ge \dots , \tag{3.4.9}
 \end{equation}
-forman una secuencia que converge al origen, \(\lambda_k \to 0\).
+forman una secuencia que converge al origen, \(\lambda_k \to 0\).\\
 
-\textbf{Lema} 3.7: Si un vector no nulo \(z \in \mathbf{E}\) es ortogonal a todos los autovectores \(e_k\) correspondientes a autovalores no nulos de un operador simétrico completamente continuo \(A\), definido sobre un espacio euclídeo completo \(\mathbf{E}\), entonces \(z\) es un autovector de \(A\) correspondiente al autovalor \(0\).
+\textbf{Lema} 3.7: Si un vector no nulo \(z \in \mathbf{E}\) es ortogonal a todos los autovectores \(e_k\) correspondientes a autovalores no nulos de un operador simétrico completamente continuo \(A\), definido sobre un espacio euclídeo completo \(\mathbf{E}\), entonces \(z\) es un autovector de \(A\) correspondiente al autovalor \(0\).\\
 
 \textbf{Teorema} 3.3: Sea \(A\) un operador simétrico y compacto definido en un euclídeo completo, entonces todo vector \(x\in E\) puede ser representado como la suma de dos vectores ortogonales entre si \(x = u + v\), donde \(u\) es el límite de una suma que se extiende sobre el conjunto de autovectores ortonormales de \(A\) correspondientes a autovalores no nulos\\
 \(u = \sum_{\{e_k | k\neq 0\}} a_k e_k \space \text{con } a_k = (e_k, x)\) y \(v\) es un autovector de \(A\) correspondiente al autovalor nulo, \(A v = 0 = 0 v.\)\\
 
-\textbf{Teorema} 3.4: Todo operador simétrico y completamente continuo definido sobre un espacio de Hilbert tiene un sistema ortonormal completo de vectores. 
+\textbf{Teorema} 3.4: Todo operador simétrico y completamente continuo definido sobre un espacio de Hilbert tiene un sistema ortonormal completo de vectores. \\
 
 \(\rightarrow\) Sea \(A\) un operador integral de Fredholm con núcleo hermítico \(K(t,s)\) y de cuadrado sumable. Como \(A\) es autoadjunto y compacto, existe una base ortonormal completa de autovectores \(\{e_k\}\) con autovalores \(\{\lambda_k\}\), tales que \(Ae_k=\lambda_k e_k.\)
 
-Aplicando la desigualdad de Bessel a los coeficientes de Fourier de \(K(t,s)\), se demuestra que \(\sum_{k=1}^{\infty}\lambda_k^2<\infty.\)
+Aplicando la desigualdad de Bessel a los coeficientes de Fourier de \(K(t,s)\), se demuestra que \(\sum_{k=1}^{\infty}\lambda_k^2<\infty.\) Es decir, los autovalores forman una sucesión cuadrado-sumable. Esta propiedad es característica de los operadores integrales con núcleo de cuadrado sumable (operadores de Hilbert-Schmidt).
 
-Es decir, los autovalores forman una sucesión cuadrado-sumable. Esta propiedad es característica de los operadores integrales con núcleo de cuadrado sumable (operadores de Hilbert-Schmidt).
-
-Por otra parte, cualquier función \(x\in L^2(a,b)\) puede desarrollarse como \(x=\sum_{k=1}^{\infty} a_k e_k, \qquad a_k=(e_k,x).\)
-
-Al aplicar el operador \(A\), se obtiene \(Ax=\sum_{k=1}^{\infty}\lambda_k a_k e_k.\)
+Por otra parte, cualquier función \(x\in L^2(a,b)\) puede desarrollarse como \(x=\sum_{k=1}^{\infty} a_k e_k, \space a_k=(e_k,x).\) Al aplicar el operador \(A\), se obtiene \(Ax=\sum_{k=1}^{\infty}\lambda_k a_k e_k.\)
 
 Por lo tanto, \(A\) actúa multiplicando cada componente espectral por su autovalor correspondiente. En consecuencia, toda función de \(\operatorname{Rank}(A)\) puede representarse como límite en media de una serie de autovectores asociados a autovalores no nulos.
 
-En resumen, un operador integral hermítico compacto puede diagonalizarse respecto de sus autovectores, sus autovalores satisfacen \(\sum_{k=1}^{\infty}\lambda_k^2<\infty\)
-
-y la imagen del operador está generada por los autovectores correspondientes a autovalores distintos de cero.\\
+En resumen, un operador integral hermítico compacto puede diagonalizarse respecto de sus autovectores, sus autovalores satisfacen \(\sum_{k=1}^{\infty}\lambda_k^2<\infty\) y la imagen del operador está generada por los autovectores correspondientes a autovalores distintos de cero.\\
 
 \textbf{Teorema} 3.5: Si el núcleo \(K(t,s)\), hermítico y de cuadrado sumable, satisface la \textbf{condición de Hilbert - Schmidt}
 \begin{equation}
@@ -224,9 +222,7 @@ Está claro que todo vector no nulo ortogonal a los \(\{\psi_k , k = 1, \dots, n
     \item \textbf{Y si \(K\) no es degenerado:} se aproxima en \(\mathbf{L}_2((a,b)\times(a,b))\) por sumas parciales degeneradas \(K_n(t,s)\) (por ejemplo, de su desarrollo en serie ortonormal) y se aplica el mismo método matricial.
 \end{itemize}
 
-En resumen: \textbf{primero} chequeás si \(\lambda = 1\) es autovalor y la ortogonalidad de \(f\) para saber si hay solución única, infinitas o ninguna; \textbf{segundo}, para hallar autovalores/autofunciones, llevás el núcleo degenerado (o su aproximación degenerada) a un problema matricial finito.
-
-\footnote{Acá sigue lo del método de Rayleigh y Ritz de buscar autovectores y autovalores por medio de calculo variacional, no lo usamos jámas y si lo tengo que usar me levanto y me voy, esta materia no vale tanto.}
+En resumen: \textbf{primero} chequeás si \(\lambda = 1\) es autovalor y la ortogonalidad de \(f\) para saber si hay solución única, infinitas o ninguna; \textbf{segundo}, para hallar autovalores/autofunciones, llevás el núcleo degenerado (o su aproximación degenerada) a un problema matricial finito. \footnote{Acá sigue lo del método de Rayleigh y Ritz de buscar autovectores y autovalores por medio de calculo variacional, no lo usamos jámas y si lo tengo que usar me levanto y me voy, esta materia no vale tanto.}\\
 
 Consideremos ahora un operador lineal \textit{no acotado} \(L\), definido sobre un subespacio \(\mathcal{D}(L)\) de un espacio euclídeo \(\mathbf{E}\). Un operador lineal \textit{acotado} \(A\), definido sobre todo \(E\), se dice \textbf{inverso} de \(L\) si se satisfacen las siguientes condiciones:
 \begin{enumerate}
@@ -251,3 +247,115 @@ Supongamos ahora que \(A x = \lambda x\), con \(\lambda \neq 0\). Entonces, \(x 
 \textbf{Teorema} 3.6 :Sea \(L\) un operador lineal no acotado, definido sobre un subespacio \(\mathcal{D}(L)\) de un espacio de Hilbert \(\mathbf{E}\). Si \(L\) tiene por inversa a un operador lineal simétrico y completamente continuo \(A\), entonces \(L\) también tiene un sistema ortonormal y completo de autovectores correspondientes a autovalores no nulos. En particular, \(L\) está densamente definido.
 
 \subsection{Operador de Sturm-Liouville (Here we go again :( ) }
+
+Un operador de Sturm - Liouville definido sobre un espacio de funciones con una derivada segunda continua, \(y''(t) \in \mathcal{C}_2(a,b)\), donde \(-\infty < a < b < \infty\), opera de la forma
+\begin{equation}
+    Ly(t) = \bigl(p(t) y'(t)\bigr)' + q(t) y(t) = x(t)
+\end{equation}
+con \(x(t) \in \mathcal{C}_2(a,b)\) si las funciones reales \(p(t), p'(t)\) y \(q(t)\) son continuas en \([a,b]\).
+
+Si \(p(a) \neq 0 \neq p(b)\), este operador resulta simétrico si las funciones pertenecientes a su dominio de definición, \(\mathcal{D}(L)\), satisfacen además condiciones de contorno locales homogéneas de la forma
+\begin{equation}
+    \alpha y(a) + \beta y'(a) = 0, \quad \gamma y(b) + \delta y'(b) = 0
+\end{equation}
+
+con \(\alpha, \beta, \gamma, \delta \in \mathbb{R}\) tales que \(\alpha^2 + \beta^2 \neq 0 \neq \gamma^2 + \delta^2\).
+
+Un operador de esas características se dice \textbf{no singular} si la ecuación \(L\,y(t) = \mathbf{0}(t)\) no tiene en \(\mathcal{D}(L)\) soluciones no triviales.\footnote{Es una boludez pero es la típica boludez con la que te agarran después: Supongamos que \(L\) sea no singular, y que la ecuación \(L\,y(t) = x(t) \in \mathcal{C}_2(a,b)\) tenga una solución \(y(t) \in \mathcal{D}(L)\). Entonces esa solución es única, puesto que si tenemos que también es \(L\,z(t) = x(t)\), con \(z(t) \in \mathcal{D}(L)\), entonces \(L\bigl(y(t) - z(t)\bigr) = x(t) - x(t) = \mathbf{0}(t) \Rightarrow z(t) \equiv y(t)\) }\\
+
+\(\rightarrow \forall\) operador de Strum-Liouville no singular \(L: \mathcal{D}(L)\to \mathcal{C}_2(a,b)\) existe un operador integral de Fredholm \(A: \mathcal{C}_2(a,b) \to \mathcal{D}(L)\) cuyo núcleo K(t,s) es una función real simétrica y continua, que tiene la propiedad de que para toda función continua x(t), la función \(y(t)=Ax(t)= \int_{a}^{b} K(t,s)x(s)ds\) tiene una derivada segunda continua y satisface las condiciones de contorno, además de ser la única solución de la ecuación Ly(t)=x(t). En esas condiciones, L tiene inverso tanto a derecha como a izquierda
+    \(\rightarrow\) para hallarlo, dada cualquier función continua x(t) debemos hallar la solución de la ecuación diferencial inhomogénea \(\hat{L}_{y(t)} = p(t) y''(t) + p'(t) y'(t) + q(t) y(t) = x(t)\) que satisfaga las condiciones de contorno locales \(\hat{L}\) es entendido como un operador diferencial. \\
+
+    \(\rightarrow\) Toda ecuación diferencial homogénea de segundo orden con coeficientes continuos tiene dos soluciones \(u_1(t)\) y \(u_2(t)\) linealmente idependientes.\footnote{Creo que no tengo que explicar cómo se resuelve una diferencial}\\
+    \(\rightarrow\) El Wronskiano \(W(u_1, u_2)= u_1'u_2 - u_1 u_2'\)\\
+
+    \(\rightarrow\) El núcleo de un operador S-L,\(K(t,s)\), con \(a \le t, s \le b\), es real, simétrico y está acotado
+\(K(t,s) = \begin{cases} -\dfrac{u_1(t)\,u_2(s)}{C_0}, & t \le s, \\[10pt] -\dfrac{u_1(s)\,u_2(t)}{C_0}, & t > s, \end{cases}\) (3.8.24)
+es una función continua de sus dos variables, incluso en \(t = s\). Esta es la \textbf{función de Green}.\\ 
+
+ \(\rightarrow\) \(A\) es un operador integral de Fredholm simétrico y completamente continuo, que entonces tiene un conjunto ortonormal y completo de autovectores. Como el operador así construido es el inverso de \(L\), por el Teorema 3.6 concluimos que \(L\) tiene un conjunto ortonormal y completo de autovectores que corresponden a autovalores no nulos.
+
+Condiciones de contorno
+\begin{itemize}[label=$\star$]
+    \item \textbf{Dirichlet}: y(a)=0, y(b)=0 
+    \item \textbf{Neumann}: y'(a)=0, y'(b)=0 
+    \item \textbf{Robin}: \(\alpha y(a) + \beta y'(a) = 0, \quad \gamma y(b) + \delta y'(b) = 0\)
+\end{itemize}
+
+\textbf{Teorema} 3.7: Todo operador de Sturm - Liouville no singular tiene un conjunto ortonormal completo de autofunciones \(e_k(t) \in \mathcal{D}(L)\), \(k \in \mathbb{N}\). Además, toda función dos veces diferenciable que satisfaga las condiciones de contorno que especifican el dominio del operador, \(y(t) \in \mathcal{D}(L)\), tiene un desarrollo de Fourier respecto de los autovectores \(e_k(t)\) que converge absoluta y uniformemente.
+
+\[y(t) = A x(t) = \sum_{k=1}^{\infty} \lambda_k (e_k, x) e_k(t)\]
+
+\(\rightarrow\) Para extender los resultados anteriores a un operador de Sturm-Liouville \textbf{singular} \(L\) (que sí tiene autovalor nulo), se elige un \(\mu_0 \in \mathbb{R}\) que no sea autovalor de \(L\) y se define \(L_1 := L - \mu_0 \mathbf{I}\) sobre el mismo dominio. Como \(L_1\) es simétrico y no singular, conserva un sistema ortonormal completo de autofunciones \(e_k(t)\) con autovalores \(\mu_k \neq 0\), lo que implica que \(L\) comparte esas mismas autofunciones con autovalores \(\lambda_k = \mu_k + \mu_0\) (incluyendo el nulo) y permite expandir toda \(y(t) \in \mathcal{D}(L)\) en serie convergente absoluta y uniformemente.
+
+\subsection{Autovalores de operadores compactos}
+
+Sea \(A\) un operador completamente continuo definido sobre un espacio euclídeo \(\mathbf{E}\). En particular, \(A\) es acotado, de modo que
+\(\|\,A\,x\,\| \le \|\,A\,\|\,\|\,x\,\|, \quad \forall\, x \in \mathbf{E}.\) (4.1.1)
+
+Como no estamos suponiendo que este operador sea simétrico, sus autovalores (si existen) serán, en general, números complejos de módulo \(|\lambda| \le \|\,A\,\|\). Y los autovectores correspondientes a autovalores distintos no serán, en general, ortogonales entre sí.
+
+Supongamos que \(\mathbf{F} = \{x_1, x_2, \dots, x_k, \dots\} \subset \mathbf{E}\) sea un conjunto de autovectores linealmente independientes de \(A\) correspondientes a autovalores que en módulo superan a un número positivo \(\delta\),
+\(A\,x_k = \lambda_k\,x_k, \quad \text{con } \|\,A\,\| \ge |\lambda_k| > \delta > 0, \ \forall\, k.\) (4.1.2) \\
+
+Mediante el proceso usual de ortonormalización de una secuencia podemos generar el conjunto ortonormal \(\{e_1, e_2, \dots, e_k, \dots\}\), donde
+\(e_k = \sum_{j=1}^{k} a_{kj}\,x_j, \quad \text{con } e_k \perp x_l, \text{ para } l < k.\) (4.1.3)\\
+
+En esas condiciones, \(A\,e_k\) puede escribirse como la suma de dos vectores ortogonales entre sí,\\
+\(A\,e_k = \sum_{j=1}^{k} a_{kj}\,\lambda_j\,x_j = \lambda_k\,e_k + \sum_{j=1}^{k-1} a_{kj}\,(\lambda_j - \lambda_k)\,x_j,\) (4.1.4)\\
+lo mismo que la diferencia\\
+\(A\,e_k - A\,e_l = \lambda_k\,e_k + \left\{ \sum_{j=1}^{k-1} a_{kj}\,(\lambda_j - \lambda_k)\,x_j - \sum_{j=1}^{l} a_{lj}\,\lambda_j\,x_j \right\}\) (4.1.5)\\
+si \(l < k\). Entonces,\\
+\(\|\,A\,e_k - A\,e_l\,\|^2 = \|\,\lambda_k\,e_k\,\|^2 + \left\|\, \sum_{j=1}^{k-1} a_{kj}\,(\lambda_j - \lambda_k)\,x_j - \sum_{j=1}^{l} a_{lj}\,\lambda_j\,x_j \,\right\|^2 \ge \|\,\lambda_k\,e_k\,\|^2 = |\,\lambda_k\,|^2 > \delta^2 > 0.\) (4.1.6)\\
+
+Por lo tanto, el conjunto \(\{A\,e_1, A\,e_2, \dots, A\,e_k, \dots\}\) no contiene ninguna secuencia de Cauchy. Entonces, como \(A\) es compacto, el conjunto \(\{e_1, e_2, \dots, e_k, \dots\}\) debe tener un número finito de elementos, lo que significa que el subespacio lineal generado por los vectores del conjunto \(\mathbf{F}\), \(\mathcal{L}\{x_1, x_2, \dots, x_k, \dots\}\), tiene dimensión finita.\\
+
+En consecuencia, \textbf{los autovalores no nulos de un operador completamente continuo forman en el plano complejo, a lo sumo, una secuencia numerable que converge al origen. Además, la multiplicidad de cualquier autovalor no nulo es finita.}\\
+
+\(\rightarrow\) Dada una ecuación integral de Fredholm no hermítica \((\mathbf{I} - A)\varphi = f\) en \(\mathbf{L}_2(a,b)\) con núcleo \(K(t,s) \in \mathbf{L}_2((a,b)\times(a,b))\) (que define un operador compacto \(A\) y su adjunto \(A^\dagger\)) definifo como \(A^{\dagger}\psi(t) = \int_{a}^{b} K\left(s,t\right)^{*}\psi(s) \, ds.\)
+
+\begin{itemize}
+  \item \textbf{Existencia de solución:} Si el problema adjunto homogéneo \((\mathbf{I} - A^\dagger)\psi_1 = \mathbf{0}\)\( (4.2.5) \) tiene soluciones no triviales (autovectores de \(A^\dagger\) con autovalor \(1\)), existe solución solo si \(f(t)\) es ortogonal a ese subespacio propio (de dimensión finita por compacidad de \(A^\dagger\)).
+  \item \textbf{Unicidad de solución:} Si la ecuación homogénea \((\mathbf{I} - A)\varphi_1 = \mathbf{0}\)\( (4.2.8) \) tiene soluciones no triviales (autovectores de \(A\) con autovalor \(1\), también en un subespacio de dimensión finita), la solución de \((\mathbf{I} - A)\varphi = f\)\( (4.2.4) \), cuando existe, no es única, ya que se le puede sumar cualquier \(\varphi_1\).
+\end{itemize}
+
+\textbf{Teorema} 4.1:Consideremos la ecuación homogénea \( (4.2.8) \). Dos casos son posibles:
+\begin{enumerate}
+  \item \textit{I)} esa ecuación tiene solución única, \( \varphi_1(t) = \mathbf{0}(t) \),
+  \item \textit{II)} o bien tiene una solución no trivial \( \varphi_1(t) \neq \mathbf{0}(t) \).
+\end{enumerate}
+
+\textit{En el caso I)} la ecuación inhomogénea \( (4.2.4) \) tiene solución única \( \forall\, f(t) \in \mathbf{L}_2(a,b) \), lo mismo que la ec. \( (4.2.5) \) \( \forall\, g(t) \in \mathbf{L}_2(a,b) \).
+
+\textit{En el caso II)}, las ecuaciones homogéneas \( (4.2.8) \) y \( (4.2.6) \)\footnote{\( (4.2.6) \) \(\psi_{1}(t) - A^{\dagger} \psi_{1}(t) = 0(t)\)} tienen el mismo número finito \( n \) de soluciones linealmente independientes. La ecuación imhomogénea \( (4.2.4) \) tiene solución si y sólo si \( f(t) \) es ortogonal a las \( n \) soluciones linealmente independientes de \( (4.2.6) \), y en ese caso no es única, sino que está definida a menos de una solución arbitraria de \( (4.2.8) \). (Evidentemente, algo similar vale para la ec. \( (4.2.5) \)) \\
+
+\textbf{Corolario} 4.1.1: \textit{(de la alternativa de Fredholm)} Si \( A \) es un operador integral de Fredholm de núcleo de cuadrado sumable, entonces se tiene una de las siguientes dos posibilidades excluyentes:
+\begin{enumerate}
+  \item\textit{I)}la ecuación \( \varphi(t) - A\,\varphi(t) = f(t) \) tiene una solución \( \forall\, f(t) \in \mathbf{L}_2(a,b) \) (en cuyo caso la solución es única)
+  \item\textit{II)} o bien la ecuación homogénea \( \varphi_1(t) - A\,\varphi_1(t) = \mathbf{0}(t) \) tiene una solución no trivial.
+\end{enumerate}
+
+\(\rightarrow\) La ecuación integral \((\mathbf{I} - \mu\,A)\varphi = f\) para un parámetro complejo \(\mu \in \mathbb{C}\) y un operador integral compacto \(A\) con norma acotada por \(\|\,K(t,s)\,\| = K\). A partir de la alternativa de Fredholm, se distinguen dos tipos de parámetros:
+
+\begin{itemize}
+  \item \textbf{Valor regular (\(\mu\)):} La ecuación homogénea \((\mathbf{I} - \mu\,A)\varphi_1 = \mathbf{0}\) solo tiene la solución trivial, por lo que \((\mathbf{I} - \mu\,A)\varphi = f\) tiene solución única para toda \(f \in \mathbf{L}_2(a,b)\).
+  \item \textbf{Valor singular (\(\mu\)):} \((\mathbf{I} - \mu\,A)\varphi_1 = \mathbf{0}\) admite soluciones no triviales, lo que equivale a que \(1/\mu\) sea autovalor de \(A\).
+  \item \textbf{Distribución de valores singulares:} Como los autovalores no nulos de \(A\) forman a lo sumo una secuencia numerable que converge a \(0\) (contenida en un disco de radio \(\|\,A\,\| \le K\)), los valores singulares forman a lo sumo una secuencia numerable que diverge a infinito y queda fuera de un disco de radio \(\theta/K\) (\(0 < \theta < 1\)), asegurando un entorno de \(\mu = 0\) libre de valores singulares.
+\end{itemize}
+
+\subsection{Operador resolvente}
+
+Sea \(\mu \in \mathbb{C}\) un valor regular de la ecuación
+\((\mathbf{I} - \mu\,A)\,\varphi = f,\) (4.4.1)
+donde \(A\) es un operador completamente continuo definido sobre un espacio de Hilbert \(\mathbf{E}\). Entonces (4.4.1) tiene una solución única \(\forall\, f \in \mathbf{E}\), de modo que existe una correspondencia biunívoca entre la solución \(\varphi\) y la inhomogeneidad \(f\).
+
+En esas condiciones existe el inverso de \((\mathbf{I} - \mu\,A)\), y podemos expresar la solución de (4.4.1) como
+\(\varphi = R_\mu\,f\, \text{donde } R_\mu = (\mathbf{I} - \mu\,A)^{-1} : \mathbf{E} \to \mathbf{E}\,,\) (4.4.2)
+llamado \textbf{operador resolvente} de \(A\), está definido sobre todo el espacio de Hilbert y su rango es \(\mathrm{Rank}\,(R_\mu) = \mathbf{E}\).\\
+
+El operador \(R_\mu\) es evidentemente lineal, dado que la ecuación (4.4.1) es lineal. En efecto, si \((\mathbf{I} - \mu\,A)\,\varphi_{1,2} = f_{1,2}\) entonces la solución de
+\((\mathbf{I} - \mu\,A)\,\varphi = \alpha\,f_1 + \beta\,f_2\) (4.4.3)
+está dada por\\
+\(R_\mu\,(\alpha\,f_1 + \beta\,f_2) = \varphi = \alpha\,\varphi_1 + \beta\,\varphi_2 = \alpha\,R_\mu\,f_1 + \beta\,R_\mu\,f_2\,.\) (4.4.4)\\
+
+Se puede demostrar que el operador \(R_\mu\) es necesariamente acotado.
