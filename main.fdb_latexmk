@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 0 "main.bcf" "main.bbl" "main" 0 0
+["biber main"] 0 "main.bcf" "main.bbl" "main" 1796743727.16878 0
   "bibliografia.bib" 0 -1 0 ""
   "main.bcf" 0 -1 0 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796742951.92876 "d:/belen/Lic en física/Metodos/main.tex" "main.pdf" "main" 1796742955.55389 0
+["pdflatex"] 1796743723.54542 "d:/belen/Lic en física/Metodos/main.tex" "main.pdf" "main" 1796743727.16993 0
   "C:/Users/maria/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1783945580 82507 a9eef8696c92627b87e9975edea03b2a ""
   "C:/Users/maria/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1777221973 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/maria/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1777215004 13333528 4f574974789692ac3cb9a8a96a17f81b ""
@@ -163,17 +163,18 @@
   "C:/Users/maria/AppData/Local/Programs/MiKTeX/tex/latex/was/upgreek.sty" 1665850770 5794 9054e31be15d93f1e6bd28cca2b6643f ""
   "C:/Users/maria/AppData/Local/Programs/MiKTeX/tex/latex/wrapfig/wrapfig.sty" 1044403200 26220 3701aebf80ccdef248c0c20dd062fea9 ""
   "C:/Users/maria/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "d:/belen/Lic en física/Metodos/main.tex" 1796615568 442 5024e9baa0842f29ec1e579ec7eb54b3 ""
+  "d:/belen/Lic en física/Metodos/main.tex" 1796743448 461 20acf31909654735b11f38c07cbd0293 ""
   "librerias.tex" 1796506101 1081 3ee2723072da3f9c0d5d15c72771265c ""
-  "main.aux" 1796742954 3548 d16319256ac2a79787098069bb3e4be4 "pdflatex"
+  "main.aux" 1796743726 4588 d1f0f9e29e4cb1fd2340207f82de88e0 "pdflatex"
   "main.bbl" 0 -1 0 "biber main"
-  "main.out" 1796742954 4666 e7034118e5246344ddec43996690ae6c "pdflatex"
-  "main.run.xml" 1796742954 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
-  "main.tex" 1796615568 442 5024e9baa0842f29ec1e579ec7eb54b3 ""
-  "main.toc" 1796742954 2178 503d0522148102e77e8bcdc93de8b3c5 "pdflatex"
+  "main.out" 1796743726 5941 1d76e8bfdba9505ae876ddca14ebc978 "pdflatex"
+  "main.run.xml" 1796743726 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
+  "main.tex" 1796743448 461 20acf31909654735b11f38c07cbd0293 ""
+  "main.toc" 1796743726 2788 bf262b48c4e336c779dfb6acc5c6e38c "pdflatex"
   "practica1y2.tex" 1796687027 17987 fbb0d6d15cf002c868723c6536f83a27 ""
   "practica3.tex" 1796742832 15226 acdb1f13e4d3b83d3774ff63e6739858 ""
-  "practica4.tex" 1796742938 31573 a16cda97670829650beb1ee4c0075ec9 ""
+  "practica4.tex" 1796743442 37462 238968c781737ed45a8004bb69ad68d2 ""
+  "practica5.tex" 1796743718 6484 3aabc74f044667baa2600817cd2b29d5 ""
   (generated)
   "main.aux"
   "main.bcf"

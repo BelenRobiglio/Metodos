@@ -359,3 +359,85 @@ está dada por\\
 \(R_\mu\,(\alpha\,f_1 + \beta\,f_2) = \varphi = \alpha\,\varphi_1 + \beta\,\varphi_2 = \alpha\,R_\mu\,f_1 + \beta\,R_\mu\,f_2\,.\) (4.4.4)\\
 
 Se puede demostrar que el operador \(R_\mu\) es necesariamente acotado.
+
+\subsection{Contrucción de \(R_{\mu}\) en un entorno del origen}
+
+A partir de considerar el operador (no lineal) definido sobre \textbf{E} por la relación \(B \phi = \mu A \phi + f\), y evaluando la distancia entre las imágenes de dos vectores arbitrarios \(\phi, \psi \in \mathbf{E}\), se obtiene que \(\| B \phi - B \psi \|\leq | \mu | \| A \| \| \phi - \psi \|\). Tomando \(\mu\) tal que \(|\mu| \| A \| \leq \theta < 1\), se obtiene
+\begin{equation}
+    \| B \phi - B \psi \| \leq \theta \| \phi - \psi \| < \| \phi - \psi \|.
+\end{equation} 
+Un operador \(B\) con estas propiedades se dice \textbf{contractivo}.
+
+Todo operador contractivo tiene un único \textbf{punto fijo}, un único vector \(\phi \in \mathbf{E}\) tal que \(B\phi = \phi\). Partiendo de un vector arbitrario \(\phi_0 \in \mathbf{E}\), formemos la secuencia \(\phi_k = B\phi_{k-1}\), que es de cauchy (acotando por la geométrica), por lo que \(\lim_{k \to \infty} \| \varphi_{k+l} - \varphi_k \| = 0 \, , \; \forall \, l \, .\). Como \textbf{E} es un espacio completo, existe el límite de esta secuencia, y como \(B\) es contractivo, este vector es un punto fijo de \(B\). Por unicidad del límite, \(B\phi = lim_{k \to \infty} \phi_k = \phi\), y este opunto fijo es único.
+
+Esta construcción nos permite aproximar la solución de la ec. (4.4.1). Como 
+\begin{equation}
+    \varphi - \varphi_k \| \leq \frac{\theta^k}{1 - \theta} \, \| B \varphi_0 - \varphi_0 \| \, ,
+\end{equation}
+con \(\phi_0\) arbitrario. Eligiendo \(\phi_0 = 0\), se obtiene
+\begin{equation}
+    \phi = \sum_{o}^{\infty} \mu^k A^k f \, , 
+\end{equation} 
+cuya convergencia está garantizada para \(|\mu| \leq \frac{\theta}{\| A \|}\), con \(0 < \theta < 1\)
+
+De esta expresión surge que, en un entorno del origen del plano complejo \(\mu\), el operador resolvente del operador completamente continuo \(A\) es el límite de una serie de operadores,
+\begin{equation}
+R_{\mu} = \sum_{k=0}^{\infty} \mu^k A^k = \lim_{k \to \infty} \sum_{l=0}^{k} \mu^l A^l \, ,
+\label{gammamu}
+\end{equation}
+serie que converge en el sentido de la norma y que coincide con el desarrollo formal de \((\mathbf{I} - \mu A)^{-1}\) en serie de potencias de \(\mu\).
+
+\(R_{\mu}\) es una función analítica de la variable \(\mu\) (a valores operadores) en un entorno del origen, es posible mostrar que también lo es en un entorno de todo valor \(\mu\) regular. Para \(\lambda, \mu\) valores regulares de \(A\) compacto, el operador resolvente conmuta,
+\begin{equation}
+    R_{\mu}R_{\lambda} = R_{\lambda}R_{\mu}
+\end{equation}
+
+\subsection{Resolvente de operadores integrales}
+
+Para un operador integral de Fredholm de núcleo de cuadrado sumable, 
+\begin{equation}
+    A \varphi(t) = \int_a^b K(t, s) \, \varphi(s) \, ds \, ,
+\end{equation}
+con \(K^2 = \| K(t, s) \|^2 = \int_a^b \int_a^b |K(t, s)|^2 \, dt \, ds < \infty \, .\)
+Dado que \(A\) es completamente continuo, y su norma \(\| A \| \leq K \, ,\), se puede demostrar que en este caso el operador resolvente toma la forma
+\begin{equation}
+    R_{\mu} = I + \Gamma_{\mu},
+\end{equation}
+con \(\Gamma_{\mu}\) un operador integral de Fredholm de núcleo de cuadrado sumable. Este cumple que
+\begin{equation}
+    \Gamma(t, s; \mu) = \sum_{k=1}^{\infty} \mu^k \, K_k(t, s) \in \mathbf{L}_2 \big( (a, b) \times (a, b) \big) \, ,
+    \label{gammatsmu}
+\end{equation}
+donde \(K_k(t, s)\) son los \textbf{núcleos iterados}, que se obtienen recursivamente de la relación
+\begin{equation}
+    K_{k+1}(t, s) = \int_a^b K(t, r) \, K_k(r, s) \, dr \, , \quad K_1(t, s) = K(t, s) \, ,
+\end{equation}
+también de cuadrado sumable, y su norma satisface \(K_k \leq K^k\).
+
+\(\Gamma_{\mu}\) permite definir un nuevo operador integral de Fredholm,
+\begin{equation}
+    \Gamma_{\mu} f(t) := \int_a^b \Gamma(t, s; \mu) \, f(s) \, ds \, ,
+\end{equation}
+que resulta ser el límite de la serie \eqref{gammamu}.
+
+En consecuencia, la solución de una ecuación integral de la forma
+\begin{equation}
+\varphi(t) - \mu \int_a^b K(t, s) \, \varphi(s) \, ds = f(t) \, ,
+\end{equation}
+donde \(K(t, s)\) y \(f(t)\) son funciones de cuadrado sumable dadas y \(\mu \in \mathbb{C}\) satisface \(|\mu| \, K \leq \theta < 1\), puede escribirse como
+\begin{equation}
+\varphi(t) = R_{\mu} f(t) = f(t) + \int_a^b \Gamma(t, s; \mu) \, f(s) \, ds \, ,
+\end{equation}
+donde \(\Gamma(t, s; \mu) \in \mathbf{L}_2 \big( (a, b) \times (a, b) \big)\) es una función analítica de \(\mu\) que corresponde al límite de la serie de núcleos iterados.
+
+La condición \(|\mu| \, K \leq \theta < 1\) ha sido obtenida como una condición suficiente para la convergencia de la serie de núcleos iterados, pero hay situaciones en las que su radio de convergencia es mayor. Y allí donde la serie \eqref{gammatsmu} converge, ella se suma al núcleo \(\Gamma(t, s; \mu)\).
+
+Cuando un núcleo iterado se anula idénticamente, \(K_{n+1}(t, s) \equiv 0\), hace que todos los que le siguen también sean nulos, \(K_k(t, s) \equiv 0 \, , \; \forall \, k > n\). En esas condiciones, la serie \eqref{gammatsmu} se reduce a un polinomio de grado \(n\) en \(\mu\),
+\begin{equation}
+\Gamma(t, s; \mu) = \sum_{k=1}^{n} \mu^k \, K_k(t, s) \, ,
+\end{equation}
+que es una \textit{función entera} (analítica en todo el plano complejo). En tal caso, el operador integral de núcleo \(K(t, s)\) no tiene valores singulares (es decir, el operador integral no tiene autovalores no nulos). Esta situación suele ocurrir, en particular, para núcleos degenerados de la forma
+\begin{equation}
+    K(t, s) = \sum_{k=1}^{n} p_k(t) \, q_k^{*}(s) \, , \quad \text{con } p_k(t) \perp q_l(t) \, , \; k, l = 1, \dots, n \, .
+\end{equation}
+poner un ejemplo de la práctica o hablar de los operadores integrales de Volterra. Falta sección 4.8. Método de los determinantes de Fredholm, nunca lo usamos.

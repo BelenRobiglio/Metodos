@@ -1,0 +1,64 @@
+\section{Teoría de distribuciones}
+
+\subsection{El espacio \texorpdfstring{\(\mathcal{K}\)}{K}}
+
+Para definir las \textit{funciones generalizadas}, en lugar de ampliar el conjunto de funciones relajando sus propiedades (lo que reduciría el espacio de funcionales continuas), se restringe fuertemente el espacio de funciones de prueba y se exige una convergencia más estricta, logrando así agrandar el conjunto de funcionales lineales y continuas. Con este fin, se trabaja sobre el espacio métrico \(\mathcal{K}_N\), constituido por las funciones de soporte\footnote{Recordemos que el soporte de una función \(\phi(x)\), \(Sop(\phi(x))\), es la clausura del conjunto de
+puntos donde la función toma valores no nulos.} compacto con derivadas continuas hasta el orden \(N\), \(\mathcal{C}_0^N(\mathbb{R})\), estructurado con la distancia
+\[
+\rho_N(\varphi, \psi) := \max_{x \in \mathbb{R}} \left\{ |\varphi(x) - \psi(x)| + |\varphi'(x) - \psi'(x)| + \cdots + |\varphi^{(N)}(x) - \psi^{(N)}(x)| \right\} \, ,
+\]
+la cual implica la convergencia uniforme tanto de las funciones como de sus \(N\) primeras derivadas. Finalmente, se denomina \(\mathcal{K}_N^*\) al espacio dual formado por todas las funcionales lineales y continuas definidas sobre \(\mathcal{K}_N\).
+
+El \textbf{orden} de una funcional lineal y continua \(f \in \mathcal{K}^*\) es el mínimo \(N\) tal que \(f \in \mathcal{K}_N^*\). En particular, toda funcional lineal y continua sobre \(\mathcal{K}\) es de orden finito.
+
+El conjunto de las funciones que tienen derivadas continuas de todo orden y se anulan idénticamente fuera de un intervalo de longitud finita constituye el espacio lineal \(\mathcal{C}_0^\infty(\mathbb{R})\). Como sabemos, \(\mathcal{C}_0^\infty(\mathbb{R})\) es denso en \(\mathbf{L}_2(\mathbb{R})\). En ese sentido, se puede decir que \(\mathbf{L}_2(\mathbb{R})\) es el completamiento de \(\mathcal{C}_0^\infty(\mathbb{R})\) respecto de la distancia derivada de la norma \(\| \, \|_2\).
+
+En ese espacio lineal introducimos el siguiente \textbf{sentido de convergencia}: diremos que la sucesión \(\{\varphi_n(x)\} \subset \mathcal{C}_0^\infty(\mathbb{R})\) converge a la función \(\varphi(x) \in \mathcal{C}_0^\infty(\mathbb{R})\) si
+\begin{itemize}
+    \item \(\exists\) un intervalo de longitud finita \([a, b]\) fuera del cual las funciones \(\varphi(x)\) y \(\{\varphi_n(x)\}\) se anulan idénticamente,
+    \item \(\forall \, k \in \mathbb{N}\), la secuencia de derivadas de orden \(k\), \(\{\varphi_n^{(k)}(x)\}\) converge uniformemente a la correspondiente derivada del límite, \(\varphi^{(k)}(x)\).
+\end{itemize}
+Así estructurado, ese espacio lineal se denota por \(\mathcal{K}\) y es llamado \textbf{espacio básico}, de \textbf{funciones de prueba}. Tanto la derivación, como la multiplicación por funciones en \(\mathcal{C}_0^\infty(\mathbb{R})\) y las traslaciones sobre la recta, dejan invariante al espacio K. Todas estas operaciones son \textbf{continuas} respecto al sentido de convergencia adoptado.
+
+\subsection{Distribuciones sobre \texorpdfstring{\(\mathcal{K}\)}{K}}
+
+Se llama \textbf{distribución} (o función generalizada) definida sobre la recta a toda funcional lineal y continua sobre \(\mathcal{K}\), \(f: \mathcal{K} \rightarrow \mathbb{C}\).
+
+Consideremos \(f(x) \in \mathbf{L}_1^{(\mathrm{loc.})}(\mathbb{R})\). Se puede definir una distribución mediante
+\begin{equation}
+    f[\varphi] := \int_{-\infty}^{\infty} f^{*}(x) \, \varphi(x) \, dx \, ,
+\end{equation}
+que converge \(\forall \, \varphi(x) \in \mathcal{K}\). Toda distribución que puede ser representada de tal manera se dice \textbf{regular}. \(f[\varphi]\) es evidentemente lineal y, dado \(\varphi_n(x) \rightarrow \varphi(x)\) en \(\mathcal{K}\), \(f[\varphi]\) es continua.
+
+Si \(f(x) \in \mathbf{L}_2(\mathbb{R}) \Rightarrow f(x) \in \mathbf{L}_1(a, b)\), para todo intervalo compacto \([a, b]\). Por lo tanto, \(f(x) \in \mathbf{L}_1^{(\mathrm{loc.})}(\mathbb{R})\) y define una distribución regular,
+\begin{equation}
+    f[\varphi] = \int_{-\infty}^{\infty} f^{*}(x) \, \varphi(x) = (f, \varphi)_{\mathbf{L}_2(\mathbb{R})} \, ,
+\end{equation}
+que puede expresarse en términos del producto escalar en \(\mathbf{L}_2(\mathbb{R})\). Es por ello que usualmente se adopta la notación \((f, \varphi) := f[\varphi]\).
+
+Como ejemplos de distribuciones \textbf{singulares} (no regulares) tenemos la \textit{delta de Dirac}
+\begin{equation}
+    (\delta(x - x_0), \varphi(x)) := \varphi(x_0) \, ,
+\end{equation}
+y el \textit{valor principal} de \(1/x\)
+\begin{equation}
+    \left( \operatorname{VP} \frac{1}{x}, \varphi(x) \right) := \lim\nolimits_{\epsilon \to 0^{+}} \left\{ \int_{-\infty}^{-\epsilon} + \int_{\epsilon}^{\infty} \right\} \frac{\varphi(x)}{x} \, dx \, .
+\end{equation}
+Supongamos que \(\varphi(x) = 0\) para \(|x| > a > 0\), donde \(a = a[\varphi]\); entonces
+\begin{equation}
+\begin{split}
+\left( \operatorname{VP} \frac{1}{x}, \varphi(x) \right) &= \lim\nolimits_{\epsilon \to 0^{+}} \left\{ \int_{-a}^{-\epsilon} + \int_{\epsilon}^{a} \right\} \frac{\varphi(x) - \varphi(0) + \varphi(0)}{x} \, dx = \\[1.5ex]
+&= \int_{-a}^{a} \frac{\varphi(x) - \varphi(0)}{x} \, dx + \varphi(0) \lim\nolimits_{\epsilon \to 0^{+}} \left\{ \log(\epsilon/a) + \log(a/\epsilon) \right\} \, ,
+\end{split}
+\end{equation}
+donde el último término se anula. Para ver que es continua, basta con aplicar TVM.
+
+\subsection{Propiedades locales de las distribuciones}
+
+Las distribucines no tienen un sentido puntal como aplicaciones de \(\mathcal{K} \to \mathbb{C}\), pero sí es posible asignarles propiedades \textit{locales}.
+
+Una distribución es \textbf{nula} en un conjunto abierto si \(\forall \phi(x) \in \mathcal{K}\) cuyo soporte está contenido en ese conjunto es \((f, \phi) = 0\).
+
+\(x_0\) es un \textbf{punto esencial} de \(f\) si esta es no nula en todo entorno de un punto \(x_0\). Por ejemplo, \(x = 0\) es un punto esencial de la distribución regular dada por \(f(x) = x^2\), a pesar de que \(f(0) = 0\). 
+
+El conjunto de los puntos esenciales de una distribución constituye su \textbf{soporte}. Si una función de prueba \(\varphi_0(x) \in \mathcal{K}\) se anula idénticamente en un abierto que contiene al soporte de una distribución \(f\), entonces \((f, \varphi_0) = 0\). Por lo que \((f, \varphi + \varphi_0) = (f, \varphi)\), y podemos modificar la función de prueba fuera del soporte sin alterar su valor.
