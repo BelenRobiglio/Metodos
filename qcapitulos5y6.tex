@@ -1,0 +1,289 @@
+\section{Transformada de Fourier y lo mínimo de operadores no acotados}
+
+\subsection{Espacios $\mathbf{L}_p$}
+
+El conjunto de funciones
+\( \mathbf{L}_p(a,b) := \left\{ \varphi(x) : \int_a^b |\varphi(x)|^p \, dx < \infty \right\} \),
+
+con \( p \geq 1 \), constituye un espacio normado (de Banach) respecto de la norma\\
+\( \|\varphi(x)\|_p := \left\{ \int_a^b |\varphi(x)|^p \, dx \right\}^{\frac{1}{p}} \),\\
+
+la que a su vez determina la distancia\\
+\( \rho_p(\varphi, \psi) := \|\varphi - \psi\|_p \). \\
+
+El teorema de Riesz y Fischer establece que \( \mathbf{L}_p(a,b) \) es un espacio completo respecto de esa distancia.
+
+\subsection{Transformación de Fourier en \( \mathbf{L}_1(\mathbb{R}) \)}
+
+\textbf{Lema 5.1.} \textit{(Lema de Riemann - Lebesgue)} Dada una función \( \varphi \in \mathbf{L}_1(\mathbb{R}) \), se define su \textbf{transformada de Fourier} como\\
+\( \mathcal{F}[\varphi](\sigma) = \psi(\sigma):= \int_{-\infty}^{\infty} e^{-i\sigma x} \, \varphi(x) \, \frac{dx}{\sqrt{2\pi}} \),\\
+
+que es una función acotada, continua y que tiende a \( 0 \) cuando \( |\sigma| \to \infty \).
+
+Por lo tanto, la transformada de Fourier de toda función en \( \mathbf{L}_1(\mathbb{R}) \) es continua y tiende a \( 0 \) para \( \sigma \to \pm\infty \).
+
+También puede demostrarse que si la transformada de Fourier \( \psi(\sigma) \) de una función \( \varphi(x) \in \mathbf{L}_1(\mathbb{R}) \) es nula para todo \( \sigma \), \( \psi(\sigma) \equiv 0 \), entonces \( \varphi(x) = 0 \) en casi todo punto.
+
+Esto hace que la transformada de Fourier sea unívoca. En efecto, si \( \varphi_1(x) \), \( \varphi_2(x) \in \mathbf{L}_1(\mathbb{R}) \) tienen la misma transformada de Fourier \( \psi(\sigma) \), entonces, por ser \( \mathcal{F} \) lineal, \( \varphi_1(x) = \varphi_2(x) \) en casi todo punto.
+
+Así definida, la transformada de Fourier es una aplicación lineal de \( \mathbf{L}_1(\mathbb{R}) \) en el espacio de las funciones continuas que se anulan en el infinito. Pero no toda función con esas características es la transformada de Fourier de una función en \( \mathbf{L}_1(\mathbb{R}) \) (es decir, \( \mathcal{F} \) no es sobreyectiva en ese espacio).\\
+
+\(\rightarrow\) La \textbf{transformación de Fourier inversa} corresponde a
+
+\( \mathcal{F}^{-1}[\psi](x) = \varphi(x) = \lim_{N \to \infty} \int_{-N}^{N} e^{i\sigma x} \, \psi(\sigma) \, \frac{d\sigma}{\sqrt{2\pi}} \),\\
+
+definición que sólo vale bajo ciertas condiciones de regularidad sobre \( \varphi(x) \).\\
+
+\(\rightarrow\) No toda función de \(\mathbf{L}_2(\mathbb{R})\) tiene una transformada de Fourier en el sentido antes descrito, ya que no toda función de ese espacio es absolutamente integrable en la recta. Pero si es cierto que toda función de soporte compacto y de cuadrado sumable\footnote{\[
+\text{Condición de Dini:}
+\qquad
+\int_0^\delta \frac{\omega_f(t)}{t}\,dt < \infty
+\]
+
+\[
+\text{Soporte compacto: es distinta de cero solamente en una región acotada y cerrada.}
+\qquad
+\operatorname{supp}(f)
+=
+\overline{\{x\in\mathbb{R}:f(x)\neq 0\}}
+\]
+
+\[
+\text{Cuadrado integrable } (L^2):
+\qquad
+\int_{\mathbb{R}} |f(x)|^2\,dx < \infty
+\]} tiene una T.F en el sentido usual. De hecho, las funciones de soporte compacto y cuadraro sumable forman un conjunto \textit{denso} en \(\mathbf{L}_2(\mathbb{R})\). En efecto, dada \( \varphi(x) \in \mathbf{L}_2(\mathbb{R}) \) definimos\\
+
+\( \varphi_N(x) := \begin{cases} \varphi(x) \,, & |x| \leq N \,, \\[1.5ex] 0 \,, & |x| > N \,. \end{cases} \), \\
+
+Evidentemente, \( \varphi_N(x) \in \mathbf{L}_2(\mathbb{R}) \), \( \|\varphi_N\|_2 \leq \|\varphi\|_2 \) y \( \|\varphi_N\|_2 \to \|\varphi\|_2 \) cuando \( N \to \infty \).\\
+
+Además, \( \varphi_N \to \varphi \) en \( \mathbf{L}_2(\mathbb{R}) \) ya que\\
+
+\( \|\varphi_N - \varphi\|_2^2 = \int_{-\infty}^{\infty} |\varphi_N(x) - \varphi(x)|^2 \, dx = \|\varphi\|_2^2 - \|\varphi_N\|_2^2 \to 0 \,. \),\\
+
+
+\subsubsection{Espacio de Schwarts} 
+
+El espacio de Schwartz \( \mathcal{S} \) es el espacio lineal de funciones con derivadas de todo orden continuas y de decrecimiento rápido (es decir, que se anulan en el infinito más rápido que cualquier potencia de \(x^-1\))\\
+
+\( \varphi(x) \in \mathcal{S} \Rightarrow \begin{cases} \varphi(x) \in \mathcal{C}^{\infty}(\mathbb{R}) \,, \\[1.5ex] |x^k \varphi^{(q)}(x)| \leq K_{k,q}[\varphi] \,, \quad \forall \, k, q \,. \end{cases} \), \hfill (5.4.1)
+
+Nótese que, \( \forall \varphi \in \mathcal{S} \), resulta de (5.4.1) que \( x \, \varphi(x) \in \mathcal{S} \) y \( \varphi'(x) \in \mathcal{S} \). Entonces, \( \forall k, q \), \( x^k \varphi^{(q)}(x) \in \mathcal{S} \).
+
+Evidentemente, \( \mathcal{C}_0^{\infty}(\mathbb{R}) \subset \mathcal{S} \) y, en consecuencia, \( \mathcal{S} \) es denso en \( \mathbf{L}_2(\mathbb{R}) \). Este espacio cumple que \( \mathcal{C}_0^\infty(\mathbb{R}) \subset \mathcal{S} \subset \mathbf{L}_1(\mathbb{R}) \), que es denso en \( \mathbf{L}_2(\mathbb{R}) \), y que \( x\varphi \in \mathcal{S} \) y \( \varphi' \in \mathcal{S} \) (en general, \( x^k \varphi^{(q)}(x) \in \mathcal{S} \)).
+
+Sobre \( \mathcal{S} \), la transformada de Fourier \( \mathcal{F} \):
+\begin{itemize}
+  \item La transformada de Fourier es una aplicación de \( \mathcal{S} \) en ese mismo espacio (\( \mathcal{F}: \mathcal{S} \to \mathcal{S} \)). 
+  \item La imagen de la restricción de \( \mathcal{F} \) al espacio de Schwartz es \( \mathrm{Rank}(\mathcal{F}|_{\mathcal{S}}) = \mathcal{S} \). En efecto, \( \forall \, \psi \in \mathcal{S} \), \( \mathcal{F}^{-1}[\psi] = \varphi \in \mathcal{S} \), con \( \mathcal{F}[\varphi] = \psi \).
+  \item Produce funciones \( \psi(\sigma) \in \mathcal{C}^\infty(\mathbb{R}) \) con derivadas de todo orden de decrecimiento rápido; sus derivadas \( k \)-ésimas \( \psi^{(k)}(\sigma) \) provienen de integrales que convergen absoluta y uniformemente en \( \sigma \in \mathbb{R} \), son continuas y tienden a \( 0 \) en el infinito.
+  \item Tiene inversa \( \mathcal{F}^{-1} \) definida en todo \( \mathcal{S} \) (por la condición de Dini y el decrecimiento rápido), es biyectiva sobre \( \mathcal{S} \) y actúa como operador unitario (\( \mathcal{F}^\dagger \mathcal{F}|_{\mathcal{S}} = I \) y \( \mathcal{F}\mathcal{F}^\dagger|_{\mathcal{S}} = I \)).
+  \item Conserva el producto escalar y la norma \( \|\cdot\|_2 \) (por el teorema de Fubini, al estar \( \mathcal{S} \subset \mathbf{L}_1(\mathbb{R}) \)) y es un operador acotado y continuo sobre \( \mathcal{S} \).[cite: 5, 6]
+\end{itemize}
+
+Además, \( \mathcal{F} \) no es completamente continuo, pero comparte autofunciones con el operador de Sturm-Liouville no singular \( L\varphi(x) := \left(-\frac{d^2}{dx^2} + x^2\right)\varphi(x) \) sobre \( \mathcal{S} \), cuyos autovectores son las funciones de Hermite \( \varphi_n(x) = H_n(x)e^{-x^2/2} \) con autovalores no degenerados \( (2n+1) \).[cite: 5] Como \( \mathcal{F} \) deja invariantes los subespacios característicos unidimensionales de \( L \) y cumple \( \mathcal{F}^2[\varphi(x)] = \varphi(-x) \) y \( \mathcal{F}^4|_{\mathcal{S}} = I \), las \( \varphi_n(x) \) son autofunciones de \( \mathcal{F} \) con autovalores \( \mu_n = (-i)^n \) (raíces cuartas de la unidad).\\
+
+\textbf{Teorema 5.1.} \textit{\textbf{(de Plancherel)}}: Si \( \varphi(x) \in \mathbf{L}_2(\mathbb{R}) \), existe en \( \mathbf{L}_2(\mathbb{R}) \) el límite\\
+
+\( \mathcal{F}[\varphi(x)](\sigma) := \psi(\sigma) = \lim_{N \to \infty} \int_{-N}^{N} e^{-i\sigma x} \, \varphi(x) \, \frac{dx}{\sqrt{2\pi}} \), \hfill (5.5.10)\\
+
+que, por definición, es la transformada de Fourier de \( \varphi(x) \). Así definido, \( \mathcal{F} : \mathbf{L}_2(\mathbb{R}) \to \mathbf{L}_2(\mathbb{R}) \) es un operador acotado que preserva la norma, \( \|\psi\|_2 = \|\varphi\|_2 \).\\
+
+Si además \( \varphi(x) \in \mathbf{L}_1(\mathbb{R}) \), entonces existe el límite doble en la integral del segundo miembro de (5.5.10), que naturalmente coincide con la definición de la trasformada de Fourier en \( \mathbf{L}_1(\mathbb{R}) \).\\
+
+\textbf{Teorema} 5.2 : Sea \( \varphi_0(x) \in \mathbf{L}_2(a,b) \), con \( -\infty \leq a < b \leq \infty \), tal que \( \varphi_0(x) \neq 0 \) a.e. y\\
+
+\( |\varphi_0(x)| \leq K \, e^{-A|x|}, \ \forall \, x \,, \) \\
+
+con \( A > 0 \). Entonces, el sistema de funciones\\
+
+\( \varphi_n(x) = x^n \varphi_0(x) \,, \, n = 0, 1, 2, \dots \) \\
+
+es completo en \( \mathbf{L}_2(a,b) \).
+
+\subsection{Varias cositas del capítulo 6: Operadores no acotados}
+
+\subsubsection{6.1. Extensiones de operadores lineales}
+\begin{itemize}
+  \item Un operador lineal acotado \( A \) sobre un dominio \( \mathcal{D}(A) \) de un espacio de Hilbert \( \mathcal{H} \) se extiende de manera única a \( \overline{\mathcal{D}(A)} \) mediante \( \overline{A}u := \lim_{n\to\infty} Au_n \) (con \( \{u_n\} \subset \mathcal{D}(A) \) y \( u_n \to u \)), conservando linealidad y norma \( \|\overline{A}\| = \|A\| \); si \( \mathcal{D}(A) \) es denso en \( \mathcal{H} \), tiene una única extensión lineal y acotada sobre todo \( \mathcal{H} \), \( \overline{A} \) denominada \textbf{clausura}, cuya norma es igual a la de \(A \).
+  
+  \item Para un operador no acotado \( T \) definido en \( \mathcal{D} \), y \( \{u_n\} \) una secuencia fundamental en \( \mathcal{D}(A) \); \( \{Tu_n\} \) no es en general convergente aunque \( \{u_n\} \) sea fundamental; si para \( u \notin \mathcal{D}(T) \) toda secuencia en \( \mathcal{D}(T) \) que tiende a \( u \) hace que \( Tu_n \to v \), se puede extender definiendo \( Tu := v \).
+  
+  \item \( T \) es \textbf{cerrado} si para toda secuencia fundamental \( \{u_n\} \subset \mathcal{D}(T) \) con \( \{Tu_n\} \) de Cauchy se cumple \( u_n \to u \in \mathcal{D}(T) \) y \( Tu_n \to Tu \).
+  
+  \item La \textbf{gráfica} de un operador lineal \( T \) es el conjunto de vectores de \( \mathcal{H} \oplus \mathcal{H} \),de la forma\\
+  \( \Gamma(T) := \left\{ \binom{\varphi}{T\varphi} \,, \ \varphi \in \mathcal{D}(T) \right\} \);\\
+  este es subespacio lineal si \( \mathcal{D}(T) \) lo es, y subespacio cerrado si \( T \) es cerrado.
+
+  \item \( T_1 \) es una \textbf{extensión} de \( T \) definida sobre un dominio \( \mathcal{D}(T_1) \subset \mathcal{H} \). Si \( \Gamma(T) \subset \Gamma(T_1) \), lo que se denota por \( T \subset T_1 \). Dicho de otro modo,\\
+
+\( T \subset T_1 \Leftrightarrow \begin{cases} \mathcal{D}(T) \subset \mathcal{D}(T_1) \,, \\[1.5ex] T_1 \varphi = T \varphi \,, \ \forall \, \varphi \in \mathcal{D}(T) \,. \end{cases} \)\\
+  
+  \item \( T \) es \textbf{clausurable} si admite una extensión cerrada; en tal caso, su \textbf{clausura} \( \overline{T} \) tiene gráfica \( \Gamma(\overline{T}) = \overline{\Gamma(T)} \), dominio \( \mathcal{D}(\overline{T}) = \left\{ \varphi \mid \binom{\varphi}{\psi} \in \overline{\Gamma(T)} \right\} \), acción \( \overline{T}\varphi = \psi \), y es su extensión cerrada mínima.
+
+\end{itemize}
+
+\subsubsection{6.2. Espectro - Resolvente}
+\begin{itemize}
+  \item Dado un operador lineal cerrado \( T \) con dominio \( \mathcal{D}(T) \) denso en \( \mathcal{H} \), un \( \lambda \in \mathbb{C} \) pertenece al \textbf{conjunto resolvente} \( \rho(T) \) si \( \mathrm{Rank}(T - \lambda I) \) es denso en \( \mathcal{H} \) y \( (T - \lambda I) \) es una biyección con inversa acotada.
+  
+  \item Para \( \lambda \in \rho(T) \), existe el operador acotado \( R_\lambda(T) := (T - \lambda I)^{-1} \) llamado (\textbf{resolvente}); \( \rho(T) \) es un subconjunto abierto en \( \mathbb{C} \) y \( R_\lambda(T) \) es una función analítica de \( \lambda \), cuyos valores son operadores que conmutan y cumplen \( R_\lambda(T) - R_\mu(T) = (\lambda - \mu)R_\lambda(T)R_\mu(T) \).
+  
+  \item El \textbf{espectro} de \( T \) es el complemento del conjunto resolvente en los números complejos, \(\sigma(T) := \mathbb{C} \setminus \rho(T) = \{ \lambda \in \mathbb{C} \mid \lambda \neq \rho(T) \}\) y se descompone en tres conjuntos disjuntos:
+ Si \( \lambda \) es un autovalor de \( T \), entonces\\
+
+\( \exists \, u \in \mathcal{D}(T) \mid Tu = \lambda u \Rightarrow (T - \lambda I) \, u = \mathbf{0} \,, \) \\
+
+con \( u \neq \mathbf{0} \). Por lo tanto, \( (T - \lambda I) \) no es una biyección \( \Rightarrow \lambda \notin \rho(T) \). El conjunto de los autovalores de \( T \) constituye el \textbf{espectro puntual} de \( T \), \( \sigma_p(T) \subset \sigma(T) \).\\
+
+Si \( \lambda \) no es un autovalor de \( T \) y \( \mathrm{Rank}(T - \lambda I) \) no es denso en \( \mathcal{H} \Rightarrow \lambda \notin \rho(T) \). En ese caso se dice que \( \lambda \) pertenece al \textbf{espectro residual} de \( T \), \( \sigma_r(T) \subset \sigma(T) \).\\
+
+Finalmente, un complejo \( \lambda \) pertenece al \textbf{espectro continuo} de \( T \), \( \sigma_c(T) \subset \sigma(T) \), si \( (T - \lambda I) \) tiene una inversa no acotada con dominio \( \mathrm{Rank}(T - \lambda I) \) denso en \( \mathcal{H} \). En este caso, \( \forall \, M > 0 \ \exists \, \varphi \in \mathcal{D}(T) \) tal que\\
+
+\( (T - \lambda I) \, \varphi = \psi \in \mathrm{Rank}\,(T - \lambda I) \,, \) \\
+
+con \( \|\psi\| = 1 \) y \( \|\varphi\| > M \). Entonces, existen vectores unitarios en \( \mathcal{D}(T) \) tales que\\
+
+\( (T - \lambda I) \, \frac{\varphi}{\|\varphi\|} = \frac{\psi}{\|\varphi\|} \,, \quad \text{con} \quad \left\| \frac{\psi}{\|\varphi\|} \right\| < \frac{1}{M} \,. \) \\
+
+De ese modo, podemos expresar al espectro de un operador como la unión de tres conjuntos \textit{disjuntos},\\
+
+\( \sigma(T) = \sigma_p(T) \cup \sigma_r(T) \cup \sigma_c(T) \,. \)
+
+\end{itemize}
+
+\subsubsection{6.3. El operador adjunto}
+\begin{itemize}
+  \item Para \( T \) lineal con \( \mathcal{D}(T) \) denso en \( \mathcal{H} \), \( \mathcal{D}(T^\dagger) \) es el conjunto de \( \psi \in \mathcal{H} \) tales que \( (\psi, T\varphi) \) es funcional lineal continua en \( \varphi \in \mathcal{D}(T) \); por el teorema de Riesz existe un único \( \chi \in \mathcal{H} \) con \( (\psi, T\varphi) = (\chi, \varphi) \), definiéndose \( T^\dagger \psi := \chi \).
+  
+  \item Si \( T \) es acotado, \( \mathcal{D}(T^\dagger) = \mathcal{H} \); si \( T \) es no acotado, \( \mathcal{D}(T^\dagger) \) puede no ser denso.
+  
+  \item \textbf{Lema} 6.1: Si \( S \subset T \), entonces \( T^\dagger \subset S^\dagger \); si además \( \mathcal{D}(T^\dagger) \) es denso en \( \mathcal{H} \), puede definirse \( (T^\dagger)^\dagger = T^{\dagger\dagger} \). 
+  
+  \item \textbf{Teorema} 6.1: Sea \( T \) un operador lineal densamente definido en un espacio de Hilbert \( \mathcal{H} \). Entonces
+\begin{enumerate}
+  \item a) \( T^\dagger \) es cerrado
+  \item b) \( T \) es clausurable \( \Leftrightarrow \mathcal{D}(T^\dagger) \) es denso en \( \mathcal{H} \), en cuyo caso \( \overline{T} = T^{\dagger\dagger} \)
+  \item c) si \( T \) es clausurable \( \Rightarrow (\overline{T})^\dagger = T^\dagger \).
+\end{enumerate}
+
+\item Se dice que un operador \( U \) definido sobre un espacio de Hilbert \( \mathcal{H} \) es \textbf{unitario} si\\
+
+\( (U\varphi, U\psi) = (\varphi, \psi) \,, \ \forall \, \varphi, \psi \in \mathcal{H} \,, \), con \( \mathrm{Rank}(U) \) denso en \( \mathcal{H} \). En esas condiciones, \( U \) es acotado, \( U^\dagger = U^{-1} \)
+
+\item En general, la elección de un dominio de definición para un operador diferencial tiene una influencia determinante sobre su espectro
+\item \textbf{Teorema} 6.2: Sea \( T \) un operador lineal densamente definido en un espacio de Hilbert \( \mathcal{H} \). Entonces,
+\begin{itemize}
+  \item si \( \lambda \in \sigma_r(T) \Rightarrow \lambda^* \in \sigma_p(T^\dagger) \),
+  \item si \( \lambda \in \sigma_p(T) \Rightarrow \lambda^* \in \sigma_r(T^\dagger) \ o \ bien \ \lambda^* \in \sigma_p(T^\dagger) \).
+\end{itemize}
+
+\end{itemize}
+
+\subsubsection{6.4 Operadores simétricos}
+
+\begin{itemize}
+    \item Un operador lineal \( T \) densamente definido sobre un espacio de Hilbert \( \mathcal{H} \) se dice \textbf{simétrico} si\textsuperscript{7} \( T \subset T^\dagger \). Es decir, si\\
+
+\( \begin{cases} \mathcal{D}(T) \subset \mathcal{D}(T^\dagger) \,, \\[1.5ex] \forall \, \varphi \in \mathcal{D}(T) \,, \ T^\dagger \varphi = T \varphi \,. \end{cases} \), \\
+
+\item Toda extensión simétrica \( S \) de \( T \) está contenida en \( T^\dagger \). En efecto, si \( T \subset S \subset S^\dagger \Rightarrow S \subset S^\dagger \subset T^\dagger \). Por lo tanto, \( T \subset S \subset S^\dagger \subset T^\dagger \).
+
+\item Un operador se dice \textbf{autoadjunto}\textsuperscript{8} si \( T^\dagger = T \), es decir, si \( T \) es simétrico y \( \mathcal{D}(T^\dagger) = \mathcal{D}(T) \).
+
+\item \( T \) es simétrico si \( \forall \, \varphi_1, \varphi_2 \in \mathcal{D}(T) \) es\\
+
+\( (\varphi_1, T\varphi_2) = (T\varphi_1, \varphi_2) \,. \)
+
+\item Un operador simétrico (densamente definido) es siempre clausurable. 
+
+\item Por otra parte, \( T \subset T^\dagger \Rightarrow \mathcal{D}(T) \subset \mathcal{D}(T^\dagger) \), que entonces es denso en \( \mathcal{H} \). Por el Teorema 6.1, \( T \) es clausurable y su clausura es \( \overline{T} = T^{\dagger\dagger} \). En consecuencia,\\
+
+\( T \subset \overline{T} = T^{\dagger\dagger} \subset T^\dagger \). \hfill (6.4.3)
+
+\item Si \( T \) es simétrico y \textit{cerrado}, tenemos que \( T = \overline{T} = T^{\dagger\dagger} \subset T^\dagger \).
+Y si \( T \) es \textit{autoadjunto}, entonces \( T = \overline{T} = T^{\dagger\dagger} = T^\dagger \).En consecuencia, \( T \) es necesariamente cerrado.
+
+\item \textbf{Lema} 6.2: \( T \) simétrico y cerrado es autoadjunto si y sólo si su adjunto \( T^\dagger \) es simétrico.
+
+\item \textbf{Teorema} 6.3: Si \( T \) es un operador autoadjunto, entonces
+\begin{enumerate}
+  \item a) el espectro residual de \( T \) es vacío, \( \sigma_r(T) = \emptyset \) 
+  \item b) el espectro de \( T \) es un subconjunto de los reales, \( \sigma(T) \subset \mathbb{R} \)
+  \item c) autovectores correspondientes a autovalores distintos son ortogonales entre sí.
+\end{enumerate}
+\end{itemize}
+
+\subsubsection{6.5. Extensiones autoadjuntas de operadores simétricos}
+
+Un operador simétrico \( T \) se dice \textbf{esencialmente autoadjunto} si su clausura \( \overline{T} \) es un operador autoadjunto.\\
+
+\textbf{Lema} 6.3: Si \( T \) es esencialmente autoadjunto, entonces \( T \) tiene una única extensión autoadjunta\\
+
+\textbf{Lema} 6.4 : Si \( T \) es clausurable, entonces \( T \) es esencialmente autoadjunto si y sólo si \( T^\dagger \) es autoadjunto.\\
+
+\textbf{Lema} 6.5 : Si \( T \) es autoadjunto, \( T^\dagger = T \), entonces \( T \) es cerrado. Además, \( \lambda = \pm i \) no es un autovalor de \( T^\dagger \).
+
+En efecto, sea \( \varphi_\pm \in \mathcal{D}(T^\dagger) = \mathcal{D}(T) \) tal que \( T^\dagger \varphi_\pm = \pm i \, \varphi_\pm = T \varphi_\pm \). Entonces \\
+
+\(T^\dagger \varphi_\pm, \varphi_\pm) = \mp i \|\varphi_\pm\|^2 = (\varphi_\pm, T \varphi_\pm) = \pm i \|\varphi_\pm\|^2 \Rightarrow \|\varphi_\pm\| = 0 \) \\
+
+\textbf{Teorema} 6.4: Sea \( T \) un operador simétrico densamente definido en un espacio de Hilbert \( \mathcal{H} \). Entonces las siguientes condiciones son equivalentes:
+\begin{enumerate}
+  \item a) \( T \) es autoadjunto
+  \item b) \( T \) es cerrado y \( \mathrm{Ker}(T^\dagger \mp i \, \mathbf{I}) = \{\mathbf{0}\} \)
+  \item c) \( \mathrm{Rank}(T \pm i \, \mathbf{I}) = \mathcal{H} \).
+\end{enumerate}
+
+\textbf{Corolario} 6.4.1: Sea \( T \) un operador simétrico densamente definido en un espacio de Hilbert \( \mathcal{H} \). Entonces las siguientes condiciones son equivalentes:
+\begin{enumerate}
+  \item a) \( T \) es esencialmente autoadjunto
+  \item b) \( \mathrm{Ker}(T^\dagger \mp i \, \mathbf{I}) = \{\mathbf{0}\} \)
+  \item c) \( \mathrm{Rank}(T \pm i \, \mathbf{I}) \) es denso en \( \mathcal{H} \).
+\end{enumerate}
+
+\(\rightarrow\) Este resultado establece el criterio básico para determinar cuándo un operador simétrico tiene una única extensión autoadjunta.
+
+\subsubsection{6.5 Teoría de Von Neumann}
+
+\textbf{Teorema} 6.5 : Sea \( T \) un operador simétrico cerrado, densamente definido en un espacio de Hilbert \( \mathcal{H} \). Entonces:
+\begin{enumerate}
+  \item 1-
+  \begin{enumerate}
+    \item a) \( \dim \mathrm{Ker}(T^\dagger - \lambda \, \mathbf{I}) \) es constante en el semiplano abierto superior del plano complejo \( \lambda \)
+    \item b) \( \dim \mathrm{Ker}(T^\dagger - \lambda \, \mathbf{I}) \) es constante en el semiplano abierto inferior del plano complejo \( \lambda \)
+  \end{enumerate}
+  \item 2- el espectro de \( T \) es uno de los posibles subconjuntos del plano complejo \( \lambda \) que se enumeran a continuación:
+  \begin{enumerate}
+    \item a) el semiplano superior cerrado
+    \item b) el semiplano inferior cerrado
+    \item c) todo el plano complejo
+    \item d) un subconjunto del eje real
+  \end{enumerate}
+  \item 3- \( T \) es autoadjunto \( \Leftrightarrow \) su espectro es un subconjunto del eje real
+  \item 4- \( T \) es autoadjunto \( \Leftrightarrow \dim \mathrm{Ker}(T^\dagger - \lambda \, \mathbf{I}) = 0 \), \( \forall \, \lambda \notin \mathbb{R} \).
+\end{enumerate}
+
+\textbf{Corolario 6.5.1:} Si un operador simétrico cerrado y densamente definido \( T \) tiene al menos un número real en su conjunto resolvente, entonces \( T \) es autoadjunto.\\
+
+\(\rightarrow\) Skipee todo lo de deficiencia porque no lo habia escuchado nunca en mi vida, menos lo usamos en la práctica.\\ 
+
+\textbf{Teorema 6.7}: Sea \( A \) un operador cerrado densamente definido sobre el dominio \( \mathcal{D}(A) \subset \mathcal{H} \) y sea
+
+\[
+\mathcal{D}(A^\dagger A) = \{\varphi \in \mathcal{D}(A) \mid A\varphi \in \mathcal{D}(A^\dagger)\}
+\]
+
+Entonces, definiendo el operador \( A^\dagger A \) sobre \( \mathcal{D}(A^\dagger A) \) mediante
+
+\[
+(A^\dagger A)\varphi := A^\dagger(A\varphi)
+\]
+
+resulta que \( A^\dagger A \) es autoadjunto.\\
+
+\(\rightarrow\) Un operador cerrado densamente definido \( A \) se dice \textbf{normal} si \( A^\dagger A = A A^\dagger \), es decir, si \( A \) \textit{conmuta} con su adjunto, lo que requiere que \( \mathcal{D}(A^\dagger A) = \mathcal{D}(A A^\dagger) \).\\
+
+\textbf{Teorema} 6.8 : Para todo operador cerrado \( T \), definido sobre un dominio denso \( \mathcal{D}(T) \subset \mathcal{H} \), existe un operador autoadjunto positivo \( |T| \) con dominio \( \mathcal{D}(|T|) = \mathcal{D}(T) \) y una isometría parcial \( U : (\mathrm{Ker}\,T)^\perp \to \overline{\mathrm{Rank}\,T} \) tales que \( T = U\,|T| \). Esos operadores están unívocamente determinados por la condición adicional \( \mathrm{Ker}\,|T| = \mathrm{Ker}\,T \).
+

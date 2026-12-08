@@ -310,13 +310,20 @@ si \(l < k\). Entonces,\\
 
 Por lo tanto, el conjunto \(\{A\,e_1, A\,e_2, \dots, A\,e_k, \dots\}\) no contiene ninguna secuencia de Cauchy. Entonces, como \(A\) es compacto, el conjunto \(\{e_1, e_2, \dots, e_k, \dots\}\) debe tener un número finito de elementos, lo que significa que el subespacio lineal generado por los vectores del conjunto \(\mathbf{F}\), \(\mathcal{L}\{x_1, x_2, \dots, x_k, \dots\}\), tiene dimensión finita.\\
 
-En consecuencia, \textbf{los autovalores no nulos de un operador completamente continuo forman en el plano complejo, a lo sumo, una secuencia numerable que converge al origen. Además, la multiplicidad de cualquier autovalor no nulo es finita.}\\
+En consecuencia, \textbf{los autovalores no nulos de un operador completamente continuo forman en el plano complejo, a lo sumo, una secuencia numerable que converge al origen. Además, la multiplicidad de cualquier autovalor no nulo es finita.}
 
-\(\rightarrow\) Dada una ecuación integral de Fredholm no hermítica \((\mathbf{I} - A)\varphi = f\) en \(\mathbf{L}_2(a,b)\) con núcleo \(K(t,s) \in \mathbf{L}_2((a,b)\times(a,b))\) (que define un operador compacto \(A\) y su adjunto \(A^\dagger\)) definifo como \(A^{\dagger}\psi(t) = \int_{a}^{b} K\left(s,t\right)^{*}\psi(s) \, ds.\)
+\(\rightarrow\) Dada una ecuación integral de Fredholm no hermítica \((\mathbf{I} - A)\varphi = f\) en \(\mathbf{L}_2(a,b)\) con núcleo \(K(t,s) \in \mathbf{L}_2((a,b)\times(a,b))\), definimos el operador compacto
+\[
+(A\varphi)(t)=\int_a^b K(t,s)\varphi(s)\,ds
+\]
+y su adjunto
+\[
+(A^{\dagger}\psi)(t)=\int_a^b K(s,t)^{*}\psi(s)\,ds.
+\]
 
 \begin{itemize}
-  \item \textbf{Existencia de solución:} Si el problema adjunto homogéneo \((\mathbf{I} - A^\dagger)\psi_1 = \mathbf{0}\)\( (4.2.5) \) tiene soluciones no triviales (autovectores de \(A^\dagger\) con autovalor \(1\)), existe solución solo si \(f(t)\) es ortogonal a ese subespacio propio (de dimensión finita por compacidad de \(A^\dagger\)).
-  \item \textbf{Unicidad de solución:} Si la ecuación homogénea \((\mathbf{I} - A)\varphi_1 = \mathbf{0}\)\( (4.2.8) \) tiene soluciones no triviales (autovectores de \(A\) con autovalor \(1\), también en un subespacio de dimensión finita), la solución de \((\mathbf{I} - A)\varphi = f\)\( (4.2.4) \), cuando existe, no es única, ya que se le puede sumar cualquier \(\varphi_1\).
+  \item \textbf{Existencia de solución:} Si el problema adjunto homogéneo \((\mathbf{I} - A^\dagger)\psi_1 = \mathbf{0}\) (4.2.5) tiene soluciones no triviales (autovectores de \(A^\dagger\) con autovalor \(1\)), la ecuación original tiene solución si y sólo si \(f(t)\) es ortogonal a todas esas soluciones adjuntas.
+  \item \textbf{Unicidad de solución:} Si la ecuación homogénea \((\mathbf{I} - A)\varphi_1 = \mathbf{0}\) (4.2.8) tiene soluciones no triviales (autovectores de \(A\) con autovalor \(1\), también en un subespacio de dimensión finita por la compacidad de \(A\)), la solución de \((\mathbf{I} - A)\varphi = f\) (4.2.4), cuando existe, no es única, ya que se le puede sumar cualquier \(\varphi_1\).
 \end{itemize}
 
 \textbf{Teorema} 4.1:Consideremos la ecuación homogénea \( (4.2.8) \). Dos casos son posibles:
