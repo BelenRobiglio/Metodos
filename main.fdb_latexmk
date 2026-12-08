@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 0 "main.bcf" "main.bbl" "main" 1796742840.59708 0
+["biber main"] 0 "main.bcf" "main.bbl" "main" 0 0
   "bibliografia.bib" 0 -1 0 ""
   "main.bcf" 0 -1 0 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796742835.44187 "d:/belen/Lic en física/Metodos/main.tex" "main.pdf" "main" 1796742840.59826 0
+["pdflatex"] 1796742951.92876 "d:/belen/Lic en física/Metodos/main.tex" "main.pdf" "main" 1796742955.55389 0
   "C:/Users/maria/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1783945580 82507 a9eef8696c92627b87e9975edea03b2a ""
   "C:/Users/maria/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1777221973 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/maria/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1777215004 13333528 4f574974789692ac3cb9a8a96a17f81b ""
@@ -165,15 +165,15 @@
   "C:/Users/maria/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "d:/belen/Lic en física/Metodos/main.tex" 1796615568 442 5024e9baa0842f29ec1e579ec7eb54b3 ""
   "librerias.tex" 1796506101 1081 3ee2723072da3f9c0d5d15c72771265c ""
-  "main.aux" 1796742839 3278 36e635cbd7379552826bbefe2464a457 "pdflatex"
+  "main.aux" 1796742954 3548 d16319256ac2a79787098069bb3e4be4 "pdflatex"
   "main.bbl" 0 -1 0 "biber main"
-  "main.out" 1796742839 4268 6f6532274b9db3a5644aa6d8ddcce424 "pdflatex"
-  "main.run.xml" 1796742839 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
+  "main.out" 1796742954 4666 e7034118e5246344ddec43996690ae6c "pdflatex"
+  "main.run.xml" 1796742954 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
   "main.tex" 1796615568 442 5024e9baa0842f29ec1e579ec7eb54b3 ""
-  "main.toc" 1796742839 1990 81d22c9dc263822ff36a2a5eeff56c47 "pdflatex"
+  "main.toc" 1796742954 2178 503d0522148102e77e8bcdc93de8b3c5 "pdflatex"
   "practica1y2.tex" 1796687027 17987 fbb0d6d15cf002c868723c6536f83a27 ""
   "practica3.tex" 1796742832 15226 acdb1f13e4d3b83d3774ff63e6739858 ""
-  "practica4.tex" 1796687136 18770 924d40a21a576250903b924d8864ea2e ""
+  "practica4.tex" 1796742938 31573 a16cda97670829650beb1ee4c0075ec9 ""
   (generated)
   "main.aux"
   "main.bcf"

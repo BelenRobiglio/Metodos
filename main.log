@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.26)  8 DEC 2026 12:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.26)  8 DEC 2026 12:15
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1089,163 +1089,251 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) 
                                                   \__shipout_drop_firstpage_...
 l.90 
      ]
-Overfull \hbox (18.29173pt too wide) in paragraph at lines 92--93
-[]\OT1/ptm/m/n/12 N[]ucleo de cua-dra-do su-ma-ble $\OMS/ztmcm/m/n/12 !$ \OT1/ptm/m/n/12 per-te-ne-ce a $\OML/ztmcm/m/it/12 L[]\OT1/ztmcm/m/n/12 (
- \OMS/ztmcm/m/n/12 ^^B \OT1/ztmcm/m/n/12 
-)$ $\OMS/ztmcm/m/n/12 k\OML/ztmcm/m/it/12 K\OMS/ztmcm/m/n/12 k[] \OT1/ztmcm/m/n/12 = [][] [][] \OMS/ztmcm/m/n/12 j\OML/ztmcm/m/it/12 K\OT1/ztmcm/m/n/12 (\OML/ztmcm/m/it/12 x; y\OT1/ztmcm/m/n/12 )\OMS/ztmcm/m/n/12 j[] \OML/ztmcm/m/it/12 dx dy <
- []
-
-
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.101 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.101 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.101 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.101 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.108 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.108 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.108 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.108 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.113 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.113 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.113 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.113 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.125 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.125 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.125 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.125 \begin{equation}
-                       [14]
-Overfull \hbox (65.6193pt too wide) in paragraph at lines 139--140
-[]\OT1/ptm/m/n/12 En esas con-di-cio-nes, ob-te-ne-mos un con-jun-to nu-me-ra-ble de au-to-vec-to-res or-to-nor-ma-les, $\OMS/ztmcm/m/n/12 f\OML/ztmcm/m/it/12 e[]; e[]; [] ; e[]; [] \OMS/ztmcm/m/n/12 g$\OT1/ptm/m/n/12 ,
- []
-
-
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.140 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.140 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.140 \begin{equation}
-                      
-pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.140 \begin{equation}
-                      
-Underfull \hbox (badness 10000) in paragraph at lines 147--149
+Underfull \hbox (badness 10000) in paragraph at lines 101--102
 
  []
 
 
-Overfull \hbox (14.16139pt too wide) in paragraph at lines 158--159
-[]\OT1/ptm/m/n/12 Por otra par-te, cual-quier fun-ci[]on $\OML/ztmcm/m/it/12 x \OMS/ztmcm/m/n/12 2 \OML/ztmcm/m/it/12 L[]\OT1/ztmcm/m/n/12 (\OML/ztmcm/m/it/12 a; b\OT1/ztmcm/m/n/12 )$ \OT1/ptm/m/n/12 pue-de de-sa-rro-llar-se co-mo $\OML/ztmcm/m/it/12 x \OT1/ztmcm/m/n/12 = [][] \OML/ztmcm/m/it/12 a[]e[];  a[] \OT1/ztmcm/m/n/12 =
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.107 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.107 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.107 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.107 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.114 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.114 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.114 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.114 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.119 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.119 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.119 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.119 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.131 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.131 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.131 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.131 \begin{equation}
+                      
+Underfull \hbox (badness 10000) in paragraph at lines 135--136
+
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 166--167
+Underfull \hbox (badness 10000) in paragraph at lines 137--138
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 139--140
+
+ []
+
+[14]
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.144 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.144 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.144 \begin{equation}
+                      
+pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.144 \begin{equation}
+                      
+Underfull \hbox (badness 10000) in paragraph at lines 146--148
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 149--150
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 151--153
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 154--155
 
  []
 
 [15]
+Underfull \hbox (badness 10000) in paragraph at lines 164--165
+
+ []
+
+
 pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.169 \begin{equation}
+l.167 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.169 \begin{equation}
+l.167 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.169 \begin{equation}
+l.167 \begin{equation}
                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.24}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.169 \begin{equation}
+l.167 \begin{equation}
                        [16]
-Underfull \hbox (badness 10000) in paragraph at lines 236--237
+Underfull \hbox (badness 10000) in paragraph at lines 225--226
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 232--233
 
  []
 
 [17]
-Underfull \hbox (badness 10000) in paragraph at lines 249--250
+Underfull \hbox (badness 10000) in paragraph at lines 245--246
 
  []
 
-) [18] (main.aux
+
+Underfull \hbox (badness 10000) in paragraph at lines 264--265
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 266--268
+
+ []
+
+[18]
+Underfull \hbox (badness 10000) in paragraph at lines 269--271
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 272--275
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 298--300
+
+ []
+
+[19]
+Underfull \hbox (badness 10000) in paragraph at lines 301--303
+
+ []
+
+
+Overfull \hbox (4.74287pt too wide) in paragraph at lines 304--310
+\OMS/ztmcm/m/n/12 k \OML/ztmcm/m/it/12 A e[] \OMS/ztmcm/m/n/12 ^^@ \OML/ztmcm/m/it/12 A e[] \OMS/ztmcm/m/n/12 k[] \OT1/ztmcm/m/n/12 = \OMS/ztmcm/m/n/12 k \OML/ztmcm/m/it/12 ^^U[] e[] \OMS/ztmcm/m/n/12 k[] \OT1/ztmcm/m/n/12 + [][] \OMS/ztmcm/m/n/12 ^^U k \OML/ztmcm/m/it/12 ^^U[] e[] \OMS/ztmcm/m/n/12 k[] \OT1/ztmcm/m/n/12 = \OMS/ztmcm/m/n/12 j \OML/ztmcm/m/it/12 ^^U[] \OMS/ztmcm/m/n/12 j[] \OML/ztmcm/m/it/12 > ^^N[] >
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 304--310
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 311--312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 313--314
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 330--331
+
+ []
+
+[20]
+Underfull \hbox (badness 10000) in paragraph at lines 352--355
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 356--360
+
+ []
+
+) [21] (main.aux
 LaTeX Info: Redefining \sptext on input line 12.
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
@@ -1255,23 +1343,23 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 6F6532274B9DB3A5644AA6D8DDCCE424;4268.
+(rerunfilecheck)             Checksum: E7034118E5246344DDEC43996690AE6C;4666.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 25962 strings out of 467870
- 506396 string characters out of 5418355
+ 25992 strings out of 467870
+ 506745 string characters out of 5418355
  1327236 words of memory out of 5000000
- 54419 multiletter control sequences out of 15000+600000
- 697568 words of font info for 199 fonts, out of 8000000 for 9000
+ 54429 multiletter control sequences out of 15000+600000
+ 699174 words of font info for 205 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  78i,17n,83p,1203b,1937s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/maria/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (18 pages, 226990 bytes).
+Output written on main.pdf (21 pages, 250428 bytes).
 PDF statistics:
- 331 PDF objects out of 1000 (max. 8388607)
- 91 named destinations out of 1000 (max. 500000)
- 169 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 368 PDF objects out of 1000 (max. 8388607)
+ 105 named destinations out of 1000 (max. 500000)
+ 185 words of extra memory for PDF output out of 10000 (max. 10000000)
 
