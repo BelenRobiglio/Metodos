@@ -3,12 +3,20 @@
 \contentsline {subsection}{\numberline {1.1}Repaso de lineal}{2}{subsection.1.1}%
 \contentsline {subsubsection}{\numberline {1.1.1}Espacios importantes}{2}{subsubsection.1.1.1}%
 \contentsline {subsection}{\numberline {1.2}Operadores lineales sobre E}{2}{subsection.1.2}%
-\contentsline {section}{\numberline {2}Espacios de Hilbert}{3}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Definiciones y sus cuestiones asociadas}{3}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}La integral de Lebesque}{4}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}El espacio $L_2$}{5}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Complementos ortogonales}{6}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Cositas de la práctica}{7}{subsection.2.5}%
-\contentsline {section}{\numberline {3}Formas y operadores sobre espacios de Hilbert}{7}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Operador integral de Fredholm}{8}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Operadores completamente continuos}{9}{subsection.3.2}%
+\contentsline {subsection}{\numberline {1.3}Operadores acotados}{3}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}El operador adjunto}{4}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Subespacios invariantes}{4}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Propiedades de los autovectores}{5}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}Distancia y límite en espacios euclídeos}{5}{subsection.1.7}%
+\contentsline {subsection}{\numberline {1.8}Continuidad en espacios euclideos}{7}{subsection.1.8}%
+\contentsline {section}{\numberline {2}Espacios de Hilbert}{8}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Definiciones y sus cuestiones asociadas}{8}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}La integral de Lebesque}{9}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}El espacio $L_2$}{10}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Complementos ortogonales}{11}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Cositas de la práctica}{12}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Formas y operadores sobre espacios de Hilbert}{12}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Operador integral de Fredholm}{12}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Operadores completamente continuos}{13}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Ecuaciones integrales inhomogénes}{16}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Operador de Sturm-Liouville (Here we go again :( ) }{18}{subsection.3.4}%
