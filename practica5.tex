@@ -62,3 +62,46 @@ Una distribución es \textbf{nula} en un conjunto abierto si \(\forall \phi(x) \
 \(x_0\) es un \textbf{punto esencial} de \(f\) si esta es no nula en todo entorno de un punto \(x_0\). Por ejemplo, \(x = 0\) es un punto esencial de la distribución regular dada por \(f(x) = x^2\), a pesar de que \(f(0) = 0\). 
 
 El conjunto de los puntos esenciales de una distribución constituye su \textbf{soporte}. Si una función de prueba \(\varphi_0(x) \in \mathcal{K}\) se anula idénticamente en un abierto que contiene al soporte de una distribución \(f\), entonces \((f, \varphi_0) = 0\). Por lo que \((f, \varphi + \varphi_0) = (f, \varphi)\), y podemos modificar la función de prueba fuera del soporte sin alterar su valor.
+
+
+\subsection{El espacio dual: \texorpdfstring{\(\mathcal{K}^*\)}{K}}
+
+Sobre el conjunto de la distribuciones se definen las operaciones
+\begin{equation}
+    (\alpha f + \beta g, \phi) :=  \alpha^* (f, \alpha) + \beta^* (g, \phi), \ \forall \phi(x) \in \mathcal(K),
+\end{equation}
+obteniendo funcionales lineales y continuas. El conjunto de distribuciones sobre \(\mathcal{K}\) constituye un espacio lineal, el \textbf{espacio dual} \(\mathcal{K}^*\). 
+
+Se dice que una secuencia de distribuciones \({f_n}\) \textbf{converge débilmente} a \(f \in \mathcal{K}^*\) si
+\begin{equation}
+    \lim_{n \to \infty} (f_n, \varphi) = (f, \varphi) \, , \; \forall \, \varphi(x) \in \mathcal{K} \, .
+\end{equation}
+Si este límite existe, es único. También es lineal. 
+
+La convergencia en \(\mathbf{L}_2(\mathbb{R})\) implica convergencia débil en \(\mathcal{K}^*\). En efecto, si \(\{f_n\} \to f\), para la secuencia de funcionales regulares que ellas definen tenemos que
+\begin{equation}
+(f_n, \varphi) = (f_n, \varphi)_{\mathbf{L}_2(\mathbb{R})} \to_{n \to \infty} (f, \varphi)_{\mathbf{L}_2(\mathbb{R})} = (f, \varphi) \, ,
+\end{equation}
+para toda función \(\varphi(x) \in \mathcal{K} \subset \mathbf{L}_2(\mathbb{R})\).
+
+En el caso de las funcionales regulares, la convergencia débil queda asegurada siempre que \(f_n(x) \to f(x)\) en casi todo punto (\textit{a.e.}) y pueda conmutarse el límite con la integral. Esto se cumple si las funciones \(f_n(x)\) son localmente sumables y:
+\begin{itemize}
+    \item \(f_n(x) \to f(x)\) uniformemente en todo conjunto compacto, cumpliéndose
+    \[
+    (f_n - f, \varphi) = \int_{a[\varphi]}^{b[\varphi]} [f_n(x) - f(x)]^* \, \varphi(x) \, dx \to_{n \to \infty} 0 \, ,
+    \]
+    \item \(f_n(x) \to f(x)\) en casi todo punto y \(|f_n(x)| \leq g(x)\) \(\forall \, n\), con \(g(x)\) localmente sumable (convergencia dominada),
+    \item \(f_n(x) \to f(x)\) monótonamente, siendo \(f(x)\) localmente sumable (convergencia monótona).
+\end{itemize}
+
+Toda funcional singular es el límite débil de una secuencia de distribuciones regulares. Similarmente, toda distribución es el límite débil de una secuencia de distribuciones regulares de soporte compacto.
+
+\(\mathcal{K}^*\) es \textbf{completo}. La idea es esta: dada una sucesión de distribuciones \({f_n} \subset \mathcal{K}^*\) tal que, para cada \(\phi \in \mathcal{K}\) fija, la sucesión \(z_n = (f_n, \phi)\) converge a algún número \(z(\phi) = (f, \phi) \in \mathbb{C}\), ¿es esta \(f\) una distribución? (o sea, ¿pertenece a \(\mathcal{K}^*\)?). Sí, lo es si es lineal (inmediato, ya que el límite lo es) y continua respecto a la convergencia en \(\mathcal{K}\). La completitud de \(\mathcal{K}^*\) garantiza esto. PREGUNTAR A DANIELA a
+
+Dada \(f \in \mathcal{K}^*\) y \(\alpha(x) \in \mathcal{C}^\infty(\mathbb{R})\) se define la funcional \(\alpha f\) mediante la relación
+\begin{equation}
+(\alpha f, \varphi) := (f, \alpha^* \varphi) \, ,
+\end{equation}
+lo que tiene sentido puesto que, para toda función \(\varphi(x) \in \mathcal{K}\), resulta \(\alpha(x)^* \varphi(x) \in \mathcal{K}\). \(\alpha f\) es una funcional lineal y continua.
+
+\subsection{La derivación en \texorpdfstring{\(\mathcal{K}^*\)}{K}}
