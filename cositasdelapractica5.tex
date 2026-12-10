@@ -1,0 +1,89 @@
+\subsection{Cositas de la práctica (5)}
+
+\subsubsection{Tablas de Raúl}
+
+\begin{figure} [H]
+    \centering
+    \begin{subfigure}[b]{0.6\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{1.png}
+        \caption{Propiedades de la transformada de Furier}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.6\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{2.png}
+        \caption{Transformadas conocidas}
+    \end{subfigure}
+\end{figure}
+
+\subsubsection{Ejercicios recomendados}
+
+4) Demuestre los siguientes límites débiles; voy a usar el inciso (d) cómo ejemplo del procedimiento, pero como dijo Daniela; sumá y restá \(\varphi\) en 0 y separá. 
+
+(d) \(\lim_{\varepsilon \to 0}\delta_{\epsilon}(x) =\delta(x)\)
+
+\(\text{donde } \delta_\varepsilon(x)=
+\begin{cases}
+-\dfrac{1}{\varepsilon}, & \text{si } |x|<\dfrac{\varepsilon}{2},\\[6pt]
+\dfrac{2}{\varepsilon}, & \text{si } \space \dfrac{\varepsilon}{2}\leq |x|\leq\varepsilon,\\[6pt]
+0, & \text{si } |x|>\varepsilon.
+\end{cases}\)\\
+
+\(\text{Calcule el } \lim_{\varepsilon\to 0} \delta_\varepsilon(0) \)
+
+\(\begin{aligned}
+\int_{-\infty}^{+\infty}\delta_\varepsilon(x)\varphi(x)\,dx
+= -\frac{1}{\varepsilon}
+\int_{-\frac{\varepsilon}{2}}^{\frac{\varepsilon}{2}}\varphi(x)\,dx +\frac{2}{\varepsilon}
+\int_{-\varepsilon}^{-\frac{\varepsilon}{2}}\varphi(x)\,dx
++\frac{2}{\varepsilon}
+\int_{\frac{\varepsilon}{2}}^\varepsilon \varphi(x)\,dx
+\end{aligned}\)
+
+\(\begin{aligned}
+=-\frac{1}{\varepsilon}
+\int_{-\frac{\varepsilon}{2}}^{\frac{\varepsilon}{2}}
+[\varphi(x)-\varphi(0)+\varphi(0)]\,dx +\frac{2}{\varepsilon}
+\int_{-\varepsilon}^{-\frac{\varepsilon}{2}}
+[\varphi(x)-\varphi(0)+\varphi(0)]\,dx +\frac{2}{\varepsilon}
+\int_{\frac{\varepsilon}{2}}^\varepsilon
+[\varphi(x)-\varphi(0)+\varphi(0)]\,dx
+\end{aligned}\) \\
+
+\(\begin{aligned}
+A_\varepsilon=\frac{1}{\varepsilon}
+\int_{-\frac{\varepsilon}{2}}^{\frac{\varepsilon}{2}}
+[\varphi(x)-\varphi(0)]\,dx +\frac{2}{\varepsilon}\left[
+\int_{-\varepsilon}^{-\frac{\varepsilon}{2}}
+[\varphi(x)-\varphi(0)]\,dx
++\int_{\frac{\varepsilon}{2}}^\varepsilon
+[\varphi(x)-\varphi(0)]\,dx
+\right]
+\longrightarrow 0 
+\end{aligned}\)\\
+
+\(\begin{aligned}
+B_\varepsilon
+=-\frac{1}{\varepsilon}
+\int_{-\frac{\varepsilon}{2}}^{\frac{\varepsilon}{2}}
+\varphi(0)\,dx + \frac{2}{\varepsilon}\left[
+\int_{-\varepsilon}^{-\frac{\varepsilon}{2}}
+\varphi(0)\,dx
++\int_{\frac{\varepsilon}{2}}^\varepsilon
+\varphi(0)\,dx
+\right]
+=-\frac{\varphi(0)}{\varepsilon}\varepsilon
++\frac{2\varphi(0)}{\varepsilon}
+\left[\frac{\varepsilon}{2}+\frac{\varepsilon}{2}\right]
+=-\varphi(0)+2\varphi(0)\\
+=\varphi(0).
+\end{aligned}\) \\
+
+\(\boxed{
+\lim_{\varepsilon\to0}
+\int_{-\infty}^{+\infty}
+\delta_\varepsilon(x)\varphi(x)\,dx= \varphi(0)
+}\)\\
+
+Dejo indicados los ejercicios 5)b) porque, si bien se puede hacer sumado y restando, el truco está en reconocer que \(\lim_{\varepsilon \to 0} \int_{\left| x \right|>\varepsilon}x^{n-1}\varphi(x)dx=\left\langle x^{n-1},\varphi \right\rangle\); el 6) que lleva su buena cuenta y el 8) especialmente el d) porque es la única distribución que no vimos en espII. El 7 si querés pero tiene un prioridad menor. 
