@@ -11,35 +11,63 @@ Un espacio lineal \(\mathbf{E}\) sobre \(\mathbb{R}\) o \(\mathbb{C}\) se dice e
 \end{itemize}
 
 A partir del axioma de postividad, podemos definir la norma de un vector \(x \in E\) como \(\|x\| = \sqrt{(x, x)} \geq 0\) y \(\|x\| = 0 \Leftrightarrow x = 0\).
-Si \(\lambda \in \mathbb{R o C}\), entonces \(\|\lambda x\| = |\lambda| \|x\|\), lo que permite normalizar un vector \(x\) como \(\hat{x} = \frac{x}{\|x\|}\).
+Si \(\lambda \in \mathbb{R} \text{o} \mathbb{C}\), entonces \(\|\lambda x\| = |\lambda| \|x\|\), lo que permite normalizar un vector \(x\) como \(\hat{x} = \frac{x}{\|x\|}\).
 
-\subsubsection{Espacios importantes}
+\textbf{Espacios importantes:}
+
 \begin{itemize}
     \item \(x, y \in \mathbb{C}^n, (x, y) = \sum_{i=1}^n {x_i}^* y_i\)
-    \item C([a, b]), el espacio de funciones continuas en el intervalo \([a, b]\) con el producto escalar \((f, g) = \int_a^b {f(t)}^*g(t) dt\)
+    \item C(a, b), el espacio de funciones continuas en el intervalo \([a, b]\) con el producto escalar \((f, g) = \int_a^b {f(t)}^*g(t) dt\)
 \end{itemize}
 
-Un subconjunto \(F \subset E\) se dice \textbf{acotado} si la longitud de todos los vectores \(x \in F\) está acotada por una misma constante \(K\), es decir, \(\|x\| \leq K\). La esfera de radio 1 en \(E\) es un subconjunto acotado.
+Un subconjunto \(F \subset E\) se dice \textbf{acotado} si la longitud de todos los vectores \(x \in F\) está acotada por una misma constante \(K\), es decir, \(\|x\| \leq K\). La esfera de radio 1 en \(\mathbf{E}\) es un subconjunto acotado.
 
-... más lineal
+Desigualdad de Cauchy - Schwarz: \(|(x, y)| \leq \|x\|\|y\|\).
+
+En un espacio euclideo, se define el ángulo entre dos vectores: \(\cos(\theta) = \frac{(x, y)}{\|x\|\|y\|}\). Si \((x, y) = 0\), se dicen \textbf{ortogonales}. \\
+
+\(Lema\) 1.1. Si los vectores no nulos \(\{x_1, x_2, \ldots, x_k\}\) son ortogonales entre sí, entonces son linealmente independientes. \\
+
+\(Lema\) 1.2. Si los vectores \(\{x_1, x_2, \ldots, x_k\}\) son ortogonales a \(y \in \mathbf{E}\), entonces toda combinación lineal de ellos es también ortogonal a \(y\). \\
+
+Todos los vectores ortogonales a un subconjunto \(\mathbf{G} \subset \mathbf{E}\) forman un subespacio \(\mathbf{F} \subset \mathbf{E}\). Si \(\mathbf{G}\) es él mismo un subespacio de \(\mathbf{E}\), se dice que \(\mathbf{F}\) es su \textbf{complemento ortogonal}.
+
+Los espacios euclideos cumplen ciertas propiedades métricas:
+\begin{itemize}
+    \item \textbf{Teorema} 1.1. (de Pitágoras) Si \(x, y \in \mathbf{E}\) son ortogonales entre sí, \(x \perp y\), entonces \(\| x + y \|^2 = (x + y, x + y) = \| x \|^2 + \| y \|^2 \).
+    \item \textbf{Teorema} 1.2. (desigualdades triangulares) Dados \(x, y \in \mathbf{E}\), se tiene que \(\Big| \| x \| - \| y \| \Big| \leq \| x + y \| \leq \| x \| + \| y \| \).
+\end{itemize}
+
+En un espacio \(\mathbf{E}_n\) es posible seleccionar un sistema completo de \(n\) vectores ortonormales, \(\{e_1, e_2, \dots, e_n\}\) tales que \((e_i, e_j) = \delta_{ij}\), por lo que cualquier vector \(x \in \mathbf{E}_n\) puede ser representado de forma única como
+\begin{equation}
+    x = \xi_1 e_1 + \cdots + \xi_n e_n.
+\end{equation}
+Donde los \(\xi_i\) son llamados \textbf{coeficientes de Fourier} de \(x\), dados por \(\xi_i = (e_i, x),\ i = 1, \dots, n\).
+
+\textbf{E} y \textbf{E}' se dicen \textbf{isomorfos} si es posible establecer entre sus elementos una correspondencia biunívoca que preserve las operaciones lineales y los productos escalares.  
+
+Una función escalar (a valores numéricos) definida sobre un espacio euclídeo \(\mathbf{E}\), \(f : \mathbf{E} \to \mathbb{C}\) (o \(\mathbb{R}\)), es llamada \textbf{funcional lineal} si satisface
+\begin{equation}
+f(\alpha \, x + \beta \, y) = \alpha \, f(x) + \beta \, f(y), \; \forall \, x, y \in \mathbf{E}, \; \forall \, \alpha, \beta \in \mathbb{C} \text{ (o } \mathbb{R}\text{)} \, .
+\end{equation}
 
 ... Vamos a lo que importa.
 
 \subsection{Operadores lineales sobre E}
-Un operador A: \(A: E \to E\) es lineal si \(\forall x, y \in E \wedge \forall \alpha, \beta \in \mathbb{R o C}\), 
+Un operador A: \(A: \mathbf{E} \to \mathbf{E}\) es lineal si \(\forall x, y \in E \text{y} \forall \alpha, \beta \in \mathbb{R} o \mathbb{C}\), 
 \begin{equation}
     A(\alpha x + \beta y) = \alpha Ax + \beta Ay
 \end{equation}
 
 
-\text{Ejemplos}:
+\textbf{Ejemplos}:
 \begin{itemize}
-    \item Dado \( E_n \subset E\) y una base ortonormal \(\{e_i\}_{i=1}^n\), el operador de proyección dado por \( P_n x = \sum_{i=1}^n (x, e_i) e_i\). Este es idempotente, \( P(Px)=Px \ \ \forall x \in E \), y el proyector sobre el complemento ortogonal \(E_n^\perp\) es \(\bar{P} = I - P\).
+    \item Dado \( E_n \subset E\) y una base ortonormal \(\{e_i\}_{i=1}^n\), el operador de proyección dado por \( P_n x = \sum_{i=1}^n (x, e_i) e_i\), es idempotente, \( P(Px)=Px \ \ \forall x \in E \), y el proyector sobre el complemento ortogonal \(E_n^\perp\) es \(\bar{P} = I - P\).
     \item El operador integral de Fredholm, \(A:C_2(a, b) \to C_2(a, b)\), \(Ax(t) = \int_a^b K(t, s)x(s) ds, \ \forall x(t) \in C_2(a, b)\), donde \(K(t, s)\) es el núcleo del operador.
-    \item El operador de derivación, \(Dx(t) = x'(t), con x'(t) \in C_2(a, b)\) con derivada primera continua.
+    \item El operador de derivación, \(Dx(t) = x'(t), \text{con} x'(t) \in C_2(a, b)\) con derivada primera continua.
 \end{itemize}
 
-\textbf{Lema} 1.3. Dado un subespacio de dimensión finita de un espacio euclídeo, todo
+\(Lema\) 1.3. Dado un subespacio de dimensión finita de un espacio euclídeo, todo
 vector puede ser representado como la suma de dos vectores ortogonales entre sí,
 \begin{equation}
     x = Px + \bar{P}x, \text{ con } Px \in E_n \text{ y } \bar{P}x \in E_n^\perp
@@ -48,13 +76,13 @@ vector puede ser representado como la suma de dos vectores ortogonales entre sí
 De la práctica, sabemos que el operador idempotente \(P\) cumple que:
 \begin{itemize}
     \item \(\bar{P}\) también es idempotente y \(Ran(P) = Ker(\bar{P})\).
-    \item \(E = Ran(P) + Ran(\bar{P})\), descomposición ortogonal si \(P\) es simétrico.
-    \item me falta más
+    \item \(E = Ran(P) \oplus Ran(\bar{P})\). Esta descomposición es ortogonal si \(P\) es simétrico.
+    \item tienen su representación matricial.
 \end{itemize}
 
-Un operador definido sobre un \(E_n\) de dimensión finita queda determinado por los valores que toma sobre una base ortonormal. Haciendo uso del isomorfismo entre \(E\) y \(\mathbb{R}^n\) o \(\mathbb{C}^n\), podemos representar a \(A\) como una matriz, cuyos elementos son \(a_{ij} = (Ae_j, e_i)\). Análogamente, una matriz define un operador lineal. De esta manera, es posible definir operaciones entre operadores como sucede con las matrices. 
+Un operador definido sobre un \(\mathbf{E_n}\) de dimensión finita queda determinado por los valores que toma sobre una base ortonormal. Haciendo uso del isomorfismo entre \(\mathbf{E}\) y \(\mathbb{R}^n\) o \(\mathbb{C}^n\), podemos representar a \(A\) como una matriz, cuyos elementos son \(a_{ij} = (Ae_j, e_i)\). Análogamente, una matriz define un operador lineal. De esta manera, es posible definir operaciones entre operadores como sucede con las matrices. 
 
-Es posible definir un operador inverso a izquierda y/o a derecha. En el caso de espacios de dimensión finita, es equivalente a invertir la matriz, pero en dimensión infinita, inversa izquierda no implica inversa a derecha ni biceversa. Por ejemplo, dado el espacio lineal formado por los polinomios de grado \(n\) en el intervalo [-a, a],
+Es posible definir un operador inverso a izquierda y/o a derecha. En el caso de espacios de dimensión finita, es equivalente a invertir la matriz, pero en dimensión infinita, inversa a izquierda no implica inversa a derecha ni biceversa. Por ejemplo, dado el espacio lineal formado por los polinomios de grado \(n\) en el intervalo [-a, a],
 \begin{equation}
     P_2(-a, a) = \{P(t) = a_0 + a_1 t + ... + a_n t^n, a_i \in \mathbb{R}\}
 \end{equation}
@@ -62,34 +90,40 @@ es subespacio de \(C_2(-a, a)\). El operador de derivación tiene infinitas inve
 \begin{equation}
     D \int_{t_0}^{t} P(s) ds = P(t)
 \end{equation}
-pero D no tiene inversa a izquierda ya que \(D(a_0t^0) = 0, \forall a_0 \neq 0\).
+pero D no tiene inversa a izquierda ya que \(D(a_0t^0) = 0, \forall a_0 \neq 0\). \\
 
-Consultar sección 1.4, sistema de vectores ortogonales. construye los polinomios de Legendre con Gram-Schmidt.
+Consultar sección 1.4, sistema de vectores ortogonales. construye los polinomios de Legendre con \textbf{Gram-Schmidt}: dado un conjunto de vectores linealmente independientes \(\{x_1, x_2, \ldots, x_n\} \subset \mathbf{E}\), se construye un conjunto ortonormal \(\{e_1, e_2, \ldots, e_n\}\) mediante la iteración
+\begin{equation}
+\begin{split}
+u_1 &= x_1 \, , \qquad e_1 = \frac{u_1}{\|u_1\|} \, , \\[1.5ex]
+u_k &= x_k - \sum_{j=1}^{k-1} \frac{(x_k, u_j)}{\|u_j\|^2} \, u_j \, , \qquad e_k = \frac{u_k}{\|u_k\|} \qquad (k = 2, \ldots, n) \, .
+\end{split}
+\end{equation}
 
 \subsection{Operadores acotados}
 
-La norma de un operador lineal \(A: E \to E\) se define como
+La norma de un operador lineal \(A: \mathbf{E} \to \mathbf{E}\) se define como
 \begin{equation}
     \| A \| := \sup_{\{ x \in \mathbf{E} \mid \| x \| = 1 \}} \| A x \|.
 \end{equation}
 Si \(\| A \| < \infty\), el operador se dice acotado. 
 
-Todo vector unitario \(x_0 \in \mathbf{E}\) para el cual \(\|Ax_0\| = \|A\|\) se dice vector máximo de A.
+Todo vector unitario \(x_0 \in \mathbf{E}\), para el cual \(\|Ax_0\| = \|A\|\), se dice vector máximo de A. \\
 
-\textbf{Lema} 1.4. En un \textbf{E} de dimensión finita, todo operador lineal es acotado y tiene un vector máximo. En dimensión infinita, los operadores pueden ser no acotados, o no tener un vector máximo. (omito dem?)
+\(Lema\) 1.4. En un \textbf{E} de dimensión finita, todo operador lineal es acotado y tiene un vector máximo. En dimensión infinita, los operadores pueden ser no acotados, o no tener un vector máximo. (omito dem) \\
 
-\textbf{Lema} 1.5. Si A es un operador lineal acotado sobre \textbf{E},
+\(Lema\) 1.5. Si A es un operador lineal acotado sobre \textbf{E},
 \begin{equation}
     \| A x \| \leq \| A \| \cdot \| x \|, \forall x \in \mathbf{E}.
 \end{equation}
-Como \(y = \frac{x}{\| x \|}\) es un vector unitario, se tiene que \(\| A y \| = \frac{1}{\| x \|} \| A x \| \leq \| A \| \rightarrow \| A x \| \leq \| A \| \| x \|\), donde la igualdad se cumple para \(x = 0\).
+Como \(y = \frac{x}{\| x \|}\) es un vector unitario, se tiene que \(\| A y \| = \frac{1}{\| x \|} \| A x \| \leq \| A \| \rightarrow \| A x \| \leq \| A \| \| x \|\), donde la igualdad se cumple para \(x = 0\). \\
 
 Equivalentemente, la norma de un operador lineal acotado puede definirse como
 \begin{equation}
      M := \sup_{\{ x, y unitarios \}} \| (y, Ax) \|.
 \end{equation}
 
-Estos operadores forman un \textbf{espacio de Banach} o espacio normado, espacio lineal que tiene definida una norma tal que, \( \forall A, B \in \mathbf{F} \),
+Estos operadores forman un \textbf{espacio de Banach F}, espacio lineal que tiene definida una norma tal que, \( \forall A, B \in \mathbf{F} \),
 
 \[
 \begin{cases}
@@ -100,7 +134,7 @@ Estos operadores forman un \textbf{espacio de Banach} o espacio normado, espacio
 \]
 Un espacio euclideo es un espacio de Banach.
 
-Por otra parte, \( \| AB \| \leq \| A \|  \| B \| \).
+Por desigualdad de Cauchy - Schwarz, \( \| AB \| \leq \| A \|  \| B \| \).
 
 \subsection{El operador adjunto}
 
@@ -108,23 +142,24 @@ Dos operadores acotados que tienen los mismos elementos de matriz, son iguales. 
 
 El \textbf{operador adjunto}, \(A^{\dagger}\) satisface
 \begin{equation}
-    (x, Ay) = (A^{\dagger}x, y), \forall x, y \in \mathbf{E},
+    (x, Ay) = (A^{\dagger}x, y), \ \forall x, y \in \mathbf{E},
 \end{equation}
-y su matriz asociada en el caso de dimensión finita es la matriz adjunta.
+y su matriz asociada (en el caso de dimensión finita) es la matriz adjunta.
 
 Si \(A\) es un operador lineal acotado, entonces \(A^{\dagger}\) también lo es y \(\| A^{\dagger} \| = \| A \|\). Si \(x_0\) es un vector máximo de \(A \neq 0\), entonces \(y_0 = \frac{Ax_0}{\|Ax_0\|}\) es un vector máximo de \(A^{\dagger}\) (omito dem pq es media boluda).
 
 Un operador se dice \textbf{simétrico} si satisface
 \begin{equation}
-    (x, Ay) = (Ax, y), \forall x, y \in \mathbf{E} \Leftrightarrow A = A^{\dagger}.
+    (x, Ay) = (Ax, y), \ \forall x, y \in \mathbf{E} \Leftrightarrow A = A^{\dagger}.
 \end{equation}
+
 Un operador que cumple \(A = A^{\dagger}\) se dice \textbf{autoadjunto}. Su representación matricial coincide con su matriz adjunta.
 
 \subsection{Subespacios invariantes}
  
 Un subespacio de un espacio euclídeo, \(\mathbf{E} \subset \mathbf{E}\), se dice \textbf{invariante} bajo la acción del operador \(A: E \to E\) si \(Ax \in F, \forall x \in F\).
 
-Los subespacios triviales son invariantes bajo todo operador sobre \(E\), y todo subespacio de \(\mathbf{E}\) es invairante frente a \(O\) y \(I\). El operador de proyección \(P\) sobre \(\mathbf{E_n} \subset \mathbf{E}\) es invariante sobre \(\mathbf{E_n}\) y sobre \(\mathbf{E_n}^\perp\).
+Los subespacios triviales son invariantes bajo todo operador sobre \(\mathbf{E}\), y todo subespacio de \(\mathbf{E}\) es invairante frente a \(O\) y \(I\). El operador de proyección \(P\) sobre \(\mathbf{E_n} \subset \mathbf{E}\) es invariante sobre \(\mathbf{E_n}\) y sobre \(\mathbf{E_n}^\perp\).
 
 Todo vector no nulo \(x \in \mathbf{E}\) que satisface \(Ax = \lambda x\) se dice autovector de \(A\) y \(\lambda\) es el autovalor correspondiente. El subespacio generado por un autovector es invariante bajo la acción de \(A\). El operador \(Ax(t) = \phi(t)x(t)\) no tiene autovectores, ya que \(Ax(t) = \lambda x(t) \Rightarrow \phi(t)x(t) = \lambda x(t) \Rightarrow (\phi(t) - \lambda)x(t) = 0\), lo que implica que \(x(t)\) es nula en todos los puntos donde \(\phi(t) \neq \lambda\).
 
@@ -132,7 +167,7 @@ Todo vector no nulo \(x \in \mathbf{E}\) que satisface \(Ax = \lambda x\) se dic
 
 \textbf{Teorema} 1.4.  Los autovectores \(x_1, x_2,...,x_m,...\) de un operador lineal \(A\), correspondientes a autovalores distintos \(\lambda_1, \lambda_2,..., \lambda_m,...\), son linealmente independientes.
 
-\textbf{Teorema} 1.5. Los autovectores de un operador lineal \(A\) correspondientes a un autovalor \(\lambda\) forman un subespacio invariante de dimensión finita \(\mathbf{E_\lambda} \subset \mathbf(E)\), llamado \textbf{subespacio característico}.
+\textbf{Teorema} 1.5. Los autovectores de un operador lineal \(A\) correspondientes a un autovalor \(\lambda\) forman un subespacio invariante de dimensión finita \(\mathbf{E_\lambda} \subset \mathbf{E}\), llamado \textbf{subespacio característico}.
 
 En el caso de operadores simétricos, se tiene que
 
@@ -140,15 +175,15 @@ En el caso de operadores simétricos, se tiene que
 
 \textbf{Teorema} 1.7. Los autovectores de un operador simétrico \(A\) correspondientes a autovalores distintos son ortogonales entre sí.
 
-\textbf{Teorema} 1.8. Sea \textbf{E'} un subespacio invariante frente a la acción de un operador
+\textbf{Teorema} 1.8. Sea \(\mathbf{E'}\) un subespacio invariante frente a la acción de un operador
 lineal simétrico \(A\), definido sobre un \textbf{E}. Entonces, el complemento
 ortogonal \(\mathbf{E'}^\perp\), es también un subespacio invariante frente a A.
 
-\textbf{Lema} 1.6. Sea \(A\) un operador simétrico y \(e\) un vector unitario. Entonces, \(\| Ae \|^2 \leq \| A^2 e \|\), donde la igualdad vale sólo si \(e\) es autovector de \(A^2\) con autovalor \(\lambda = \| A e \|^2\).
+\(Lema\) 1.6. Sea \(A\) un operador simétrico y \(\mathbf{E}\) un vector unitario. Entonces, \(\| Ae \|^2 \leq \| A^2 e \|\), donde la igualdad vale sólo si \(\mathbf{E}\) es autovector de \(A^2\) con autovalor \(\lambda = \| A e \|^2\).
 
-\textbf{Lema} 1.7. Si \(e_0\) es un vector (unitario) máximo de un operador simétrico acotado \(A\), entonces \(e_0\) es un autovector de \(A^2\) correspondiente al autovalor \(\lambda = \| A \|^2\).
+\(Lema\) 1.7. Si \(e_0\) es un vector (unitario) máximo de un operador simétrico acotado \(A\), entonces \(e_0\) es un autovector de \(A^2\) correspondiente al autovalor \(\lambda = \| A \|^2\).
 
-\textbf{Lema} 1.8. Si el operador simétrico acotado \(A\) tiene un vector máximo \(e_0\), entonces \(A\) también tiene un autovector con autovalor \(\mu = \| A \|\) o \(\mu = - \| A \|\).
+\(Lema\) 1.8. Si el operador simétrico acotado \(A\) tiene un vector máximo \(e_0\), entonces \(A\) también tiene un autovector con autovalor \(\mu = \| A \|\) o \(\mu = - \| A \|\).
 
 \textbf{Teorema} 1.9. Todo operador simétrico \(A\), definido sobre un espacio euclídeo \(\mathbf{E}_n\) de dimensión finita \(n\), tiene \(n\) autovectores ortogonales entre sí.
 
@@ -170,13 +205,11 @@ De las propiedades de la norma, se deduce que \(\forall x, y, z \in \mathbf{E}\)
     \item \(\rho(x, y) = \rho(y, x)\);
     \item \(\rho(x, z) \leq \rho(x, y) + \rho(y, z)\),
 \end{itemize}
-que es lo que caracteriza a un \textbf{espacio métrico}. Todo espacio euclideo es un espacio métrico.
+que es lo que caracteriza a un \textbf{espacio métrico}. Todo espacio euclideo es un espacio métrico. \\
 
-Una secuencia de vectores \({x_1, x_2, ..., x_n, ...}\) en \(\mathbf{E}\) se dice convergente a un vector \(x \in \mathbf{E}\) si \(\forall \epsilon > 0\), existe un número natural \(N\) tal que \(\rho(x_n, x) < \epsilon\) para todo \(n > N\). En este caso, el vector \(x\) se llama límite de la secuencia y se denota \(x = \lim_{n \to \infty} x_n\).
+Una secuencia de vectores \({x_1, x_2, ..., x_n, ...}\) en \(\mathbf{E}\) se dice convergente a un vector \(x \in \mathbf{E}\) si \(\forall \epsilon > 0\), existe un número natural \(N\) tal que \(\rho(x_n, x) < \epsilon\) para todo \(n > N\). En este caso, el vector \(x\) se llama límite de la secuencia y se denota \(x = \lim_{n \to \infty} x_n\). \\
 
-\textbf{Teorema} 1.10. Si existe el límite de una secuencia, entonces ese límite es único. Igualita a la demostración de análisis, plantear \(\rho(x, y)\) y usar desigualdad triangular.
- 
-¿medio al pedo esto? tendría q introducir los coeficientes de fourier.
+\textbf{Teorema} 1.10. Si existe el límite de una secuencia, entonces ese límite es único. Igualita a la demostración de análisis, plantear \(\rho(x, y)\) y usar desigualdad triangular.\\
 
  La convergencia de una secuencia de vectores en un espacio euclídeo de dimensión finita equivale a la convergencia de cada una de las secuencias numéricas formadas por los coeficientes de Fourier de los vectores referidos a un sistema ortonormal y completo en ese espacio. Los vectores de la secuencia convergente pueden escribirse como \(\{x_k = \xi_k^{(1)} e_1 + \cdots + \xi_k^{(n)} e_n \, , \; k = 1, 2, \dots \}\), y tienen como límite al vector \(x = \xi^{(1)} e_1 + \cdots + \xi^{(n)} e_n\) si
 
@@ -192,23 +225,23 @@ Siendo una suma de términos no negativos, esto exige que cada término tienda a
 \begin{equation}
 \lim_{k \to \infty} \xi_k^{(i)} = \xi^{(i)} \, , \; i = 1, 2, \dots, n \, .
 \end{equation}
+creo q es medio al pedo. \\
 
 En el espacio \(C_2(a, b)\), la convergencia \(x_n(t) \to x(t)\) implica que
 \begin{equation}
     \rho(x_n, x)^2 =  \int_a^b |x_n(t) - x(t)|^2 dt \to 0,
 \end{equation}
-lo cual se trata de una \textbf{convergencia en media}. 
+lo cual se trata de una \textbf{convergencia en media}. \\
 
 Una secuencia de funciones continuas \(\{x_n(t), \; n = 1, 2 \dots \}\) converge \textit{uniformemente} a la función (continua) \(x(t)\) en el intervalo \([a, b]\) si
 
 \begin{equation}
 \lim_{k \to \infty} \left\{ \sup_{\{a \leq t \leq b\}} |x_k(t) - x(t)| \right\} = 0.
-\end{equation}
+\end{equation} \\
 
-\textbf{Lema} 1.9. Toda secuencia uniformemente convergente en un intervalo finito, es también convergente en media. 
+\(Lema\) 1.9. Toda secuencia uniformemente convergente en un intervalo finito, es también convergente en media. 
 
-Como la secuencia converge uniformemente, \(\forall tilde{\varepsilon} > 0, \exists N\in\mathbb{N}\) tal que \(\forall k \geq N\) y \(\forall t \in [a, b]\), se cumple:
-\[|x_k(t) - x(t)| < \tilde{\varepsilon}\], tomando \(\tilde{\varepsilon} = \frac{e}{\sqrt{b-a}}\) y planteando la convergencia en media, se llega a que esta también converge. Pero la convergencia en media no implica convergencia uniforme, ni tampoco convergencia puntual en ningún punto de [a, b]. Veamos bonitos ejemplos
+Como la secuencia converge uniformemente, \(\forall \tilde{\varepsilon} > 0, \exists N\in\mathbb{N}\) tal que \(\forall k \geq N\) y \(\forall t \in [a, b]\), se cumple: \[|x_k(t) - x(t)| < \tilde{\varepsilon}\], tomando \(\tilde{\varepsilon} = \frac{e}{\sqrt{b-a}}\) y planteando la convergencia en media, se llega a que esta también converge. Pero la convergencia en media no implica convergencia uniforme, ni tampoco convergencia puntual en ningún punto de [a, b]. Veamos bonitos ejemplos
 
 \begin{itemize}
     \item \textbf{Media \(\nrightarrow\) uniforme:} Sea \(x_n(t)\) definida en \([0, 1]\) como
@@ -247,27 +280,21 @@ Como la secuencia converge uniformemente, \(\forall tilde{\varepsilon} > 0, \exi
 Planteando la convergencia de \(x_n(t) = \frac{1}{n}\), es claro que el intervalo debe ser acotado.
 
 \subsection{Continuidad en espacios euclideos}
-Una funcional \(f:\mathbf{E} \to \mathbb{C}\) se dice \textbf{continua} en \(x\in\mathbf{E}\) si, para toda secuencia convergente \(x_n \to x\) se tiene que la secuencia numérica \(f(x_n) \to f(x)\). O sea, \(f\) es continua en \(x\) si \(\forall \, \varepsilon > 0 \; \exists \, \delta_{\varepsilon} > 0\) tal que, si \(\rho(y, x) < \delta_{\varepsilon}\), entonces \(|f(y) - f(x)| < \varepsilon\).
+Una funcional \(f:\mathbf{E} \to \mathbb{C}\) se dice \textbf{continua} en \(x\in\mathbf{E}\) si, para toda secuencia convergente \(x_n \to x\) se tiene que la secuencia numérica \(f(x_n) \to f(x)\). O sea, \(f\) es continua en \(x\) si \(\forall \, \varepsilon > 0 \; \exists \, \delta_{\varepsilon} > 0\) tal que, si \(\rho(y, x) < \delta_{\varepsilon}\), entonces \(|f(y) - f(x)| < \varepsilon\). \\
 
-\textbf{Lema} 1.10. Una funcional lineal continua en \(x = 0\) es continua \(\forall x \in \mathbf{E}\)
-
-\textbf{Lema} 1.11. Una funcional lineal continua es acotada.
-
-\textbf{Lema} 1.12 Una funcional lineal acotada es continua.
-
-Lo que se resume en el \textbf{Teorema} 1.11 Para una funcional lineal \(f(x)\) definida sobre un espacio euclídeo \(\mathbf{E}\), los siguientes enunciados son equivalentes:
+Los lemas 1.10, 1.11 y 1.12 se resumem en el \textbf{Teorema} 1.11 Para una funcional lineal \(f(x)\) definida sobre un espacio euclídeo \(\mathbf{E}\), los siguientes enunciados son equivalentes:
 \begin{enumerate}
     \item \(f(x)\) es continua en \(x = 0\),
     \item \(f(x)\) es continua \(\forall \, x \in \mathbf{E}\),
     \item \(f(x)\) es acotada en \(\mathbf{E}\).
-\end{enumerate}
+\end{enumerate} 
 
-\textbf{Lema} 1.13 En un espacio euclídeo \(\mathbf{E}\), el producto escalar es una funcional continua de sus dos argumentos. Esto significa que si las secuencias de vectores \(x_k \to x\) e \(y_k \to y\), entonces
+\(Lema\) 1.13 En un espacio euclídeo \(\mathbf{E}\), el producto escalar es una funcional continua de sus dos argumentos. Esto significa que si las secuencias de vectores \(x_k \to x\) e \(y_k \to y\), entonces
 \[
 \lim_{k \to \infty} (x_k, y_k) = (x, y) \, .
 \]
-Como consecuencia, la norma definida sobre un espacio euclideo es una funcional continua: si \(x_n \to x\) entonces \(\| x_n \| \to \| x \|\).
+Como consecuencia, la norma definida sobre un espacio euclideo es una funcional continua: si \(x_n \to x\) entonces \(\| x_n \| \to \| x \|\). \\
 
-Un operador \(A\) sobre \textbf{E} se dice \textbf{continuo} en \(x \in \mathbf{E}\) si \(\forall \varepsilon > 0, \ \exists \delta_{\varepsilon} > 0\) tal que, si \(\rho(y, x) < \delta_{\varepsilon} \rightarrow \| Ay - Ax \| < \varepsilon\).
+Un operador \(A\) sobre \textbf{E} se dice \textbf{continuo} en \(x \in \mathbf{E}\) si \(\forall \varepsilon > 0, \ \exists \delta_{\varepsilon} > 0\) tal que, si \(\rho(y, x) < \delta_{\varepsilon} \rightarrow \| Ay - Ax \| < \varepsilon\). \\
 
-\textbf{Lema} 1.14 Todo operador lineal acotado \(A\) sobre \textbf{E}, es continuo.
+\(Lema\) 1.14 Todo operador lineal acotado \(A\) sobre \textbf{E}, es continuo. \(\| A x_k - A x \| \leq \| A \| \| x_k - x \| \rightarrow 0\).

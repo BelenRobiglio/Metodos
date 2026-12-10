@@ -7,40 +7,40 @@
    \item Un conjunto \(F \subset E\) se dice \textbf{cerrado} si contiene todos sus puntos límite.
 
     \begin{itemize}[label=$\rightarrow$]
-      \item \(Lema\) 2.1: El complemento ortogonal \(E_n^\perp\) de un subespacio euclídeo \(E\) es siempre un subespacio cerrado. Esto vale también en dimensión infinita.
-      Sea \(E' \subset E\) un subespacio de un espacio euclídeo y sea \(E''\) su complemento ortogonal. Si \(x \in E\) es un punto límite de \(E''\), entonces existe una sucesión \(\{x_n\} \subset E''\) que converge a x \(\{x_n\} \to x\). Ahora bien \(\forall y \in E'\) se cumple que \(\langle x_n, y\rangle = 0\). Por continuidad del producto escalar entonces \(\langle y, x\rangle = \lim_{k\to\infty} \langle x_n, y\rangle = 0, \quad \Rightarrow \; x \perp E'\), es decir, \(x \in E''\).
+      \item \(Lema\) 2.1: El complemento ortogonal \(E_n^\perp\) de un subespacio euclídeo \(\mathbf{E}\) es siempre un subespacio cerrado. Esto vale también en dimensión infinita.
+      Sea \(E' \subset E\) un subespacio de un espacio euclídeo y sea \(E''\) su complemento ortogonal. Si \(x \in E\) es un punto límite de \(E''\), entonces existe una sucesión \(\{x_n\} \subset E''\) que converge a x \(\{x_n\} \to x\). Ahora bien \(\forall y \in E'\) se cumple que \((x_n, y) = 0\). Por continuidad del producto escalar entonces \((y, x) = \lim_{k\to\infty} (x_n, y) = 0, \quad \Rightarrow \; x \perp E'\), es decir, \(x \in E''\).
 
-      \item \(Lema\) 2.3:Todo subespacio de dimensión finita de un espacio euclídeo es cerrado.  
+      \item \(Lema\) 2.3: Todo subespacio de dimensión finita de un espacio euclídeo es cerrado.  
     \end{itemize}
 
-   \item Se llama clausura de un conjunto al conjunto de todos sus puntos límite. Un conjunto cerrado es igual a su clausura.
+   \item Se llama \textbf{clausura} de un conjunto al conjunto de todos sus puntos límite. Un conjunto cerrado es igual a su clausura.
     \begin{itemize}[label=$\rightarrow$]
       \item \(Lema\) 2.2: La clausura de un conjunto es un conjunto cerrado.
-    Sea a un punto límite de \(\overline{A}\); mostraremos que \(a \in \overline{A}\). En efecto, \(\forall \epsilon > 0, \exists x \in \overline{A}\) tal que \(\rho(a, x) < \epsilon/2\). Pero siendo x un vector de \(\overline{A}\), tenemos que \(x \in \overline{A}\) o bien \(x \notin \overline{A}\) pero si es un punto límite de A. En cualquier caso existe \(y \in A\) tal que \(\rho(x, y) < \epsilon/2\). Por lo tanto, usando desigualdad triangular \(\rho(a, y) \leq \rho(a, x) + \rho(x, y) < \epsilon/2 + \epsilon/2 = \epsilon\), es decir, \(a\) es un punto límite de A y por lo tanto \(a \in \overline{A}\).  
+    Sea a un punto límite de \(\overline{A}\); mostraremos que \(a \in \overline{A}\). En efecto, \(\forall \epsilon > 0, \exists x \in \overline{A}\) tal que \(\rho(a, x) < \epsilon/2\). Pero siendo x un vector de \(\overline{A}\), tenemos que \(x \in A\) o bien \(x \notin A\) pero si es un punto límite de A. En cualquier caso existe \(y \in A\) tal que \(\rho(x, y) < \epsilon/2\). Por lo tanto, usando desigualdad triangular \(\rho(a, y) \leq \rho(a, x) + \rho(x, y) < \epsilon/2 + \epsilon/2 = \epsilon\), es decir, \(a\) es un punto límite de A y por lo tanto \(a \in \overline{A}\).  
     \end{itemize}
 
   \item Todo conjunto cerrado \(F \in E\) que contenga al conjunto \(A \subset E\) también contiene a la clausura de A, es decir, \( A \subset F \Rightarrow \overline{A} \subset F\). En particular, \textbf{la clausura de A es el conjunto cerrado más pequeño que contiene a A}. 
-  \item Un conjunto \(B \subset E\) se dice \textbf{denso} en un conjunto \(A \subset E\) si \(A\) está contenido en la clausura de \(B\), es decir, \(A \subset \overline{B}\). Esto significa que todo elemento de \(A\) es un punto límite de \(B\) de modo que puede representarse como límite de una sucesión convergente de vectores contenidos en \(B\) \(\forall a \in A, \exists \{b_n\} \subset B\)|\( \lim_{n\to\infty} b_n = a\). En particular, un conjunto \(B\) es denso en \(E\) si \(\overline{B} = E\).
+  \item Un conjunto \(B \subset E\) se dice \textbf{denso} en un conjunto \(A \subset E\) si \(A\) está contenido en la clausura de \(B\), es decir, \(A \subset \overline{B}\). Esto significa que todo elemento de \(A\) es un punto límite de \(B\) de modo que puede representarse como límite de una sucesión convergente de vectores contenidos en \(B\): \(\forall a \in A, \exists \{b_n\} \subset B\)|\( \lim_{n\to\infty} b_n = a\). En particular, un conjunto \(B\) es denso en \(\mathbf{E}\) si \(\overline{B} = E\).
     \begin{itemize}[label=$\rightarrow$]
-    \item \(Lema\) 2.4: Si \(B \subset E\) es denso en \(A \subset E\) y a su vez \(A\) es denso en \(E\), entonces \(B\) es denso en \(E\). 
+    \item \(Lema\) 2.4: Si \(B \subset E\) es denso en \(A \subset E\) y a su vez \(A\) es denso en \(\mathbf{E}\), entonces \(B\) es denso en \(\mathbf{E}\). 
     \end{itemize}
 \item Un espacio euclídeo que contiene un subconjunto denso y numerable \footnote{Que sea numerable quiere decir que puede ponerse en correspondencia uno a uno con el conjunto de los números naturales.\textbf{La sección se conjuntos numerables se  omitio por no ser relevante en la práctica}} se dice \textbf{separable}. En particular, todo espacio euclídeo de dimensión finita es separable.
 \item Una secuencia \(\{x_n\} \subset E\) se dice \textbf{fundamental o de Cauchy} si \(\forall \epsilon > 0, \exists N \in \mathbb{N}\) tal que \(m, n > N \Rightarrow \rho(x_m, x_n) < \epsilon\). En otras palabras, una sucesión es fundamental si sus elementos se aproximan entre sí a medida que \(n\) crece (\( \lim_{n,m\to\infty} \rho(x_m, x_n) = 0 \))
       \begin{itemize}[label=$\rightarrow$]
-    \item \(Lema\) 2.9: Toda secuencia convergente es fundamental; pero no toda secuencia fundamental es convergente. En particular, toda sucesión convergente es fundamental y toda sucesión fundamental es convergente si el espacio euclídeo es \textbf{completo}\footnote{De hecho un espacio euclídeo se dice completo si toda secuencia fundamental es convergente.}, pues de no ser completo podría ocurrir que exista una secuencia fundamental que no tenga límite dentro del espacio \footnote{En algún momento nos peleamos con el rubio por esto}. 
+    \item \(Lema\) 2.9: Toda secuencia convergente es fundamental; pero no toda secuencia fundamental es convergente. En particular, toda sucesión convergente es fundamental y toda sucesión fundamental es convergente si el espacio euclídeo es \textbf{completo}\footnote{De hecho, un espacio euclídeo se dice completo si toda secuencia fundamental es convergente.}, pues de no ser completo podría ocurrir que exista una secuencia fundamental que no tenga límite dentro del espacio \footnote{En algún momento nos peleamos con el rubio por esto}. 
     \item \(Lema\) 2.10: Toda secuencia fundamental es acotada. 
     \end{itemize}
     \item Todo espacio euclídeo de dimensión finita es completo.
-    \item Un espacio euclídeo \(E\) de dimensión \(\underline{infinita}\) se dice \textbf{de Hilbert} si es \(\underline{completo}\) y \(\underline{separable}\).
+    \item Un espacio euclídeo \(\mathbf{E}\) de dimensión \(\underline{infinita}\) se dice \textbf{de Hilbert} si es \(\underline{completo}\) y \(\underline{separable}\).
 \end{itemize}
  
-\textbf{Teorema} 2.1: Dado un espaciio euclídeo \(E\) de dimensión infinita, existe un espacio euclídeo \(E'\) completo, llamado \textbf{completamiento de \(E\)}, que contiene un subespacio denso isoformo a \(E\). En particular, todo espacio euclídeo de dimensión infinita tiene una completamiento que es un espacio de Hilbert.
+\textbf{Teorema} 2.1: Dado un espacio euclídeo \(\mathbf{E}\) de dimensión infinita, existe un espacio euclídeo \(\mathbf{E}\)' completo, llamado \textbf{completamiento de \(\mathbf{E}\)}, que contiene un subespacio denso isoformo a \(\mathbf{E}\). En particular, todo espacio euclídeo de dimensión infinita tiene una completamiento que es un espacio de Hilbert.
 
-\subsection{La integral de Lebesque}
+\subsection{La integral de Lebesgue}
 
 El espacio $C_2(a,b)$ no es completo, en el sentido de que no toda secuencia fundamental de en \(C_2(a,b)\) converge en media a una función continua. No obstante en virtud del teorema 2.1, sabemos que es posible construir un completamiento de \(\overline{C_2(a,b)}\) que contiene un subespacio denso isoformo a \(C_2(a,b)\). Este completamiento es el espacio \(L_2(a,b)\) de las funciones cuadrado integrables en el intervalo \([a, b]\).
 
-Consideremos una función medible, \footnote{Una función f(t) definida en un intervalo [a,b] se dice medible si \(\forall \epsilon > 0\) ella puede ser redefinida en un conjunto de medida menor que \(\epsilon\) del intervalo [a,b] de manera tal que la función resultante sea continua. Skipee la parte de medida porqué no es relevante en la práctica} en el intervalo [a,b], f(t) que toma valores no negativos. Estonces dada una secuencia de números positivos \(\{\epsilon_k\} \to 0\), para cada k podemos construir una función continua \(f_k(t)\) que también tome valores no negativos y que sólo difiera de la función f(t) en un conjunto de medida menor que \(\epsilon_k\). En particular, si esas funciones \(f_k(t)\) pueden ser contruidas de manera tal que sus integrales en el sentido de Riemann tengan una cota superior común, entonces la función f(t) se dice \textbf{sumable o integrable en el sentido de Lebesque} siendo esta definida como la mayor cota inferior o infimo del con(junto de valores posibles para el límite de la secuencia de integrales de las funciones \(f_k(t)\)
+Consideremos una función medible,\footnote{Una función f(t) definida en un intervalo [a,b] se dice medible si \(\forall \epsilon > 0\), ella puede ser redefinida en un conjunto de medida menor que \(\epsilon\) del intervalo [a,b] de manera tal que la función resultante sea continua. Skipee la parte de medida porqué no es relevante en la práctica} en el intervalo [a,b], f(t) que toma valores no negativos. Estonces dada una secuencia de números positivos \(\{\epsilon_k\} \to 0\), para cada k podemos construir una función continua \(f_k(t)\) que también tome valores no negativos y que sólo difiera de la función f(t) en un conjunto de medida menor que \(\epsilon_k\). En particular, si esas funciones \(f_k(t)\) pueden ser contruidas de manera tal que sus integrales en el sentido de Riemann tengan una cota superior común, entonces la función f(t) se dice \textbf{sumable o integrable en el sentido de Lebesgue} siendo esta definida como la mayor cota inferior o ínfimo del conjunto de valores posibles para el límite de la secuencia de integrales de las funciones \(f_k(t)\)
 
 \begin{equation}
     \int_a^b f(t) dt := \inf \left\{ \lim_{k\to\infty} \int_a^b f_k(t) dt \right\} .
@@ -49,52 +49,54 @@ Consideremos una función medible, \footnote{Una función f(t) definida en un in
 \(\rightarrow\) se puede demostrar que si \(f(t)\) es continua o tiene una discontinuidad o singularidad integrable, entonces la integral de Lebesgue coincide con la integral de Riemann. Similarmente si tiene una singularidad no integrable, entonces la integral de Lebesgue no existe, dado que las \(f_k(t)\) no son acotadas. No obstante existen funciones que no tienen integral de Riemann pero sí tienen integral de Lebesgue.\\
 
 
-\textbf{Lema} 2.11: Si \(f(t)> 0\) es una función integrable en el sentido de Lebesque y 0 < g(t) < f(t) entonces g(t) también es integrable en el sentido de Lebesque, y satisfaciendo la desigualdad 0 < \(\int_a^b g(t) dt < \int_a^b f(t) dt\).
-Una función medible f(t) que toma valores tanto positivos como negativos se dice integrable en el sentido de Lebesque si \(|f(t)|\) es sumable.
+\(Lema\) 2.11: Si \(f(t)> 0\) es una función integrable en el sentido de Lebesgue y \(0 \leq g(t) \leq f(t)\) entonces \(g(t)\) también es integrable en el sentido de Lebesgue, y satisface la desigualdad \(0 \leq \int_a^b g(t) dt \leq \int_a^b f(t) dt\).
+
+Una función medible \(f(t)\) que toma valores tanto positivos como negativos se dice integrable en el sentido de Lebesgue si \(|f(t)|\) es sumable.
 
 Si la función toma valores complejos, y su módulo es sumable entonces se define
 \[
 \int_a^b f(t)\,dt := \int_a^b \Re(f(t))\,dt + i \int_a^b \Im(f(t))\,dt.
 \]
-Se puede demostrar que la integral de Lebesque así definida cumple con las mismas propiedades de linealidad, aditividad y continuidad que la integral de Riemann.
+Se puede demostrar que la integral de Lebesgue así definida cumple con las mismas propiedades de linealidad, aditividad y continuidad que la integral de Riemann.
 
-\subsection{El espacio \texorpdfstring{$L_2$}{L2}}
+\subsection{El espacio \texorpdfstring{\(\mathcal{L}_2\)}{L2} es distinto al \(\mathbf{L}_2\)}
 
-El espacio \(L_2\) es el conjunto de todas las secuencias de números reales tales que la suma de sus cuadrados es una serie convergente. Es decir, son funciones que son cuadrado integrables en el intervalo \([a, b]\).
+El espacio \(\mathcal{L}_2\) es el conjunto de todas las secuencias de números reales tales que la suma de sus cuadrados es una serie convergente. Es decir, son funciones que son cuadrado integrables en el intervalo \([a, b]\).
 
 \begin{equation}
-    L_2 := \left\{ x = {\boldsymbol{\xi}}^{(i)}, \ i \in \mathbb{N} \middle| \sum_{i=1}^{\infty} (\boldsymbol{\xi}^{(i)})^2 < \infty \right\} .
+    \mathcal{L}_2 := \left\{ x = {\boldsymbol{\xi}}^{(i)}, \ i \in \mathbb{N} \ | \ \sum_{i=1}^{\infty} (\boldsymbol{\xi}^{(i)})^2 < \infty \right\} .
 \end{equation}
 
-Es un espacio euclídeo de dimensión infinita, infinito numerable, completo y separable, es decir, un espacio de Hilbert \footnote{Todo esto está demostrado en la sección 2.5 de las notas de Falomir pero me pareció muy largo para incluirlo} que satisface 
-
+El espacio \(\mathbf{L}_2 (a, b)\) es el espacio de funciones \(f(t)\) medibles en \([a, b]\), que satisfacen
 \begin{equation}
     \int_a^b |f(t)|^2 dt < \infty .
-\end{equation}
+\end{equation} 
+
+Te los confundís porque ambos son de dimensión infinita, infinito numerables, completos y separables, es decir, son espacios de Hilbert.\footnote{Todo esto está demostrado en la sección 2.5 de las notas de Falomir pero me pareció muy largo para incluirlo}
 
 Se introduce también el producto escalar en \(L_2\) definido como
 
 \begin{equation}
-    \langle f, g \rangle := \int_a^b f(t)* g(t) dt .
+    (f, g) := \int_a^b f(t)* g(t) dt .
 \end{equation}
 
 Que satisface las propiedades de linealidad, simetría y positividad que definen un producto escalar, en particular \(\left|f(t)\right|^{2} \ge 0 \Rightarrow \left( f(t), f(t) \right) = \int_{a}^{b} \left| f(t) \right|^{2} dt \ge 0\).
-Sin embargo se puede demostrar que una función a valores no negativos u(t) que sea integrable en el sentido de Lebesque y que cumpla \(\int_a^b u(t) dt = 0\) es tal que \(u(t) = 0\) \(\underline{a.e}\), es decir, salvo en un conjunto de medida nula. Esto implica que la distancia entre dos funciones \(f(t)\) y \(g(t)\) definidas como \(\rho(f, g) := \sqrt{\int_a^b |f(t) - g(t)|^2 dt}\) es nula si y sólo si \(f(t) = g(t)\) casi en todas partes. 
+Sin embargo se puede demostrar que una función a valores no negativos u(t) que sea integrable en el sentido de Lebesgue y que cumpla \(\int_a^b u(t) dt = 0\) es tal que \(u(t) = 0\) \(\underline{a.e}\), es decir, salvo en un conjunto de medida nula. Esto implica que la distancia entre dos funciones \(f(t)\) y \(g(t)\) definidas como \(\rho(f, g) := \sqrt{\int_a^b |f(t) - g(t)|^2 dt}\) es nula si y sólo si \(f(t) = g(t)\) casi en todas partes. 
 
-Esto nos lleva a interpretar a los elementos de \(L_2((a, b)\) no como funciones individuales sino como clases de equivalencia. \\
+Esto nos lleva a interpretar a los elementos de \(L_2((a, b)\), no como funciones individuales, sino como clases de equivalencia. \\
 
 
 \textbf{Teorema} 2.2 \textbf{De Riesz y Fischer}: El espacio \(L_2(a, b)\) es un espacio de Hilbert, isomorfo al completamiento de \(C_2(a, b)\).\\
 
 
-\textbf{Teorema} 2.2 \textbf{De Fubini}: Sea \(f(x, y)\) una función integrable en el sentido de Lebesque en el rectángulo \([a, b] \times [c, d]\) que existe a.e. Entonces para t fijo f(t,s) es una función sumable de la variable s en el intervalo \([c, d]\) excepto posiblemente para un conjunto de medida nula de valores de t. Su integral de Lebesque F(t)=\(\int_c^d f(t, s) ds\) es una función sumable de la variable t, cuya integral coincide con el valor de la integral doble. Similarmente para s fijo.\\
+\textbf{Teorema} 2.2 \textbf{De Fubini}: Sea \(f(x, y)\) una función integrable en el sentido de Lebesgue en el rectángulo \([a, b] \times [c, d]\) que existe a.e. Entonces para t fijo f(t,s) es una función sumable de la variable s en el intervalo \([c, d]\) excepto posiblemente para un conjunto de medida nula de valores de t. Su integral de Lebesgue F(t)=\(\int_c^d f(t, s) ds\) es una función sumable de la variable t, cuya integral coincide con el valor de la integral doble. Similarmente para s fijo.\\
 
 
 \textbf{Teorema} 2.7: Todo espacio de Hilbert real es isomorfo al espacio \(L_2(a, b)\).
 
 \subsection{Complementos ortogonales}
 
-\textbf{Lema} 2.12: Si \(x \in E\) es un vector ortogonal a un subespacio \(F\subset E\) entonces \(x\) es ortogonal a todo vector de la clausura de \(F\), es decir, \(x \perp F \Rightarrow x \perp \overline{F}\). 
+\(Lema\) 2.12: Si \(x \in E\) es un vector ortogonal a un subespacio \(F\subset E\) entonces \(x\) es ortogonal a todo vector de la clausura de \(F\), es decir, \(x \perp F \Rightarrow x \perp \overline{F}\). 
 En efecto, si $y \in \overline{F}$, entonces $y = \lim_{k \to \infty} y_k$,
 con $y_k \in F$, $\forall k \in \mathbb{N}$. En esas condiciones,
 por la continuidad del producto escalar,
@@ -114,29 +116,28 @@ Entonces,
 
 \[x \perp x \Rightarrow x = 0.\]
 
-\textbf{Lema} 2.13 \textbf{Regla del paralelogramo}: Dados dos vectores \(x, y \in E\) se cumple \(\| x + y \|^2 + \| x - y \|^2 = 2 \| x \|^2 + 2 \| y \|^2\).\\
+\(Lema\) 2.13 \textbf{Regla del paralelogramo}: Dados dos vectores \(x, y \in E\) se cumple \(\| x + y \|^2 + \| x - y \|^2 = 2 \| x \|^2 + 2 \| y \|^2\).\\
 
 
-El conjunto de los vectores ortogonales a un subespacio \(F\) de un espacio euclídeo \(E\) se llama \textbf{complemento ortogonal} de \(F\), que es un subespacio cerrado.\\ 
+El conjunto de los vectores ortogonales a un subespacio \(F\) de un espacio euclídeo \(\mathbf{E}\) se llama \textbf{complemento ortogonal} de \(F\), que es un subespacio cerrado.\\ 
 
 
-\textbf{Teorema} 2.4: Para todo subespacio cerrado \(F\) de un espacio euclídeo completo\(E\) existe un complemento ortogonal \(F^\perp\) que es también un subespacio cerrado. Además, todo vector \(x \in E\) admite una única descomposición \(x = u + v\) con \(u \in F\) y \(v \in F^\perp\).\\   
+\textbf{Teorema} 2.4: Para todo subespacio cerrado \(F\) de un espacio euclídeo completo \(\mathbf{E}\) existe un complemento ortogonal \(F^\perp\) que es también un subespacio cerrado. Además, todo vector \(x \in E\) admite una única descomposición \(x = u + v\) con \(u \in F\) y \(v \in F^\perp\).\\   
 
-Se dice que un conjunto ortonormal de vectores de un euclídeo \({e_k, k \in \mathbb{N}} \in E\), es un sistema completo si no existen en \(E\) vectores no nulos que sean ortogonales a todos los vectores del conjunto. En otras palabras, un conjunto ortonormal es completo si su complemento ortogonal es el conjunto nulo.\\
+Se dice que un conjunto ortonormal de vectores de un euclídeo \({e_k, k \in \mathbb{N}} \in E\), es un \textbf{sistema completo} si no existen en \(\mathbf{E}\) vectores no nulos que sean ortogonales a todos los vectores del conjunto. En otras palabras, \textbf{un conjunto ortonormal es completo si su complemento ortogonal es el conjunto nulo}.\\
 
-Lo de los coef de Fourier no lo veo relevante para ahora mismo. 
-
-\textbf{Lema} 2.15: Los coeficientes de Fourier de un vector \(x \in E\) relativos a un conjunto numerable de vectores ortonormales entre sí, \(a_k = \langle e_k, x \rangle\ \forall k \in \mathbb{N}\), satisfacen la desigualdad de Bessel
+\(Lema\) 2.15: Los coeficientes de Fourier de un vector \(x \in E\) relativos a un conjunto numerable de vectores ortonormales entre sí, \(a_k = (e_k, x) \ \forall k \in \mathbb{N}\), satisfacen la desigualdad de Bessel
 
 \begin{equation}
     \sum_{k=1}^{\infty} |a_k|^2 \leq \| x \|^2 .
 \end{equation}\\
 
-\textbf{Teorema} 2.5: Sea \({e_k, k \in \mathbb{N}}\) un sistema ortonormal de vectores de un espacio euclídeo \(E\). Todo vector \(x \in E\) puede expresarse como una serie de Fourier generalizada que converge a x en la métrica de ese espacio \(x=\sum_{k=1}^{\infty} a_k e_k\), con \(a_k = \langle e_k, x \rangle\) \\
+\textbf{Teorema} 2.5: Sea \({e_k, k \in \mathbb{N}}\) un sistema ortonormal de vectores de un espacio euclídeo \(\mathbf{E}\). Todo vector \(x \in E\) puede expresarse como una serie de Fourier generalizada que converge a x en la métrica de ese espacio \(x=\sum_{k=1}^{\infty} a_k e_k\), con \(a_k = (e_k, x)\) \\
 
-La igualdad de Parseval se cumple si y sólo si el sistema ortonormal es completo, es decir, si \(\| x \|^2 = \langle x, x \rangle = \sum_{k=1}^{\infty} |a_k|^2\). En un euclideo completo la desigualdad de Bessel se convierte en igualdad si y sólo si el sistema ortonormal es completo.\\
+La \textbf{igualdad de Parseval} se cumple si y sólo si el sistema ortonormal es completo, es decir, si \(\| x \|^2 = (x, x) = \sum_{k=1}^{\infty} |a_k|^2\). Esta igualdad establece una correspondencia biyectiva que preserva normas y productos entre \(\mathcal{L}_2\) y \(L_2\).
+En un euclideo completo, la desigualdad de Bessel se convierte en igualdad si y sólo si el sistema ortonormal es completo.\\
 
-\(\rightarrow\) Todo espacio de Hilbert tiene un sistema ortonormal y completo de vectores. Similarmente todo espacio de Hilbert complejo es isomorfo a la extensión compleja del espacio \(L_2(a, b)\).
+\(\rightarrow\) Todo espacio de Hilbert tiene un sistema ortonormal y completo de vectores. Similarmente, todo espacio de Hilbert complejo es isomorfo a la extensión compleja del espacio \(L_2(a, b)\).
 
 \subsection{Cositas de la práctica}
 
@@ -154,4 +155,4 @@ Suponiendo que \(x_n\) es de Cauchy si \(\epsilon = 1, \exists N/ m,n > N \to \r
 
 \(\rightarrow\) cuando te pide ver que un conjunto A es completo en un conjunto B, tenés que probar que todo punto de B se puede aproximar mediante elementos de A. \\
 
-\(\rightarrow\) Recomiendo repasar ejercicios 7,8 y 9 de la práctica. Y si tenés ganas el 2. 
+\(\rightarrow\) Recomiendo repasar ejercicios 7, 8 y 9 de la práctica. Y si tenés ganas el 2. 

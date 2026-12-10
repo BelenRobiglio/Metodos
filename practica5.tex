@@ -105,3 +105,51 @@ Dada \(f \in \mathcal{K}^*\) y \(\alpha(x) \in \mathcal{C}^\infty(\mathbb{R})\) 
 lo que tiene sentido puesto que, para toda función \(\varphi(x) \in \mathcal{K}\), resulta \(\alpha(x)^* \varphi(x) \in \mathcal{K}\). \(\alpha f\) es una funcional lineal y continua.
 
 \subsection{La derivación en \texorpdfstring{\(\mathcal{K}^*\)}{K}}
+
+Dada una distribución sobre \(\mathcal{K}\), \(f \in \mathcal{K}^*\), se define su \textbf{derivada} como la funcional que cumple
+\begin{equation}
+(f', \varphi) := - (f, \varphi') \, , \; \forall \, \varphi(x) \in \mathcal{K} \, .
+\end{equation}
+\(f'\) es una funcional lineal y continua, que por consecuencia de la continuidad de \(f\)
+\begin{equation}
+    (f', \varphi_n) = - (f, \varphi'_n) \to - (f, \varphi') = (f', \varphi) \, .
+\end{equation}
+
+\(f'\) cumple las siguientes propiedades:
+\begin{itemize}
+    \item Es lineal, \(((f + g)', \phi) = (f' + g', \phi)\).
+    \item Admite derivadas de todo orden, \((f^{(n)}, \phi) = (-1)^n (f, \phi^{(n)})\)
+    \item Es continua, \((f', \varphi_n) = - (f, \varphi'_n) \to - (f, \varphi') = (f', \varphi)\).
+    \item Toda serie convergente de funciones generalizadas puede ser derivada término a término n veces, \(f = \sum_{k=1}^{\infty} h_k \Rightarrow f^{(n)} = \sum_{k=1}^{\infty} h_k^{(n)}\).
+\end{itemize}
+
+Dada \(f(x)\) continua y diferenciable a trozos, con discontinuidades aisladas de altura finita en los puntos \({a_k}\), donde \(f(a_k + 0) - f(a_k - 0) = h_k\). La derivada de \(f\) es una funcional singular dada por
+\begin{equation}
+    f' = \frac{df}{dx} + \sum_{k} h_k \delta(x - a_k) \, ,
+\end{equation}
+donde \(\frac{df}{dx}\) es la distribución regular definida por \(f'(x)\). Este resultado se obtiene como consecuencia de que
+\begin{equation}
+\begin{split}
+    (f', \varphi)
+    &= - \int_{-a[\varphi]}^{a[\varphi]} f(x)^* \varphi'(x) \, dx \\[1.5ex]
+    &= \sum_k \int_{a_k}^{a_{k+1}} f'(x)^* \varphi(x) \, dx
+       - \sum_k \left\{ f(a_{k+1} - 0)^* \varphi(a_{k+1}) - f(a_k + 0)^* \varphi(a_k) \right\}.
+\end{split}
+\end{equation}
+
+El desarrollo de Fourier para la extensión \(2\pi\)-periódica de la funcional \(\delta(x)\) es 
+\begin{equation}
+    2\pi \sum_{-\infty}^{\infty} \delta(x - 2 \pi k) = \sum_{- \infty}^{\infty} \exp^{ikx} \, .
+\end{equation}
+La cual se obtiene de extender periódicamente la serie de la función \(x\) entre 0 y \(2\pi\).
+
+De manera similar, se puede tomar como distribución a la suma 
+\begin{equation}
+    F^{(n)} = \sum_{- \infty}^{\infty} C_k \exp^{ikx} \, ,
+\end{equation}
+con \( \| C_k \| \leq Mk^{n-2} \).
+
+el final de esta sección no se que tanto nos aporta, dime lu.
+
+\subsection{Ecuaciones diferenciales en \texorpdfstring{\(\mathcal{K}^*\)}{K}}
+
