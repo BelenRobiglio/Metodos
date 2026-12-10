@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 0 "main.bcf" "main.bbl" "main" 1796849663.08034 0
+["biber main"] 0 "main.bcf" "main.bbl" "main" 1796942014.32005 0
   "bibliografia.bib" 0 -1 0 ""
   "main.bcf" 0 -1 0 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796849659.06508 "d:/belen/Lic en física/Metodos/main.tex" "main.pdf" "main" 1796849663.08166 0
+["pdflatex"] 1796942010.26057 "d:/belen/Lic en física/Metodos/main.tex" "main.pdf" "main" 1796942014.32125 0
   "C:/Users/maria/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1783945580 82507 a9eef8696c92627b87e9975edea03b2a ""
   "C:/Users/maria/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1777221973 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/maria/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1777215004 13333528 4f574974789692ac3cb9a8a96a17f81b ""
@@ -169,17 +169,17 @@
   "C:/Users/maria/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "d:/belen/Lic en física/Metodos/main.tex" 1796848595 488 d2c58903870622fd675502e5535afc69 ""
   "librerias.tex" 1796506101 1081 3ee2723072da3f9c0d5d15c72771265c ""
-  "main.aux" 1796849662 6572 f04fc158ad1cf9e7d13d7613c6b3963a "pdflatex"
+  "main.aux" 1796942013 6640 4a579d33d21542a31d3cdc365c3f88ae "pdflatex"
   "main.bbl" 0 -1 0 "biber main"
-  "main.out" 1796849662 8994 f5cabddd04462c8c49ea1dc94a5871c7 "pdflatex"
-  "main.run.xml" 1796849662 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
+  "main.out" 1796942013 9137 8778079812640b3ddccf37e14717c3f3 "pdflatex"
+  "main.run.xml" 1796942013 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
   "main.tex" 1796848595 488 d2c58903870622fd675502e5535afc69 ""
-  "main.toc" 1796849662 4209 3be78008832ed86133c12b0c20a620d6 "pdflatex"
-  "practica1y2.tex" 1796687027 17987 fbb0d6d15cf002c868723c6536f83a27 ""
-  "practica3.tex" 1796742832 15226 acdb1f13e4d3b83d3774ff63e6739858 ""
-  "practica4.tex" 1796849527 37483 0015aaac6843f1be6f6c3961535d8755 ""
-  "practica5.tex" 1796849654 9753 0a03a8b7dd1f8f7d42cc9b32c3e752d8 ""
-  "qcapitulos5y6.tex" 1796848595 22944 7ae07eb894e9d7f637ed61277dc5f6ac ""
+  "main.toc" 1796942013 4274 c38dd10caa69e23905a0f21ed0569bf3 "pdflatex"
+  "practica1y2.tex" 1796937329 20779 13660ba7aa7c074ed8f35c8f4bb3a617 ""
+  "practica3.tex" 1796942009 15501 bc85e53ef3385974d36f17f7c8785163 ""
+  "practica4.tex" 1796937329 37493 404b7907402372adfc9a5dec9c0cda6e ""
+  "practica5.tex" 1796926946 12172 b6260e6346ade83de1f34abab0eef679 ""
+  "qcapitulos5y6.tex" 1796937329 22919 e4424f7fb6eafe42fe466affda18e37c ""
   (generated)
   "main.aux"
   "main.bcf"

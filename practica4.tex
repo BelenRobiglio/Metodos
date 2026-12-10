@@ -76,7 +76,7 @@ Por lo tanto, un operador integral de Fredholm de núcleo de cuadrado integrable
 
 \subsection{Operadores completamente continuos}
 
-\(\rightarrow\) Un conjunto de elementos \(F\) de un espacio euclídeo \(E\) se dice \textbf{compacto} si todo subconjunto infinito \(F'\subset F\) contiene al menos una secuencia de Cauchy construida con elementos distintos (también se suele decir localmente compacto, reservando el término compacto para aquellos conjuntos cuyos subconjuntos infinitos contienen al menos una secuencia convergente).
+\(\rightarrow\) Un conjunto de elementos \(F\) de un espacio euclídeo \(\mathbf{E}\) se dice \textbf{compacto} si todo subconjunto infinito \(F'\subset F\) contiene al menos una secuencia de Cauchy construida con elementos distintos (también se suele decir localmente compacto, reservando el término compacto para aquellos conjuntos cuyos subconjuntos infinitos contienen al menos una secuencia convergente).
  
     \(\rightarrow\) Todo conjunto finito es acotado 
     \(\rightarrow\) Todo conjunto infinito de elementos de un espacio de dimensión finita es compacto sii es acotado. Por lo que es obvio que todo compacto en un euclídeo es acotado.  
@@ -84,7 +84,7 @@ Por lo tanto, un operador integral de Fredholm de núcleo de cuadrado integrable
 \(\rightarrow\) Si bien \(\underline{compacidad}\) y \(\underline{acotamiento}\) son características equivalentes en dimensión finita, en dimensión infinita existen conjuntos acotados que no son compactos. 
 \(\rightarrow\) Un operador lineal \(A\) definido sobre un espacio euclídeo, se dice \textbf{completamente continuo} (o compacto) si aplica la esfera de radio 1 del espacio en un conjunto compacto. \\
 
-\textbf{Lema} 3.2: Sea \([A_1...A_K...]\) una secuencia de operadores lineales definidos sobre un espacio \(E\) y suponiendo que esa secuencia converge al operador \(A\) (en el sentido de la distancia de Banach de los op.Lineales acotados sobre \(E\)) entonces \(\lim_{k\to\infty} |A_k - A| = 0\). En estas condiciones si \(\forall k\) el operador \(A_k\) es compacto, entonces \(A\) es también compacto. \\
+\(Lema\) 3.2: Sea \([A_1...A_K...]\) una secuencia de operadores lineales definidos sobre un espacio \(\mathbf{E}\) y suponiendo que esa secuencia converge al operador \(A\) (en el sentido de la distancia de Banach de los op.Lineales acotados sobre \(\mathbf{E}\)) entonces \(\lim_{k\to\infty} |A_k - A| = 0\). En estas condiciones si \(\forall k\) el operador \(A_k\) es compacto, entonces \(A\) es también compacto. \\
 
 \textbf{Teorema 3.2}: Todo operador integral de Fredholm de núcleo de cuadrado sumable es compacto. Este resultado vale, en particular ciando el núcleo K(t,s) es continuo en una región compacta \(a\leq t,\space s\leq b\) \\
 
@@ -98,9 +98,9 @@ Por lo tanto, un operador integral de Fredholm de núcleo de cuadrado integrable
     \]
     \item Núcleo degenerado \(\rightarrow\) \(K(x,y)=\sum_{k=1}^{N} a_k(x) b_k(y)\), puede escribirse como una combinación lineal finita de productos de funciones separables.
 \end{itemize}
-\textbf{Lema} 3.3: Todo operador lineal completamente continuo es acotado, y, por lo tanto continuo\\
+\(Lema\) 3.3: Todo operador lineal completamente continuo es acotado, y, por lo tanto continuo\\
 
-\textbf{Lema} 3.4: Todo operador lineal \textbf{simétrico} y compacto \(A\), definido sobre un euclídeo completo \(E\) tiene un vector máximo. 
+\(Lema\) 3.4: Todo operador lineal \textbf{simétrico} y compacto \(A\), definido sobre un euclídeo completo \(\mathbf{E}\) tiene un vector máximo. 
 Supongamos que \(A \neq \mathbf{O}\) (en cuyo caso este enunciado vale trivialmente).
 
 Como \(\|A\| = \sup \|Ax\|\) para \(x\) tomando valores en la esfera de radio \(1\) de \(\mathbf{E}\), entonces es posible seleccionar una secuencia de vectores unitarios \(\mathbf{F} = \{x_k, k \in \mathbb{N}\}\) tales que las normas de los vectores \(y_k = Ax_k\) satisfagan que
@@ -134,9 +134,9 @@ de modo que, en el límite \(k \to \infty\), resulta
 
 Por lo tanto, \(\|Az\| = \|A\|\), con \(\|z\| = 1\). \\
 
-\textbf{Lema} 3.5: Todo operador completamente continuo \(A\), definido sobre un espacio euclídeo completo, tiene un autovector de autovalor \(\lambda = |A\|\) o  \(\lambda = -|A\|\)\\
+\(Lema\) 3.5: Todo operador completamente continuo \(A\), definido sobre un espacio euclídeo completo, tiene un autovector de autovalor \(\lambda = |A\|\) o  \(\lambda = -|A\|\)\\
 
-\textbf{Lema} 3.6: Sea \(A\) un operador simétrico y completamente continuo en un euclídeo completo. Entonces \(A\) tiene un conjunto fínito de autovectores ortonormales entre sí correspondientes a autovalores que, en valor absoluto, superan a un número \(\delta > 0\).\\
+\(Lema\) 3.6: Sea \(A\) un operador simétrico y completamente continuo en un euclídeo completo. Entonces \(A\) tiene un conjunto fínito de autovectores ortonormales entre sí correspondientes a autovalores que, en valor absoluto, superan a un número \(\delta > 0\).\\
 
 \(\rightarrow\) El Lema 3.6 implica que si un operador simétrico completamente continuo tiene un número infinito de autovalores no nulos, ellos forman una secuencia que converge al origen. Además, la degeneración de cualquier autovalor no nulo es finita (es decir, los subespacios característicos correspondientes a autovalores \(\lambda \neq 0\) son de dimensión finita).
 
@@ -146,7 +146,7 @@ A partir de estos resultados podemos concluir que si un operador simétrico comp
 \end{equation}
 forman una secuencia que converge al origen, \(\lambda_k \to 0\).\\
 
-\textbf{Lema} 3.7: Si un vector no nulo \(z \in \mathbf{E}\) es ortogonal a todos los autovectores \(e_k\) correspondientes a autovalores no nulos de un operador simétrico completamente continuo \(A\), definido sobre un espacio euclídeo completo \(\mathbf{E}\), entonces \(z\) es un autovector de \(A\) correspondiente al autovalor \(0\).\\
+\(Lema\) 3.7: Si un vector no nulo \(z \in \mathbf{E}\) es ortogonal a todos los autovectores \(e_k\) correspondientes a autovalores no nulos de un operador simétrico completamente continuo \(A\), definido sobre un espacio euclídeo completo \(\mathbf{E}\), entonces \(z\) es un autovector de \(A\) correspondiente al autovalor \(0\).\\
 
 \textbf{Teorema} 3.3: Sea \(A\) un operador simétrico y compacto definido en un euclídeo completo, entonces todo vector \(x\in E\) puede ser representado como la suma de dos vectores ortogonales entre si \(x = u + v\), donde \(u\) es el límite de una suma que se extiende sobre el conjunto de autovectores ortonormales de \(A\) correspondientes a autovalores no nulos\\
 \(u = \sum_{\{e_k | k\neq 0\}} a_k e_k \space \text{con } a_k = (e_k, x)\) y \(v\) es un autovector de \(A\) correspondiente al autovalor nulo, \(A v = 0 = 0 v.\)\\
@@ -224,14 +224,14 @@ Está claro que todo vector no nulo ortogonal a los \(\{\psi_k , k = 1, \dots, n
 
 En resumen: \textbf{primero} chequeás si \(\lambda = 1\) es autovalor y la ortogonalidad de \(f\) para saber si hay solución única, infinitas o ninguna; \textbf{segundo}, para hallar autovalores/autofunciones, llevás el núcleo degenerado (o su aproximación degenerada) a un problema matricial finito. \footnote{Acá sigue lo del método de Rayleigh y Ritz de buscar autovectores y autovalores por medio de calculo variacional, no lo usamos jámas y si lo tengo que usar me levanto y me voy, esta materia no vale tanto.}\\
 
-Consideremos ahora un operador lineal \textit{no acotado} \(L\), definido sobre un subespacio \(\mathcal{D}(L)\) de un espacio euclídeo \(\mathbf{E}\). Un operador lineal \textit{acotado} \(A\), definido sobre todo \(E\), se dice \textbf{inverso} de \(L\) si se satisfacen las siguientes condiciones:
+Consideremos ahora un operador lineal \textit{no acotado} \(L\), definido sobre un subespacio \(\mathcal{D}(L)\) de un espacio euclídeo \(\mathbf{E}\). Un operador lineal \textit{acotado} \(A\), definido sobre todo \(\mathbf{E}\), se dice \textbf{inverso} de \(L\) si se satisfacen las siguientes condiciones:
 \begin{enumerate}
     \item[a)] \(\forall x \in \mathbf{E}\) se cumple que \(A x \in \mathcal{D}(L)\) y \(L A x = x\),
     \item[b)] \(\forall y \in \mathcal{D}(L)\) es \(A L y = y\),
 \end{enumerate}
 Es decir, \(A\) es el inverso de \(L\) si es su inverso tanto a izquierda como a derecha.\\
 
-\textbf{Lema} 3.8: Supongamos que un operador lineal simétrico y completamente continuo \(A\), definido sobre un espacio euclídeo \(\mathbf{E}\), es el inverso de un operador lineal no acotado \(L\), definido sobre un subespacio \(\mathcal{D}(L) \subset \mathbf{E}\). Entonces
+\(Lema\) 3.8: Supongamos que un operador lineal simétrico y completamente continuo \(A\), definido sobre un espacio euclídeo \(\mathbf{E}\), es el inverso de un operador lineal no acotado \(L\), definido sobre un subespacio \(\mathcal{D}(L) \subset \mathbf{E}\). Entonces
 \begin{itemize}
     \item los autovalores de \(A\) son todos no nulos
     \item los autovalores de \(L\) son todos no nulos
