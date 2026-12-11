@@ -139,17 +139,36 @@ donde \(\frac{df}{dx}\) es la distribución regular definida por \(f'(x)\). Este
 
 El desarrollo de Fourier para la extensión \(2\pi\)-periódica de la funcional \(\delta(x)\) es 
 \begin{equation}
-    2\pi \sum_{-\infty}^{\infty} \delta(x - 2 \pi k) = \sum_{- \infty}^{\infty} \exp^{ikx} \, .
+    2\pi \sum_{-\infty}^{\infty} \delta(x - 2 \pi k) = \sum_{- \infty}^{\infty} e^{ikx} \, .
 \end{equation}
 La cual se obtiene de extender periódicamente la serie de la función \(x\) entre 0 y \(2\pi\).
 
 De manera similar, se puede tomar como distribución a la suma 
 \begin{equation}
-    F^{(n)} = \sum_{- \infty}^{\infty} C_k \exp^{ikx} \, ,
+    F^{(n)} = \sum_{- \infty}^{\infty} C_k e^{ikx} \, ,
 \end{equation}
 con \( \| C_k \| \leq Mk^{n-2} \).
 
 el final de esta sección no se que tanto nos aporta, dime lu.
 
-\subsection{Ecuaciones diferenciales en \texorpdfstring{\(\mathcal{K}^*\)}{K}}
+%\subsection{Ecuaciones diferenciales en \texorpdfstring{\(\mathcal{K}^*\)}{K}}
+\subsection{La distribución \texorpdfstring{\(x_+{\lambda}\)}{x+\^{}lambda}}
+
+Consideremos la función
+\begin{equation}
+x_+^{\lambda} := 
+\begin{cases} 
+0, & \text{para } x \leq 0 \, , \\[1.5ex]
+x^{\lambda}, & \text{para } x > 0 \, ,
+\end{cases}
+\end{equation}
+para \(-1 < \lambda < 0\). Como es localmente integrable, permite definir una distribución regular como
+\begin{equation}
+(x_+^{\lambda}, \varphi) = \int_{0}^{\infty} x^{\lambda} \varphi(x) \, dx, \quad -1 < \lambda < 0 \, .
+\end{equation}
+
+Su derivada como función no es integrable en ningún entorno del origen, pero como distribución, su derivada existe. ¿cuál era su extensión analítica? ejercicio 6).
+
+Lo único que veo relevante de este extenso capítulo es el producto directo y la convolución en \(L_1\) y \(L_2\), pero ni si quiera se usó en la práctica. 
+
 

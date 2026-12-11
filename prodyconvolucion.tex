@@ -1,0 +1,29 @@
+\subsection{Producto directo de distribuciones}
+
+Sea \(\varphi(x, y) \in \mathcal{C}_0^{\infty}(\mathbb{R}^2)\). Puede definirse una funcional lineal y continua (respecto de la convergencia uniforme de las derivadas parciales de todo orden) sobre ese espacio mediante el \textbf{producto directo} de dos distribuciones en una variable:
+\begin{equation}
+(f(x) \times g(y), \varphi(x, y)) := (f(x), (g(y), \varphi(x, y))) \, .
+\end{equation}
+En efecto, para \(x\) fijo, \(\varphi(x, y) \in \mathcal{K}_y\), de modo que tiene sentido tomar
+\begin{equation}
+\chi(x) := (g(y), \varphi(x, y)) \, ,
+\end{equation}
+lo que define una función de soporte compacto (dado que \(\varphi(x, y)\) es de soporte compacto en \(\mathbb{R}^2\), y se anula para \(|x| \geq a[\varphi], \; \forall \, y\)).
+
+\subsubsection{de convolución en \texorpdfstring{\(\mathcal{K}^*\)}{K}}
+
+Cuando la intersección de los soportes \(\operatorname{Sop}(f(x) \times g(y)) \cap \operatorname{Sop}(\varphi(x + y))\) es un compacto en el plano, que ocurre al menos cuando
+\begin{itemize}
+    \item \(f\) o \(g\) es de soporte compacto,
+    \item \(f\) y \(g\) tienen soporte acotado del mismo lado,
+\end{itemize}
+podemos definir el \textbf{producto de convolución} de esas distribuciones como un producto directo: \(\forall \, \varphi(x) \in \mathcal{K}\),
+\begin{equation}
+((f * g)(x), \varphi(x)) := (f(x) \times g(y), \hat{\varphi}(x, y)) \, ,
+\end{equation}
+donde \(\hat{\varphi}(x, y) \in \mathcal{C}_0^{\infty}(\mathbb{R}^2)\) tal que
+\begin{equation}
+\hat{\varphi}(x, y) = \varphi(x + y), \; \forall \, \langle x, y \rangle \in \operatorname{Sop}(f(x) \times g(y)) \, .
+\end{equation}
+
+En esas condiciones, se puede demostrar que el producto de convolución de distribuciones tiene las mismas propiedades de \textit{asociatividad} y \textit{conmutatividad} que la convolución de funciones en \(\mathbf{L}_1(\mathbb{R})\), ecuación (7.13.3).
